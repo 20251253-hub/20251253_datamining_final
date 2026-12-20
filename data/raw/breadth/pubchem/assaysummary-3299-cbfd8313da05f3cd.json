@@ -1,0 +1,346 @@
+{
+  "Table": {
+    "Columns": {
+      "Column": [
+        "AID",
+        "Panel Member ID",
+        "SID",
+        "CID",
+        "Activity Outcome",
+        "Target Accession",
+        "Target GeneID",
+        "Activity Value [uM]",
+        "Activity Name",
+        "Assay Name",
+        "Assay Type",
+        "PubMed ID",
+        "RNAi"
+      ]
+    },
+    "Row": [
+      {
+        "Cell": [
+          "496817",
+          "",
+          "104239632",
+          "3299",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "IC50",
+          "Antimicrobial activity against Trypanosoma cruzi",
+          "Confirmatory",
+          "20185316",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "496818",
+          "",
+          "104239632",
+          "3299",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "IC50",
+          "Antimicrobial activity against Trypanosoma brucei brucei",
+          "Confirmatory",
+          "20185316",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "496819",
+          "",
+          "104239632",
+          "3299",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "IC50",
+          "Antimicrobial activity against Plasmodium falciparum",
+          "Confirmatory",
+          "20185316",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "496820",
+          "",
+          "104239632",
+          "3299",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "IC50",
+          "Antimicrobial activity against Trypanosoma brucei",
+          "Confirmatory",
+          "20185316",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "496821",
+          "",
+          "104239632",
+          "3299",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "IC50",
+          "Antimicrobial activity against Leishmania",
+          "Confirmatory",
+          "20185316",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "496823",
+          "",
+          "104239632",
+          "3299",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "IC50",
+          "Antimicrobial activity against Trichomonas vaginalis",
+          "Confirmatory",
+          "20185316",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "496824",
+          "",
+          "104239632",
+          "3299",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "IC50",
+          "Antimicrobial activity against Toxoplasma gondii",
+          "Confirmatory",
+          "20185316",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "496825",
+          "",
+          "104239632",
+          "3299",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "IC50",
+          "Antimicrobial activity against Leishmania mexicana",
+          "Confirmatory",
+          "20185316",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "496826",
+          "",
+          "104239632",
+          "3299",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "IC50",
+          "Antimicrobial activity against Entamoeba histolytica",
+          "Confirmatory",
+          "20185316",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "496827",
+          "",
+          "104239632",
+          "3299",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "IC50",
+          "Antimicrobial activity against Leishmania amazonensis",
+          "Confirmatory",
+          "20185316",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "496828",
+          "",
+          "104239632",
+          "3299",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "IC50",
+          "Antimicrobial activity against Leishmania donovani",
+          "Confirmatory",
+          "20185316",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "496829",
+          "",
+          "104239632",
+          "3299",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "IC50",
+          "Antimicrobial activity against Leishmania infantum",
+          "Confirmatory",
+          "20185316",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "496830",
+          "",
+          "104239632",
+          "3299",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "IC50",
+          "Antimicrobial activity against Leishmania major",
+          "Confirmatory",
+          "20185316",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "496831",
+          "",
+          "104239632",
+          "3299",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "IC50",
+          "Antimicrobial activity against Cryptosporidium parvum",
+          "Confirmatory",
+          "20185316",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "496832",
+          "",
+          "104239632",
+          "3299",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "IC50",
+          "Antimicrobial activity against Trypanosoma brucei rhodesiense",
+          "Confirmatory",
+          "20185316",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "497005",
+          "",
+          "104239632",
+          "3299",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "IC50",
+          "Antimicrobial activity against Pneumocystis carinii",
+          "Confirmatory",
+          "20185316",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "540237",
+          "",
+          "104239632",
+          "3299",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Phospholipidosis-positive literature compound observed in rat",
+          "Other",
+          "17428028",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "588208",
+          "",
+          "104239632",
+          "3299",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Literature-mined public compounds from Lowe et al phospholipidosis modelling dataset",
+          "Other",
+          "20799726",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "588220",
+          "",
+          "104239632",
+          "3299",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Literature-mined public compounds from Kruhlak et al phospholipidosis modelling dataset",
+          "Other",
+          "20020916",
+          ""
+        ]
+      }
+    ]
+  }
+}

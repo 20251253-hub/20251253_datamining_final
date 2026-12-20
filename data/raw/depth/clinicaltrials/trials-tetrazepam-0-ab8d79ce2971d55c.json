@@ -1,0 +1,45 @@
+{
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01855893",
+          "briefTitle": "Auto-acupressure: Effectiveness for Diminishing Neck Pain of Benign Origin"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2013-07"
+          },
+          "completionDateStruct": {
+            "date": "2016-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Neck Pain"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 160
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Auto-acupressure"
+            },
+            {
+              "name": "Conventional treatment"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

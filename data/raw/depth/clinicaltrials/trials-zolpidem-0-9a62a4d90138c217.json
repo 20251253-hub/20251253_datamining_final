@@ -1,0 +1,4640 @@
+{
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06640023",
+          "briefTitle": "The Study in Outpatient Medicine Using Nudges to Improve Sleep"
+        },
+        "statusModule": {
+          "overallStatus": "ACTIVE_NOT_RECRUITING",
+          "startDateStruct": {
+            "date": "2024-12-20"
+          },
+          "completionDateStruct": {
+            "date": "2027-06"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Inappropriate Prescribing"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 444
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Z-drug Default Quantity"
+            },
+            {
+              "name": "Redirection + Accountable Justification"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00044629",
+          "briefTitle": "Combined Behavioral/Pharmacological Therapy for Insomnia"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2001-09"
+          },
+          "completionDateStruct": {
+            "date": "2006-08"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sleep Initiation and Maintenance Disorders"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 162
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Cognitive-Behavioral Therapy for Insomnia"
+            },
+            {
+              "name": "zolpidem tartrate (Ambien)"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03056053",
+          "briefTitle": "Study to Validate the Questionnaire Called IDSIQ™ in Patients With Insomnia Disorder"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2017-02-15"
+          },
+          "completionDateStruct": {
+            "date": "2017-05-05"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Insomnia Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 113
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Zolpidem"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00630175",
+          "briefTitle": "Evaluation of the Hypnotic Properties of Zolpidem-MR 12.5 mg and Zolpidem 10 mg Marketed Product Compared to Placebo in Patients With Primary Insomnia"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2003-09"
+          },
+          "completionDateStruct": {
+            "date": "2004-02"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sleep Initiation and Maintenance Disorders"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 113
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "zolpidem-MR (modified release)"
+            },
+            {
+              "name": "zolpidem (SL800750)"
+            },
+            {
+              "name": "placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07336277",
+          "briefTitle": "Sleep Quality and the Efficacy of a Multimodal Sleep Pathway in Hospitalized Orthopedic Trauma Patients"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2026-06-02"
+          },
+          "completionDateStruct": {
+            "date": "2027-07"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Orthopedic Trauma",
+            "Sleep Quality"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 30
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Standard Postoperative Care"
+            },
+            {
+              "name": "Zolpidem"
+            },
+            {
+              "name": "Melatonin"
+            },
+            {
+              "name": "Sleep Hygiene Education"
+            },
+            {
+              "name": "Actigraph GT3X-BT Actigraph"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00086281",
+          "briefTitle": "Trial of Effects of Oral Xyrem and Zolpidem on Sleep-Disordered Breathing in Obstructive Sleep Apnea Patients"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2003-11"
+          },
+          "completionDateStruct": {
+            "date": "2005-11"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Obstructive Sleep Apnea Syndrome"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 60
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Xyrem (X)"
+            },
+            {
+              "name": "Zolpidem (Z)"
+            },
+            {
+              "name": "Modafinil (M)"
+            },
+            {
+              "name": "Placebo (P)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00227942",
+          "briefTitle": "Estrogen for Treating Depression in Menopausal Women With Hot Flashes and Insomnia"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2003-08"
+          },
+          "completionDateStruct": {
+            "date": "2007-11"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sleep Initiation and Maintenance Disorders",
+            "Depression"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 86
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Estrogen Replacement Therapy"
+            },
+            {
+              "name": "Zolpidem"
+            },
+            {
+              "name": "placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01485393",
+          "briefTitle": "Polysomnographic Study Comparing the Use of Dexmedetomidine and Zolpidem to Induce Natural Sleep"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2015-01"
+          },
+          "completionDateStruct": {
+            "date": "2018-06-29"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Insomnia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 10
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Dexmedetomidine"
+            },
+            {
+              "name": "Zolpidem"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01747590",
+          "briefTitle": "Imaging the Effects of Zolpidem and Alprazolam in Healthy Volunteers at 3T"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2011-07"
+          },
+          "completionDateStruct": {
+            "date": "2013-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Psychotropic Drugs Effects"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "EARLY_PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 12
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Zolpidem"
+            },
+            {
+              "name": "Alprazolam"
+            },
+            {
+              "name": "Caffeine"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00359229",
+          "briefTitle": "Stilnox Treatment in Elderly Patients With Insomnia"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2006-07"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Insomnia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 115
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Zolpidem"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00716521",
+          "briefTitle": "Effect Of Treatment With Oral Zolpidem On Polysomnography And Actigraphy Measures In Healthy Volunteers"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2008-07"
+          },
+          "completionDateStruct": {
+            "date": "2008-10"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Methodology Study"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 11
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "placebo"
+            },
+            {
+              "name": "zolpidem"
+            },
+            {
+              "name": "zolpidem"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07420816",
+          "briefTitle": "Efficacy and Safety of APSTZD in the Treatment of Insomnia Disorder"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2026-08-05"
+          },
+          "completionDateStruct": {
+            "date": "2027-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Insomnia",
+            "Insomnia Chronic"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 222
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "APSTZD 1"
+            },
+            {
+              "name": "APSTZD 2"
+            },
+            {
+              "name": "APSTZD 3"
+            },
+            {
+              "name": "APSTZD 4"
+            },
+            {
+              "name": "Stilnox CR®"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01431326",
+          "briefTitle": "Pharmacokinetics of Understudied Drugs Administered to Children Per Standard of Care"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2011-11"
+          },
+          "completionDateStruct": {
+            "date": "2019-11"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Adenovirus",
+            "Anesthesia",
+            "Anxiety",
+            "Anxiolysis",
+            "Autism",
+            "Autistic Disorder",
+            "Bacterial Meningitis",
+            "Bacterial Septicemia",
+            "Benzodiazepine",
+            "Bipolar Disorder",
+            "Bone and Joint Infections",
+            "Central Nervous System Infections",
+            "Convulsions",
+            "Cytomegalovirus Retinitis",
+            "Early-onset Schizophrenia Spectrum Disorders",
+            "Epilepsy",
+            "General Anesthesia",
+            "Gynecologic Infections",
+            "Herpes Simplex Virus",
+            "Infantile Hemangioma",
+            "Infection",
+            "Inflammation",
+            "Inflammatory Conditions",
+            "Intra-abdominal Infections",
+            "Lower Respiratory Tract Infections",
+            "Migraines",
+            "Pain",
+            "Pneumonia",
+            "Schizophrenia",
+            "Sedation",
+            "Seizures",
+            "Skeletal Muscle Spasms",
+            "Skin and Skin-structure Infections",
+            "Treatment-resistant Schizophrenia",
+            "Urinary Tract Infections",
+            "Withdrawal",
+            "Sepsis",
+            "Gram-negative Infection",
+            "Bradycardia",
+            "Cardiac Arrest",
+            "Cardiac Arrhythmia",
+            "Staphylococcal Infections",
+            "Nosocomial Pneumonia",
+            "Neuromuscular Blockade",
+            "Methicillin Resistant Staphylococcus Aureus",
+            "Endocarditis",
+            "Neutropenia",
+            "Headache",
+            "Fibrinolytic Bleeding",
+            "Pulmonary Arterial Hypertension",
+            "CMV Retinitis",
+            "Hypertension",
+            "Chronic Kidney Diseases",
+            "Hyperaldosteronism",
+            "Hypokalemia",
+            "Heart Failure",
+            "Hemophilia",
+            "Heavy Menstrual Bleeding",
+            "Insomnia"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL",
+          "enrollmentInfo": {
+            "count": 3520
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "The POPS study is collecting PK data on children prescribed the following drugs of interest per standard of care:"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00676026",
+          "briefTitle": "Impact of GABA-Enhancing Agents on Cortical GABA Concentrations Across the Menstrual Cycle in Women"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2005-05"
+          },
+          "completionDateStruct": {
+            "date": "2009-02"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 8
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Fluoxetine"
+            },
+            {
+              "name": "Zolpidem"
+            },
+            {
+              "name": "Progesterone"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05746143",
+          "briefTitle": "The Effect of Zolpidem on Outcomes Following Lumbar Spine Fusion"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2022-02-01"
+          },
+          "completionDateStruct": {
+            "date": "2030-12-31"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Spine Fusion",
+            "Lumbar Spine Degeneration",
+            "Pain, Postoperative",
+            "Lumbar Spine Spondylosis"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 140
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Zolpidem Tartrate 10 mg"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02578472",
+          "briefTitle": "Pilot Study to Evaluate the Duration of Effects on Simulated Car Driving and Cognitive Performance After a Single Dose of JNJ-42847922, Zolpidem and Placebo in Healthy Participants"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2015-11"
+          },
+          "completionDateStruct": {
+            "date": "2016-02"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 36
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "JNJ-42847922"
+            },
+            {
+              "name": "Zolpidem"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02814058",
+          "briefTitle": "Pharmacokinetics Study of Zolpidem Hemitartarate Orodispersible Tablet 1.75 mg Formulation"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2017-07-05"
+          },
+          "completionDateStruct": {
+            "date": "2018-02-22"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 28
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "zolpidem hemitartarate 1.75 mg - Sequency 1"
+            },
+            {
+              "name": "zolpidem hemitartarate 1.75 mg - Sequency 2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01097382",
+          "briefTitle": "Sleep Satisfaction and Psychomotor Performance of Adults"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2010-03"
+          },
+          "completionDateStruct": {
+            "date": "2011-04"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sleep Disorders"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 30
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "ZOLPIDEM"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03307005",
+          "briefTitle": "Improving Sleep Quality in Heart Failure"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2017-11-01"
+          },
+          "completionDateStruct": {
+            "date": "2019-01-25"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sleep Disturbance",
+            "Heart Failure"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 5
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Zolpidem Tartrate"
+            },
+            {
+              "name": "Placebo oral capsule"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00784875",
+          "briefTitle": "An Efficacy Study of Compound LY2624803 in the Treatment of Patients With Chronic Insomnia"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2008-10"
+          },
+          "completionDateStruct": {
+            "date": "2010-02"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Primary Insomnia",
+            "Secondary Insomnia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 643
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "LY2624803"
+            },
+            {
+              "name": "LY2624803"
+            },
+            {
+              "name": "Placebo"
+            },
+            {
+              "name": "zolpidem"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04102345",
+          "briefTitle": "Lavender vs Zolpidem Sleep Quality During Diagnostic PSG"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2019-09-04"
+          },
+          "completionDateStruct": {
+            "date": "2020-11-10"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sleep"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "EARLY_PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 58
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Lavender Aromatherapy"
+            },
+            {
+              "name": "Zolpidem"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07801742",
+          "briefTitle": "EFFECT OF ZOLPIDEM ON SLEEP QUALITY AND OPIOID CONSUMPTION FOLLOWING PRIMARY TOTAL KNEE ARTHROPLASTY: A PROSPECTIVE, RANDOMIZED, DOUBLE-BLIND, PLACEBO-CONTROLLED TRIAL"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2025-08-05"
+          },
+          "completionDateStruct": {
+            "date": "2026-06-09"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Postoperative Pain Management in Total Knee Arthroplasty"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 54
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Zolpidem 10 mg tablets"
+            },
+            {
+              "name": "Avocado-soybean unsaponifiables 300 mg"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00177216",
+          "briefTitle": "Characteristics of Sleep Patterns in Young Adults With and Without Insomnia"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2002-02"
+          },
+          "completionDateStruct": {
+            "date": "2008-05"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sleep Disorders"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 69
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Zolpidem"
+            },
+            {
+              "name": "Escitalopram"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00779051",
+          "briefTitle": "Bioequivalence Study of Zolpidem 10mg Tablets Under Fasting Conditions"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2005-08"
+          },
+          "completionDateStruct": {
+            "date": "2005-10"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 36
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Zolpidem 10mg tablets"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02353299",
+          "briefTitle": "Assess the Effect of Zolpidem, Silenor & Placebo on Arousability, Ataxia/Balance & Cognition in Healthy Volunteers"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2015-01"
+          },
+          "completionDateStruct": {
+            "date": "2016-03"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 52
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Silenor 6 mg"
+            },
+            {
+              "name": "zolpidem 10 mg"
+            },
+            {
+              "name": "Placebo"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02456532",
+          "briefTitle": "Safety and Efficacy of Chronic Hypnotic Use 2"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2015-08-05"
+          },
+          "completionDateStruct": {
+            "date": "2022-02-22"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Chronic Insomnia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 41
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "placebo"
+            },
+            {
+              "name": "Zolpidem CR"
+            },
+            {
+              "name": "Eszopiclone"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06244277",
+          "briefTitle": "Chinese Medicine Treatment of Adolescent Sleep Disorders and Sleeping Pills Withdrawal"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2023-12-22"
+          },
+          "completionDateStruct": {
+            "date": "2025-12-31"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Traditional Chinese Medicine",
+            "Sleep Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 106
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Suanzaoren Decoction and Huanglian Wendan Decoction"
+            },
+            {
+              "name": "Zolpidem"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02839200",
+          "briefTitle": "Efficacy and Safety of ACT-541468 in Adult Subjects With Insomnia Disorder"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2016-10-04"
+          },
+          "completionDateStruct": {
+            "date": "2017-06-20"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Insomnia Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 360
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "ACT-541468 5 mg"
+            },
+            {
+              "name": "ACT-541468 10 mg"
+            },
+            {
+              "name": "ACT-541468 25 mg"
+            },
+            {
+              "name": "Zolpidem"
+            },
+            {
+              "name": "Placebo 1"
+            },
+            {
+              "name": "Placebo 2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00653562",
+          "briefTitle": "Zolpidem (Myslee) Post Marketing Study in Adolescent Patients With Insomnia - Evaluation With Polysomnography"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2006-11"
+          },
+          "completionDateStruct": {
+            "date": "2010-03"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Insomnia",
+            "Sleep Initiation and Maintenance Disorders"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 11
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "zolpidem"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00530556",
+          "briefTitle": "Insomnia and Daytime Function in Osteoarthritis"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2003-03"
+          },
+          "completionDateStruct": {
+            "date": "2004-06"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sleep Disorders"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 170
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "zolpidem"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00770510",
+          "briefTitle": "A Phase II/III Study of SEP-190 (Eszopiclone) in Patients With Primary Insomnia (Study 190-126)"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2008-09"
+          },
+          "completionDateStruct": {
+            "date": "2010-05"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Primary Insomnia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2",
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 192
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Eszopiclone 1 mg"
+            },
+            {
+              "name": "Eszopiclone 2 mg"
+            },
+            {
+              "name": "Eszopiclone 3 mg"
+            },
+            {
+              "name": "Placebo"
+            },
+            {
+              "name": "Zolpidem Tartrate 10 mg"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03375203",
+          "briefTitle": "A Study to Evaluate the Efficacy, Safety, and Tolerability of JNJ-42847922 in Participants With Insomnia Disorder"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2017-11-23"
+          },
+          "completionDateStruct": {
+            "date": "2019-04-03"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Insomnia Disorders"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 365
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Placebo"
+            },
+            {
+              "name": "JNJ-42847922, 5 mg"
+            },
+            {
+              "name": "JNJ-42847922, 10 mg"
+            },
+            {
+              "name": "JNJ-42847922, 20 mg"
+            },
+            {
+              "name": "Zolpidem"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00976105",
+          "briefTitle": "Effects of Repeat Dosing of GSK1521498"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2009-09-22"
+          },
+          "completionDateStruct": {
+            "date": "2010-03-09"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Obesity"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 49
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Zolpidem or placebo - Hypnotic drug given for sleep disorders"
+            },
+            {
+              "name": "GSK1521498 or placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00683436",
+          "briefTitle": "Efficacy and Safety Study of Adipiplon, Placebo and an Active Control in Primary Insomniacs"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2008-05"
+          },
+          "completionDateStruct": {
+            "date": "2008-11"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Primary Insomnia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 84
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Adipiplon"
+            },
+            {
+              "name": "Placebo"
+            },
+            {
+              "name": "Ambien CR"
+            },
+            {
+              "name": "Adipiplon"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04014387",
+          "briefTitle": "Treatment of Disturbed Sleep in Progressive Supranuclear Palsy (PSP)"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2019-06-02"
+          },
+          "completionDateStruct": {
+            "date": "2025-06-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Progressive Supranuclear Palsy(PSP)",
+            "Insomnia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 40
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Suvorexant"
+            },
+            {
+              "name": "Zolpidem"
+            },
+            {
+              "name": "Placebo oral capsule"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03786120",
+          "briefTitle": "The Efficacy of Lower Dose Zolpidem for Achieving Satisfactory Sleep in Women With Disordered Sleep"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2019-01-31"
+          },
+          "completionDateStruct": {
+            "date": "2019-12-31"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sleep Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL",
+          "enrollmentInfo": {
+            "count": 50
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Zolpidem"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01243060",
+          "briefTitle": "Effect of a Hypocretin/Orexin Antagonist on Neurocognitive Performance"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2011-05"
+          },
+          "completionDateStruct": {
+            "date": "2014-07"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy Volunteers"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 203
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Almorexant"
+            },
+            {
+              "name": "Almorexant"
+            },
+            {
+              "name": "Zolpidem 10mg"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00042146",
+          "briefTitle": "Behavioral and Pharmacological Treatment for Insomnia"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2001-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sleep Initiation and Maintenance Disorders"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 160
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Cognitive-behavior therapy"
+            },
+            {
+              "name": "zolpidem"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00956319",
+          "briefTitle": "A Study to Evaluate Efficacy and Safety of Zolpidem Modified Release Formulation in Insomnia Patients"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2009-05"
+          },
+          "completionDateStruct": {
+            "date": "2010-11"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sleep Initiation and Maintenance Disorders",
+            "Primary Insomnia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 42
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Zolpidem MR"
+            },
+            {
+              "name": "Estazolam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03075241",
+          "briefTitle": "Z-Drugs for Sleep Disorders in Alzheimer's Disease"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2016-10"
+          },
+          "completionDateStruct": {
+            "date": "2020-04"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sleep",
+            "Sleep Disorders",
+            "Insomnia",
+            "Alzheimer's Disease"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 62
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Zolpidem"
+            },
+            {
+              "name": "Zoplicone"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00777829",
+          "briefTitle": "Memory Consolidation in Pharmacologically Enhanced Naps"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2008-09-01"
+          },
+          "completionDateStruct": {
+            "date": "2011-06-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sleep"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 30
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "zolpidem"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00939367",
+          "briefTitle": "Bioequivalence Study of Torrent Pharmaceutical Ltd.'s Zolpidem Tartrate Tablets Under Fed Conditions"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2007-02-24"
+          },
+          "completionDateStruct": {
+            "date": "2007-05-02"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 50
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Zolpidem Tartrate Tablets 10 mg"
+            },
+            {
+              "name": "'Sanofi-Synthelabo Inc's Ambien® Tablets 10 mg"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03331042",
+          "briefTitle": "SM-1 vs 2 Comparators and Placebo in Participants With a History of Transient Insomnia."
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2017-10-09"
+          },
+          "completionDateStruct": {
+            "date": "2018-03-22"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Transient Insomnia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 85
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "SM-1"
+            },
+            {
+              "name": "D+Z"
+            },
+            {
+              "name": "D+L"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06740188",
+          "briefTitle": "Trazodone on NREM Sleep Stage Ⅲ in Depressed Insomniac Co-morbid Patients"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2025-01-01"
+          },
+          "completionDateStruct": {
+            "date": "2027-12-31"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Depressed Insomniac Co-morbid Patients"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 60
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "5-hydroxytryptamine balanced antidepressants trazodone"
+            },
+            {
+              "name": "Citalopram hydrobromide combined with zolpidem"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02139098",
+          "briefTitle": "Alternative Dosing Regimens in the Pharmacotherapy of Insomnia"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2014-05"
+          },
+          "completionDateStruct": {
+            "date": "2017-11"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Insomnia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 23
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Amitriptyline"
+            },
+            {
+              "name": "Zolpidem"
+            },
+            {
+              "name": "Amitriptyline"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00425243",
+          "briefTitle": "Efficacy and Safety of Zolpidem-MR Administered Over a Long Term Period as Needed for Insomnia (ZOLONG)"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2004-08"
+          },
+          "completionDateStruct": {
+            "date": "2006-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sleep Initiation and Maintenance Disorders"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 1025
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "zolpidem-MR (SL800750)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00440323",
+          "briefTitle": "Disturbed Sleep Model Study."
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2007-01-05"
+          },
+          "completionDateStruct": {
+            "date": "2007-07-03"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sleep Initiation and Maintenance Disorders"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 52
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "SB-649868"
+            },
+            {
+              "name": "Zolpidem"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04468776",
+          "briefTitle": "CBT-I or Zolpidem/Trazodone for Insomnia"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2022-02-25"
+          },
+          "completionDateStruct": {
+            "date": "2024-06-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Chronic Insomnia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 155
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Zolpidem"
+            },
+            {
+              "name": "Internet Cognitive Behavioral Therapy for Insomnia (CBT-I)"
+            },
+            {
+              "name": "Trazodone"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02948660",
+          "briefTitle": "A Promising Tool for Predicting Consciousness Evolution in Prolonged Disorders of Consciousness"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2017-12-01"
+          },
+          "completionDateStruct": {
+            "date": "2019-06-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Disorder of Consciousness"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 36
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Zolpidem Tartrate Tablets"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06800378",
+          "briefTitle": "Zolpidem's Effects on Road Cycling Performance"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2024-06-26"
+          },
+          "completionDateStruct": {
+            "date": "2024-12-29"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 15
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Zolpidem 10 mg"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01071889",
+          "briefTitle": "Safety and the Efficacy of a Sublingual Administration of Flumazenil to Reverse the Effect of Hypnotic Drugs in Healthy Adults"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2010-05"
+          },
+          "completionDateStruct": {
+            "date": "2013-07"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 10
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Flumazenil"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02607696",
+          "briefTitle": "Pharmacokinetics of Zolpidem Orodispersible Tablet"
+        },
+        "statusModule": {
+          "overallStatus": "WITHDRAWN",
+          "startDateStruct": {
+            "date": "2016-05"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy Volunteers"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 0
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Zolpidem Hemitartarate"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05351541",
+          "briefTitle": "Psilocybin Therapy for Chronic Low Back Pain"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2023-12-01"
+          },
+          "completionDateStruct": {
+            "date": "2026-08-07"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Chronic Low-back Pain"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 40
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Psilocybin therapy with Zolpidem and Modafinil"
+            },
+            {
+              "name": "Psilocybin therapy with Zolpidem"
+            },
+            {
+              "name": "Psilocybin therapy with Modafinil"
+            },
+            {
+              "name": "Psilocybin therapy with Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02096900",
+          "briefTitle": "A Comparison of Midazolam and Zolpidem as Oral Premedication in Children"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2014-07-21"
+          },
+          "completionDateStruct": {
+            "date": "2016-05-06"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Parental/Caregiver Anxiety",
+            "Child's Anxiety"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 86
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "zolpidem"
+            },
+            {
+              "name": "Midazolam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00833521",
+          "briefTitle": "Zolpidem Tartrate 10 mg Tablets Under Fasting Conditions"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2002-02"
+          },
+          "completionDateStruct": {
+            "date": "2002-02"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 38
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Zolpidem 10 mg tablets"
+            },
+            {
+              "name": "AMBIEN® 10 mg tablets"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06512155",
+          "briefTitle": "Improving Perioperative Sleep Disorders"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2024-07-02"
+          },
+          "completionDateStruct": {
+            "date": "2024-12-26"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sleep Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 215
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Pregabalin"
+            },
+            {
+              "name": "Zolpidem"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04720547",
+          "briefTitle": "Sleep and Breathing in the General Population - Chemical Stimuli"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2018-07-03"
+          },
+          "completionDateStruct": {
+            "date": "2020-02-29"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sleep-disordered Breathing"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 14
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Zolpidem"
+            },
+            {
+              "name": "No Treatment"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02648776",
+          "briefTitle": "Risk and Benefit Assessment of Hypnotic Agents for Sleep Disorders Among Elderly"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2016-01"
+          },
+          "completionDateStruct": {
+            "date": "2018-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sleep Disorders"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL",
+          "enrollmentInfo": {
+            "count": 1400
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Exposure to sedative-hypnotic drugs"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05764798",
+          "briefTitle": "Shugan Jieyu Capsule for Insomnia Patients With Depressive Symptoms"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2022-11-30"
+          },
+          "completionDateStruct": {
+            "date": "2024-12-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Insomnia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 60
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Experimental group: Shugan Jieyu Capsule combined with zolpidem"
+            },
+            {
+              "name": "Control group: Placebo combined with zolpidem"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03657212",
+          "briefTitle": "Enhancing Memory Consolidation in Older Adults"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2018-10-01"
+          },
+          "completionDateStruct": {
+            "date": "2019-01-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Aging"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 10
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Zolpidem"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04396327",
+          "briefTitle": "SM-1 vs. an Active Comparator in A Model of Transient Insomnia"
+        },
+        "statusModule": {
+          "overallStatus": "NOT_YET_RECRUITING",
+          "startDateStruct": {
+            "date": "2020-05-27"
+          },
+          "completionDateStruct": {
+            "date": "2020-06-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Transient Insomnia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 14
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "SM-1"
+            },
+            {
+              "name": "Active Comparator"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04009577",
+          "briefTitle": "A Study to Evaluate Next-Dose Transition From Zolpidem to Lemborexant (LEM) for the Treatment of Insomnia"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2019-07-15"
+          },
+          "completionDateStruct": {
+            "date": "2020-06-26"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Insomnia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 53
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "LEM 5 mg"
+            },
+            {
+              "name": "LEM 10 mg"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00383357",
+          "briefTitle": "Sleepiness and the Risk of Falling"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2004-08"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Aging",
+            "Balance",
+            "Sleep"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 24
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "zolpidem"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01651442",
+          "briefTitle": "Sequenced Therapies for Comorbid and Primary Insomnias"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2012-08-01"
+          },
+          "completionDateStruct": {
+            "date": "2017-03-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Insomnia Comorbid to Psychiatric Disorder",
+            "Primary Insomnia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 211
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Behavioral Insomnia Therapy"
+            },
+            {
+              "name": "Zolpidem"
+            },
+            {
+              "name": "Trazodone"
+            },
+            {
+              "name": "Cognitive Therapy"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06685341",
+          "briefTitle": "PK/PD Study of YZJ-1139"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2019-03-07"
+          },
+          "completionDateStruct": {
+            "date": "2019-11-15"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Insomnia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 20
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "YZJ-1139"
+            },
+            {
+              "name": "Placebo"
+            },
+            {
+              "name": "Zolpidem"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06975514",
+          "briefTitle": "Safety and Efficacy Study of YZJ-1139 Tablets in Insomnia Disorder"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2025-03-25"
+          },
+          "completionDateStruct": {
+            "date": "2025-08-14"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Insomnia Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 61
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "YZJ-1139"
+            },
+            {
+              "name": "Zolpidem"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01987739",
+          "briefTitle": "Study to Evaluate the Relative Abuse Potential of Almorexant in Recreational Drug Users"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2009-09"
+          },
+          "completionDateStruct": {
+            "date": "2010-02"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Abuse Potential Study"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 42
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "200 mg almorexant"
+            },
+            {
+              "name": "400 mg almorexant"
+            },
+            {
+              "name": "1000 mg almorexant"
+            },
+            {
+              "name": "20 mg zolpidem"
+            },
+            {
+              "name": "40 mg zolpidem"
+            },
+            {
+              "name": "placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01181232",
+          "briefTitle": "A Study to Compare Efficacy and Safety of Zolpidem Modified Release Formulation Versus Zolpidem in Insomnia Patients"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2009-10"
+          },
+          "completionDateStruct": {
+            "date": "2011-04"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sleep Initiation and Maintenance Disorders",
+            "Primary Insomnia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 132
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Zolpidem MR"
+            },
+            {
+              "name": "Zolpidem IR"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03885141",
+          "briefTitle": "Biolab Zolpidem Orodispersible 1.0 mg, 1.75 mg and 3.5 mg to Treat Maintenance Insomnia Disorder."
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2021-03"
+          },
+          "completionDateStruct": {
+            "date": "2021-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Insomnia Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2",
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 366
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Zolpidem"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00608985",
+          "briefTitle": "Almorexant (ACT 078573) in Adult Subjects With Chronic Primary Insomnia"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2008-03"
+          },
+          "completionDateStruct": {
+            "date": "2009-11"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Primary Insomnia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 709
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "almorexant"
+            },
+            {
+              "name": "almorexant"
+            },
+            {
+              "name": "Placebo"
+            },
+            {
+              "name": "zolpidem"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00940550",
+          "briefTitle": "Study to Investigate the Effects of Melatonin, Temazepam & Zolpidem on Sleep EEG in Men and Women"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2009-07"
+          },
+          "completionDateStruct": {
+            "date": "2009-08"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Insomnia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 16
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Prolonged-release melatonin"
+            },
+            {
+              "name": "Temazepam"
+            },
+            {
+              "name": "Zolpidem"
+            },
+            {
+              "name": "Placebo to match melatonin, zolpidem and temazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03584542",
+          "briefTitle": "ZOlpidem and the stRengthening of pRescription regulatiOn"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2018-07-25"
+          },
+          "completionDateStruct": {
+            "date": "2020-01-28"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Substance Use Disorders"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL",
+          "enrollmentInfo": {
+            "count": 449
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "No interventional study"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00893269",
+          "briefTitle": "The Effect of Marijuana and Prescription Medications in Mood, Performance and Sleep"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2008-10"
+          },
+          "completionDateStruct": {
+            "date": "2010-10"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Marijuana Dependence"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 36
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "eszopiclone"
+            },
+            {
+              "name": "Placebo"
+            },
+            {
+              "name": "ramelteon"
+            },
+            {
+              "name": "zolpidem"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00999219",
+          "briefTitle": "A Study of FK199B to Compare Efficacy With Zolpidem by Polysomnography in Patients With Insomnia"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2006-03"
+          },
+          "completionDateStruct": {
+            "date": "2007-07"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sleep Initiation and Maintenance Disorders"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 55
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "FK199B"
+            },
+            {
+              "name": "Zolpidem"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00296179",
+          "briefTitle": "Ambien CR For Treatment Of Insomnia Associated With Depression When Used Concomitantly With Lexapro"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2006-02"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Insomnia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 372
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "zolpidem tartrate"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00602719",
+          "briefTitle": "Bioequivalency Study of Zolpidem Tartrate Under Fed Conditions"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2004-03"
+          },
+          "completionDateStruct": {
+            "date": "2004-03"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Insomnia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 30
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Zolpidem"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01024192",
+          "briefTitle": "Efficacy and Safety Assessment of ZOlpidem (Stilnox CR) in Patients With Chronic insomNIA"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2009-11"
+          },
+          "completionDateStruct": {
+            "date": "2010-07"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sleep Disorders"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 135
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "ZOLPIDEM SL800750"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02033707",
+          "briefTitle": "Effects of Hallucinogens and Other Drugs on Mood and Performance"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2014-04"
+          },
+          "completionDateStruct": {
+            "date": "2019-02"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 20
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Hallucinogens and psychoactive substances"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02374567",
+          "briefTitle": "Pharmacovigilance in Gerontopsychiatric Patients"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2015-01"
+          },
+          "completionDateStruct": {
+            "date": "2017-06-28"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Dementia",
+            "Depression",
+            "Schizophrenia",
+            "Psychosomatic Disorders",
+            "Anxiety Disorders"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 407
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Phenobarbital"
+            },
+            {
+              "name": "Phenytoin"
+            },
+            {
+              "name": "Carbamazepine"
+            },
+            {
+              "name": "Oxcarbazepine"
+            },
+            {
+              "name": "Valproic Acid"
+            },
+            {
+              "name": "Lamotrigine"
+            },
+            {
+              "name": "Topiramate"
+            },
+            {
+              "name": "Gabapentin"
+            },
+            {
+              "name": "Levetiracetam"
+            },
+            {
+              "name": "Pregabalin"
+            },
+            {
+              "name": "Lacosamide"
+            },
+            {
+              "name": "Clonazepam"
+            },
+            {
+              "name": "Biperiden"
+            },
+            {
+              "name": "Levomepromazine"
+            },
+            {
+              "name": "Fluphenazine"
+            },
+            {
+              "name": "Perphenazine"
+            },
+            {
+              "name": "Perazine"
+            },
+            {
+              "name": "Thioridazine"
+            },
+            {
+              "name": "Haloperidol"
+            },
+            {
+              "name": "Melperone"
+            },
+            {
+              "name": "Pipamperone"
+            },
+            {
+              "name": "Bromperidol"
+            },
+            {
+              "name": "Benperidol"
+            },
+            {
+              "name": "Sertindole"
+            },
+            {
+              "name": "Ziprasidone"
+            },
+            {
+              "name": "Flupentixol"
+            },
+            {
+              "name": "Chlorprothixene"
+            },
+            {
+              "name": "Zuclopenthixol"
+            },
+            {
+              "name": "Fluspirilene"
+            },
+            {
+              "name": "Pimozide"
+            },
+            {
+              "name": "Clozapine"
+            },
+            {
+              "name": "Olanzapine"
+            },
+            {
+              "name": "Quetiapine"
+            },
+            {
+              "name": "Sulpiride"
+            },
+            {
+              "name": "Tiapride"
+            },
+            {
+              "name": "Amisulpride"
+            },
+            {
+              "name": "Prothipendyl"
+            },
+            {
+              "name": "Risperidone"
+            },
+            {
+              "name": "Aripiprazole"
+            },
+            {
+              "name": "Paliperidone"
+            },
+            {
+              "name": "Diazepam"
+            },
+            {
+              "name": "Oxazepam"
+            },
+            {
+              "name": "Lorazepam"
+            },
+            {
+              "name": "Bromazepam"
+            },
+            {
+              "name": "Clobazam"
+            },
+            {
+              "name": "Alprazolam"
+            },
+            {
+              "name": "Hydroxyzine"
+            },
+            {
+              "name": "Buspirone"
+            },
+            {
+              "name": "Chloral Hydrate"
+            },
+            {
+              "name": "Flurazepam"
+            },
+            {
+              "name": "Nitrazepam"
+            },
+            {
+              "name": "Triazolam"
+            },
+            {
+              "name": "Lormetazepam"
+            },
+            {
+              "name": "Temazepam"
+            },
+            {
+              "name": "Midazolam"
+            },
+            {
+              "name": "Brotizolam"
+            },
+            {
+              "name": "Zopiclone"
+            },
+            {
+              "name": "Zolpidem"
+            },
+            {
+              "name": "Zaleplon"
+            },
+            {
+              "name": "Melatonin"
+            },
+            {
+              "name": "Clomethiazole"
+            },
+            {
+              "name": "Diphenhydramine"
+            },
+            {
+              "name": "Promethazine"
+            },
+            {
+              "name": "Imipramine"
+            },
+            {
+              "name": "Clomipramine"
+            },
+            {
+              "name": "Opipramol"
+            },
+            {
+              "name": "Trimipramine"
+            },
+            {
+              "name": "Amitriptyline"
+            },
+            {
+              "name": "Nortriptyline"
+            },
+            {
+              "name": "Doxepin"
+            },
+            {
+              "name": "Maprotiline"
+            },
+            {
+              "name": "Amitriptyline oxide"
+            },
+            {
+              "name": "Fluoxetine"
+            },
+            {
+              "name": "Citalopram"
+            },
+            {
+              "name": "Paroxetine"
+            },
+            {
+              "name": "Sertraline"
+            },
+            {
+              "name": "Fluvoxamine"
+            },
+            {
+              "name": "Escitalopram"
+            },
+            {
+              "name": "Tranylcypromine"
+            },
+            {
+              "name": "Moclobemide"
+            },
+            {
+              "name": "Mianserin"
+            },
+            {
+              "name": "Trazodone"
+            },
+            {
+              "name": "Mirtazapine"
+            },
+            {
+              "name": "Bupropion"
+            },
+            {
+              "name": "Venlafaxine"
+            },
+            {
+              "name": "Reboxetine"
+            },
+            {
+              "name": "Duloxetine"
+            },
+            {
+              "name": "Agomelatine"
+            },
+            {
+              "name": "Pyritinol"
+            },
+            {
+              "name": "Piracetam"
+            },
+            {
+              "name": "Donepezil"
+            },
+            {
+              "name": "Rivastigmine"
+            },
+            {
+              "name": "Galantamine"
+            },
+            {
+              "name": "Memantine"
+            },
+            {
+              "name": "Nicergoline"
+            },
+            {
+              "name": "Acamprosate"
+            },
+            {
+              "name": "Lithium"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06084130",
+          "briefTitle": "Zolpidem on CPAP Acclimatization in OSA"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2023-10-15"
+          },
+          "completionDateStruct": {
+            "date": "2024-10-15"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Obstructive Sleep Apnea"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 30
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Zolpidem"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03269760",
+          "briefTitle": "Multimodal Sleep Pathway for Shoulder Arthroplasty"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2017-09-01"
+          },
+          "completionDateStruct": {
+            "date": "2020-02-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sleep Disturbance",
+            "Shoulder Arthritis",
+            "Arthroplasty Complications",
+            "Perioperative/Postoperative Complications"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 122
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Zolpidem"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01030874",
+          "briefTitle": "Orthostatic Hypotension Treatment on Rehab Unit"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2011-10"
+          },
+          "completionDateStruct": {
+            "date": "2016-05"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Orthostatic Hypotension",
+            "Falls"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 356
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Medication review"
+            },
+            {
+              "name": "Nutrition/Salt intake"
+            },
+            {
+              "name": "Education"
+            },
+            {
+              "name": "Exercise"
+            },
+            {
+              "name": "Drug Recommendations"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03008447",
+          "briefTitle": "Crossover Study to Evaluate the Effect of Lemborexant Versus Placebo and Zolpidem on Postural Stability, Auditory Awakening Threshold, and Cognitive Performance in Healthy Subjects 55 Years and Older"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2016-11-21"
+          },
+          "completionDateStruct": {
+            "date": "2018-01-03"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy Subjects"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 60
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "LEM5"
+            },
+            {
+              "name": "LEM10"
+            },
+            {
+              "name": "ZOL"
+            },
+            {
+              "name": "PBO"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06303076",
+          "briefTitle": "Tizanidine vs. Zolpidem in Primary Insomnia: A Randomized Trial"
+        },
+        "statusModule": {
+          "overallStatus": "NOT_YET_RECRUITING",
+          "startDateStruct": {
+            "date": "2024-09"
+          },
+          "completionDateStruct": {
+            "date": "2026-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Depressive Disorder, Major"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 90
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Tizanidine Hcl 4Mg Tab"
+            },
+            {
+              "name": "Zolpidem Tartrate 10 mg"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03297944",
+          "briefTitle": "Sedative-Anxiolytic Effects on Simulated Driving Performance"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2017-09-15"
+          },
+          "completionDateStruct": {
+            "date": "2018-10-25"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Psychomotor Impairment"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 15
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Alprazolam 2mg (2ALP/PLC)"
+            },
+            {
+              "name": "Alprazolam 1mg (1ALP/PLC)"
+            },
+            {
+              "name": "Alprazolam 0.5mg (0.5ALP/PLC)"
+            },
+            {
+              "name": "Zolpidem 10mg (ZOL/PLC)"
+            },
+            {
+              "name": "Placebo (PLC/PLC)"
+            },
+            {
+              "name": "Alprazolam 1mg (PLC/ALC)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01280734",
+          "briefTitle": "Investigation of Melatonin and Zolpidem Effect on Postural Instability in Healthy Adult Subjects"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2011-01"
+          },
+          "completionDateStruct": {
+            "date": "2011-05"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Postural Instability"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 26
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Circadin (R) 2 mg"
+            },
+            {
+              "name": "Stilnox (R) 10 mg"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03338764",
+          "briefTitle": "An Investigational Study to Assess Efficacy and Pattern of Use of SM-1 in Subjects With a History of Transient Insomnia"
+        },
+        "statusModule": {
+          "overallStatus": "WITHDRAWN",
+          "startDateStruct": {
+            "date": "2023-05"
+          },
+          "completionDateStruct": {
+            "date": "2023-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Transient Insomnia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 0
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "SM-1"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03436745",
+          "briefTitle": "The Effects of Castration on the Pharmacokinetics of Zolpidem After Single Dose Administration In Men With Prostate Cancer Undergoing Androgen Deprivation Therapy Compared to Normal Healthy Females"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2019-01-22"
+          },
+          "completionDateStruct": {
+            "date": "2024-01-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Prostatic Neoplasms"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 12
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Zolpidem"
+            },
+            {
+              "name": "ECG"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01779830",
+          "briefTitle": "A Study of LY2624803 in Participants With Transient Insomnia"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2008-05"
+          },
+          "completionDateStruct": {
+            "date": "2008-11"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Transient Insomnia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 32
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "LY2624803 - Capsules"
+            },
+            {
+              "name": "Zolpidem - Tablets"
+            },
+            {
+              "name": "Placebo - Capsules"
+            },
+            {
+              "name": "Placebo - Tablets"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03774810",
+          "briefTitle": "Partial Reinforcement II: Three Approaches to Maintenance Therapy for Chronic Insomnia"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2019-04-15"
+          },
+          "completionDateStruct": {
+            "date": "2024-09-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Insomnia",
+            "Insomnia Chronic"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 197
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Zolpidem tartrate"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00539110",
+          "briefTitle": "Differential Effects of Zolpidem Versus Ramelteon in Burned Children"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2009-12"
+          },
+          "completionDateStruct": {
+            "date": "2013-11"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sleep",
+            "Burns"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 10
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "zolipidem"
+            },
+            {
+              "name": "ramelteon"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00781482",
+          "briefTitle": "Positron Emission Tomography Assessment of the Central Nervous System Effects of Eszopiclone and Zolpidem"
+        },
+        "statusModule": {
+          "overallStatus": "WITHDRAWN"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 0
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "eszopiclone, zolpidem, placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01159652",
+          "briefTitle": "Hypnotic Medications and Memory: Effect of Drug Exposure During the Night"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2010-10"
+          },
+          "completionDateStruct": {
+            "date": "2011-05"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sleep",
+            "Memory"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 26
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "zaleplon"
+            },
+            {
+              "name": "zolpidem extended release"
+            },
+            {
+              "name": "bedtime placebo"
+            },
+            {
+              "name": "middle of the night placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05540574",
+          "briefTitle": "Trial of Zolpidem for Sleep in Children With Autism"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2023-08-09"
+          },
+          "completionDateStruct": {
+            "date": "2028-04-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Autism",
+            "Autism Spectrum Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 26
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Zolpidem"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00814502",
+          "briefTitle": "Zolpidem CR and Hospitalized Patients With Dementia"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2008-12"
+          },
+          "completionDateStruct": {
+            "date": "2013-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Dementia",
+            "Alzheimer Disease",
+            "Dementia, Vascular",
+            "Sleep Disorders",
+            "Circadian Dysregulation"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 20
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Zolpidem CR"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03526575",
+          "briefTitle": "Optimize Astronaut Sleep Medication Efficacy and Individual Effects"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2011-01-10"
+          },
+          "completionDateStruct": {
+            "date": "2015-07-15"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sleep",
+            "Cognition",
+            "Pharmacologic Actions"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 34
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Zolpidem"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00286936",
+          "briefTitle": "Incidence of Delirium in Hip Fracture Patients Randomized to Regular Hypnotics vs Placebo"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2004-02"
+          },
+          "completionDateStruct": {
+            "date": "2007-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Hip Fracture",
+            "Delirium"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 96
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Zolpidem"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01685073",
+          "briefTitle": "The Role of Sleep in the Treatment of Cannabis Use Disorders"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2012-09"
+          },
+          "completionDateStruct": {
+            "date": "2018-07"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Drug Addiction"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2",
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 127
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Zolpidem extended-release"
+            },
+            {
+              "name": "MET/CBT"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07542756",
+          "briefTitle": "A SMART Approach to Evaluating the Benefits of Common Prescription and OTC Medications for Insomnia"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2026-05-01"
+          },
+          "completionDateStruct": {
+            "date": "2032-01-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Insomnia",
+            "Insomnia Disorder",
+            "Chronic Insomnia",
+            "Chronic Insomnia Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 1200
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Sleep Hygiene Education"
+            },
+            {
+              "name": "Melatonin IR, 3 mg"
+            },
+            {
+              "name": "Melatonin IR, 5 mg"
+            },
+            {
+              "name": "Diphenhydramine, 25 mg"
+            },
+            {
+              "name": "Diphenhydramine, 50 mg"
+            },
+            {
+              "name": "Doxepin, 3 mg"
+            },
+            {
+              "name": "Doxepin, 6 mg"
+            },
+            {
+              "name": "Trazodone, 50 mg"
+            },
+            {
+              "name": "Trazodone, 100 mg"
+            },
+            {
+              "name": "Placebo"
+            },
+            {
+              "name": "Zolpidem, 5 mg"
+            },
+            {
+              "name": "Zolpidem, 10 mg"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00658541",
+          "briefTitle": "Fed Bioequivalence Study of Zolpidem Tartrate Tablets and Ambien® Tablets"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2004-05"
+          },
+          "completionDateStruct": {
+            "date": "2004-05"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy",
+            "Therapeutic Equivalency"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 38
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Zolpidem Tartrate 10 mg tablet"
+            },
+            {
+              "name": "Zolpidem Tartrate 10 mg tablet (Ambien®)"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "nextPageToken": "ZVNj7o2Elu8o3lp9T82ju7LumpOQJJxtbfOi3f0fkA"
+}

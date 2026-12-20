@@ -1,0 +1,137 @@
+{
+  "status": "analysis_complete",
+  "verification_file": "experiment/results/verification.json",
+  "primary_case": "diazepam + fluvoxamine",
+  "comparator": "lorazepam + fluvoxamine (different study; not a head-to-head trial)",
+  "sources_used": [
+    "PubChem",
+    "ChEMBL",
+    "UniProt",
+    "Reactome",
+    "Open Targets",
+    "ClinPGx",
+    "CPIC",
+    "PubMed",
+    "DailyMed"
+  ],
+  "counts": {
+    "incb_rows": 373,
+    "candidate_directions": 6,
+    "human_target_BF_activities": 820,
+    "quantitative_eligible_records": 50,
+    "matched_multi_drug_assay_contexts": 0,
+    "clinical_evidence_rows": 17,
+    "pgx_annotations": 3,
+    "ocd_evidence_rows": 302,
+    "ocd_identifier_audit_rows": 12,
+    "ocd_queried_ensembl_ids": 12,
+    "ocd_matched_ensembl_ids": 11,
+    "ocd_ensembl_ids_without_returned_association": 1,
+    "ocd_matched_uniprot_accessions": 11
+  },
+  "strict_activity_filter": {
+    "endpoints": [
+      "Ki",
+      "Kd",
+      "IC50",
+      "EC50"
+    ],
+    "relation": "=",
+    "unit": "nM",
+    "positive_only": true,
+    "allowed_validity": [
+      "",
+      "Manually validated"
+    ],
+    "exclude_potential_duplicates": true
+  },
+  "alprazolam_endpoint_ownership": {
+    "endpoints": {
+      "pair_pk": [
+        "E16",
+        "E17"
+      ],
+      "psychomotor": [
+        "E17"
+      ],
+      "genotype_pk_variability": [
+        "E16"
+      ]
+    },
+    "studies": {
+      "E16": {
+        "study_id": "PMID:12698310",
+        "pmid": "12698310",
+        "n": 23,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/12698310/",
+        "endpoint": "plasma alprazolam concentration; variability by genotype",
+        "review_scope": "abstract_checked"
+      },
+      "E17": {
+        "study_id": "PMID:8005185",
+        "pmid": "8005185",
+        "n": 60,
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/8005185/",
+        "endpoint": "drug concentration; half-life; psychomotor performance",
+        "review_scope": "abstract_checked"
+      }
+    }
+  },
+  "claims": [
+    {
+      "id": "K01",
+      "claim": "Diazepam clearance decreased in a small within-subject fluvoxamine interaction study.",
+      "evidence_ids": [
+        "E01"
+      ],
+      "boundary": "This PK estimate does not establish clinical harm incidence or synergy."
+    },
+    {
+      "id": "K02",
+      "claim": "Section 7.2 of the fluvoxamine product label reports no significant PK interaction and descriptively no larger average cognitive decrement in a separate small lorazepam study.",
+      "evidence_ids": [
+        "E03"
+      ],
+      "boundary": "Cognitive comparison is descriptive; not equivalence, universal safety or direct comparative efficacy."
+    },
+    {
+      "id": "K03",
+      "claim": "Drug-specific pharmacogenetic evidence exists for the selected drugs.",
+      "evidence_ids": [
+        "E04",
+        "E05",
+        "E06"
+      ],
+      "boundary": "Exact-pair genotype-stratified clinical adverse effects remain unestablished."
+    },
+    {
+      "id": "K04",
+      "claim": "Mechanism and measured assay coverage differ across source forms and endpoint/quality filters.",
+      "tables": [
+        "source_form_coverage",
+        "activity_filter_audit",
+        "quantitative_filter_sensitivity",
+        "sensitivity_matched_contexts"
+      ],
+      "boundary": "Strict-filter zero matches does not mean no comparable record under another scope or no biological effect."
+    },
+    {
+      "id": "K05",
+      "claim": "A separate alprazolam-fluvoxamine study measured CYP2C19 alleles and PK changes in 23 psychiatric outpatients.",
+      "evidence_ids": [
+        "E16"
+      ],
+      "boundary": "Genotype-group variability finding; not a quantified mean interaction coefficient or genotype-stratified clinical harm."
+    }
+  ],
+  "limitations": [
+    "Candidate-focused, non-systematic evidence search; not an exhaustive literature review.",
+    "Healthy-volunteer and separate-study evidence limits psychiatric-patient extrapolation.",
+    "No dose optimization, clinical risk prediction or proof of synergistic toxicity.",
+    "Alprazolam is a bounded literature PGx extension; its full assay dataset was not collected.",
+    "Human target does not imply human participants or human assay host.",
+    "Open Targets evidence classes include clinical precedent, text mining and nonhuman evidence; separate them.",
+    "PGx summaries overlap source studies; database counts are not independent replications.",
+    "Full original papers are not all reviewed; review_scope is retained per evidence row."
+  ]
+}

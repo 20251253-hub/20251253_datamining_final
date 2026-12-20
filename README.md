@@ -1,0 +1,128 @@
+# 데이터마이닝 기말과제: INCB 약물과 이상반응 예방
+
+**GitHub 파일에서 독립 실행 Q·R을 수행했고, 1개 원고가 과학·편집·전 페이지 검수를 통과했다. 사전에 정한 기준으로 Q를 채택했다. 제출본은 PDF 11쪽, 참고문헌 포함 약 3,214단어이며 그림 5개와 표 3개를 담았다.** 제출 기한은 12월 21일이다. 비공개 저장소의 교수님 열람 설정과 실제 제출은 남아 있다. [GitHub 저장소](https://github.com/20251253-hub/data-mining-final-2026) · [최종 PDF](report/final_report.pdf) · [DOCX](report/final_report.docx) · [새 생성 검증](report/metadata_checks/summary.json) · [재현 안내](REPRODUCING.md)
+
+## 재현 방법 (채점자용 요약)
+
+재현 경로는 두 가지이고 필요 조건이 다르다.
+
+| 경로 | 명령 | 필요 조건 |
+| --- | --- | --- |
+| **① 분석·그림만 재현** | `python experiment/run.py`<br>`python experiment/visualization_v2/run.py` | Python과 패키지만. **API 키·OpenCode·네트워크 불필요** |
+| ② 원고까지 새로 생성 | `python experiment/regenerate_report.py --generate` | 위 + `UPSTAGE_API_KEY`(본인 키) + OpenCode CLI |
+
+②는 기존 `report/`를 덮어쓰지 않고 새 임시 폴더에 생성한다.
+
+**보고서를 작성하는 모델과 설정** (`opencode.json`에 고정, 변경하지 말 것)
+
+| 항목 | 값 |
+| --- | --- |
+| 모델 | `upstage/solar-pro4` — **solar pro4 전용**, mini 4.5는 대상 아님 |
+| `reasoning_effort` | `high` — 제출본이 이 값으로 생성됨 |
+| `temperature` / `max_tokens` | `0` / `40000` (출력 토큰) |
+
+`reasoning_effort`를 `xhigh`·`max`로 올리면 추론 토큰이 출력 예산을 잠식해
+`finish_reason: length`로 생성이 실패할 수 있다. 올리려면 `max_tokens`도 함께 올려야 한다.
+자세한 내용은 [skill/SKILL.md](skill/SKILL.md)와 [REPRODUCING.md](REPRODUCING.md)에 있다.
+
+패키지 버전 고정(`requirements.txt`)이 사용 환경과 맞지 않으면,
+`pip install -r requirements.txt`가 실패할 때 상한 없이 설치해도 ① 경로는 동작한다.
+(`pip install numpy pandas matplotlib requests openpyxl pypdf python-docx lxml`)
+
+---
+
+추가 공지의 목표는 목록 물질의 위험성을 목록 자체로 판정하는 것이 아니라, 공개 데이터와 문헌을 연결하여 **해독·독성 완화 또는 상호작용 이상반응 예방에 관한 검증 가능한 가설**을 만드는 것이다. 이 프로젝트는 마지막 목표에 초점을 둔다. 표적이 겹친다는 이유만으로 상승독성을 선언하지 않는다.
+
+## 연구 질문과 후보 선정
+
+같은 정신과 약물 fluvoxamine을 병용한 benzodiazepine 연구에서, 대사 경로 차이와 개인차 근거가 관찰된 PK 차이를 얼마나 설명하는가? 어떤 결과가 실제 사람 관찰이며, 어떤 연결이 후속 검증 가설인가?
+
+| 역할 | 후보 | 선정 이유와 경계 |
+|---|---|---|
+| 주 사례 | diazepam–fluvoxamine | INCB PD 006. 직접 사람 PK 연구와 추적 가능한 대사·PGx 근거. 임상 위해 발생률이나 상승독성의 증명은 아님. |
+| 비교 사례 | lorazepam–fluvoxamine | INCB PL 004. 같은 병용 성분, 다른 대사 경로, 라벨의 비교 관찰. 주 사례와 서로 다른 연구이며 직접 비교시험이 아님. |
+| 개인차 확장 | alprazolam–fluvoxamine | INCB PA 004. 정신과 외래환자 23명의 유전형·병용 PK 자료. 유전형별 임상 위해 추정은 불가. |
+| 방향성 반례 | codeine–CYP2D6 억제 항우울제 계열 | 대사 억제가 활성화를 감소시킬 수 있음. 성분별 조합과 CNS 결과를 확인하지 않은 계열 근거를 확대 해석하지 않음. |
+| 보류 | methadone–fluvoxamine | 동반 diazepam 등 교란이 있는 사례와 제한적인 PGx 적용성. |
+| 범위 비교 | methylphenidate–SSRI 계열 | 정신과 코호트에서 위해 증가가 관찰되지 않은 결과도 보존. 별도 CES1 연구를 같은 환자 자료처럼 합치지 않음. |
+
+선정 기준은 ① 목록·구조 신원, ② 직접 사람 자료와 측정 결과, ③ 반례와 비교 설계, ④ 정신질환 및 개인차 근거, ⑤ 출처 간 ID 연결, ⑥ 작은 발췌본으로 재현 가능한가이다. 희귀성이나 DB 검색 건수만으로 순위를 매기지 않았다. 살충제는 필수가 아니다. [전체 후보표](data/curated/candidate_screen.csv), [근거와 한계](data/curated/clinical_evidence.csv).
+
+## 1. 필요한 파일과 현재 확보 자료
+
+| 폴더 | 핵심 파일·내용 |
+|---|---|
+| `data/processed/` | INCB 373개 목록 행, 선정 성분 7개, 구조·assay·표적·단백질·경로·질환·PGx·논문 메타데이터. 373은 고유 화합물 수가 아님. |
+| `data/curated/` | 후보 비교, 출처를 검토한 근거 17행, 보고된 측정값, 방향과 역할을 구분한 기전 연결. 17은 독립 임상시험 수가 아님. |
+| `data/provenance/`, `data/raw/public/` | 요청식·조회일·버전·출처 ID·해시와 선별 API 응답. 원본 DB 전체를 받지 않음. |
+| `experiment/` | 수집·정리·분석·검증 코드, 결과 CSV, matplotlib 그림 8종의 PNG/PDF, 수업자료 점검표. |
+| `skill/` | 허용되는 주장, 근거·반례 규칙, 분량 제한, Solar Pro4용 입력 생성 코드. |
+| `report/` | 채택한 영문 보고서, Solar Pro4 원응답, 독립 반복 생성의 입력·출력 해시와 판정, 조판·인용 검증. |
+
+교수님 원본과 강의자료는 로컬에 보존하고 Git 대상에서 제외했다. 오프라인 분석에는 저장된 정규화 CSV와 공개 API 발췌본을 사용한다. 자세한 필드와 출처는 [데이터 안내](data/README.md)에 있다.
+
+## 2. 데이터베이스별 역할과 연결
+
+| 출처 | 역할 | 주요 연결 키 |
+|---|---|---|
+| INCB + PubChem | 목록 신원과 구조 검증 | IDS·원문 페이지 → CID·전체 InChIKey |
+| ChEMBL | 사람 표적 결합·기능 assay의 activity 레코드 820행, 기전·원문 정보 | ChEMBL 분자/assay/target/document ID, PMID |
+| UniProt | 검토된 사람 단백질과 유전자 ID | accession → Ensembl 안정 ID |
+| Reactome | 선택 단백질의 경로 소속 | UniProt accession → Reactome stable ID |
+| Open Targets | 강박장애 관련 근거 302행의 유형별 분석 | MONDO_0008114 ↔ Ensembl, datasource |
+| ClinPGx + CPIC | 약물–유전자 근거 수준, 가이드라인 맥락 | 약물명·유전자·annotation ID·PMID |
+| PubMed + DailyMed | 직접 병용 관찰과 규제 라벨 문구 | PMID/DOI, SPL set ID·절 번호 |
+| openFDA 이상반응 | 두 약이 함께 적힌 자발 보고와, 동반 없이 적힌 배경군 | 성분명 검색, 보고 ID·반응 용어 |
+| openFDA 라벨 | 승인 라벨의 상호작용·경고 항목 99건 | generic_name → SPL set ID |
+| PubChem BioAssay | 화합물별 스크리닝 기록과 판정 | CID → AID |
+| STRING | 스크리닝된 사람 단백질 사이의 보고된 기능적 연관 | 유전자 기호 → STRING ID |
+| KEGG | 같은 약물·유전자의 두 번째 큐레이션 | 약물명·유전자 기호 → KEGG ID |
+| ClinicalTrials.gov | 등록된 연구와 중재 성분 | 중재명 → NCT ID |
+
+16개 온라인 출처에는 라벨의 원저 재인용과 PGx 요약의 원논문 중복이 포함된다. 사람 단백질을 표적으로 쓴 assay와 사람을 대상으로 한 연구를 구분한다. 염과 유리염기, 복합체와 구성 단백질도 구분한다. UniProt의 원래 교차참조에서 버전 접미사를 제거한 Ensembl 안정 ID로 Open Targets의 질환 연관 기록을 연결했다. 단백질 11개에서 조회한 ID 12개 중 11개에서 연관 결과가 반환됐다. CYP2D6의 추가 ID는 미반환으로 기록했다. [단백질–질환 식별자 감사표](experiment/results/tables/protein_disease_identifier_links.csv)
+
+조회 규모는 공개 자원 16곳, 보관한 API 응답 699건, 정리된 표 44개에 224,065행이다. 이 수는 조회한 범위이지 결론의 근거 세기가 아니다. 핵심 주장이 실제로 서 있는 자료는 그보다 훨씬 작다. 사람 표적 활성 레코드 820행, 엄격한 정량 필터를 통과한 50행, 동일 조건 비교가 가능한 assay 맥락 0개, 출처를 검토한 임상 근거 17행이다. 확장 층은 이 주장들을 넓히지 않고, 같은 결론을 성격이 다른 자료에서 다시 확인하거나 그 범위를 밝히는 데 쓴다.
+
+## 3. 배점과 가산점을 위한 완료 기준
+
+| 항목 | 제출할 증거 | 현재와 잔여 작업 |
+|---|---|---|
+| DB 다양성 20 | 출처별 질문·발췌 범위·사용 결과 | 출처별 커버리지와 역할 표 준비. DB 개수 자체를 성과로 주장하지 않음. |
+| 서로 다른 정보 연결 20 | 구조→assay→단백질→경로/질환/문헌 연결과 실패 기록 | ID·외래키·염 형태·근거 유형 검증. 보고서 2절에 실제 ID와 원저를 잇는 경로 제시. |
+| 시각화 20 | 원천 표가 명시된 matplotlib 그림 | 8종 중 5종을 보고서에 실었다. 출처 추적과 필터·출처 민감도 그림을 포함하며, 표 3개와 그림·캡션 배치를 최종 PDF 전 페이지에서 확인했다. |
+| skill 재현성 20 | 고정 입력·실행 명령·핵심 결과 검증·실제 Solar Pro4 기록 | 신규 원고의 원천 대조, 회귀 테스트 20개 모듈과 데이터 계약 검사 174개와 재조판 검증. 필수 사실은 원천과 대조해 표시하고 Solar 서술은 보존한다. 실패한 생성본도 모두 기록했다. [실행 기록](report/metadata_checks/summary.json) |
+| 가산점 20 | 정신질환 맥락 + 개인차 + 간결한 보고서 | OCD 근거 유형과 정신과 외래환자의 병용 PGx 자료를 구분했다. 초록과 결론에 자체 분석의 의미를 요약했다. |
+
+이는 과제 요건을 충족하기 위한 계획이며 점수를 보장하지 않는다. [수업자료 점검](experiment/course_material_audit.md)에 강의별 필수 구분과 선택 도구를 정리했다.
+
+## 4. 실행 순서와 재현
+
+1. **완료:** 공지·수업자료 요건 점검, 원본 보존, 모호한 구조 표시, 여섯 후보 방향 비교.
+2. **완료:** 선택 조회, 출처·원문 ID·날짜 보존, 정규화와 근거 검토.
+3. **완료:** assay 필터·반례·출처 제외 민감도, PK 결과·질환·PGx 범위 구분, 그림 생성.
+4. **완료:** 고정 데이터로 분석과 그림을 재생성하고 격리 오프라인 검증과 Solar 입력 해시를 확인했다.
+5. **완료:** GitHub ZIP에서 설치·분석·그림·새 Solar Pro4 원고 생성까지 실행했다. 본문·표·캡션을 원천과 대조하고 PDF 전 페이지를 확인했다. [독립 검증 결과](report/fresh_generation_review.md)
+6. **남은 제출 작업**. 교수님 열람 방법을 정하고 과제를 제출한다. [일정과 완료 기준](PROJECT_SCHEDULE.md)
+
+처음부터 새 보고서를 만드는 진입점은 아래와 같다. 설치, Upstage 키 전달, Windows와 OpenCode 버전 조건은 [재현 안내](REPRODUCING.md)를 먼저 따른다. 실행 결과는 새 작업 폴더에 저장되고 기존 제출 문서를 덮어쓰지 않는다.
+
+```powershell
+python experiment/regenerate_report.py --generate
+```
+
+모델 호출 없이 분석과 그림만 다시 만드는 명령은 다음과 같다.
+
+```powershell
+python experiment/run.py
+python experiment/visualization_v2/run.py
+```
+
+검증 결과는 [verification.json](experiment/results/verification.json), 데이터에서 허용되는 핵심 주장은 [analysis_summary.json](experiment/results/analysis_summary.json)에 있다. 상세 실행과 한계는 [실험 안내](experiment/README.md), 모델·분량 검수는 [보고서 안내](report/README.md)를 따른다.
+
+현재 엄격한 정량 필터에서는 50행이 남고 여러 약물을 각각 시험한 결과를 동일 조건으로 비교할 수 있는 assay 맥락은 0개다. AC50까지 포함하면 1개가 생긴다. 이는 병용시험의 존재 여부를 검색한 결과가 아니다. 공유 표적 수를 혼합독성이나 상승작용의 점수로 바꾸지 않으며, 직접 병용 PK 관찰과 기전 가설의 범위를 구분한다.
+
+## 환경과 남은 확인
+
+최신 Q·R 실행은 비공개 GitHub ZIP에서 각각 파일 585개를 내려받고, 허용된 입력 80개로 새 프로젝트와 새 Solar 세션을 만들었다. 두 모델 응답이 완료됐고, 내용·형식·전 페이지 검수를 통과한 Q 한 건을 채택했다. 두 실행은 별도 I 시험에서 새로 설치하고 검증한 Python 가상환경과 OpenCode 2.1.0 실행 파일을 재사용했다. 시험은 같은 Windows x64 컴퓨터와 Chrome에서 수행했다. 실행하려면 저장소 접근 권한과 Upstage API 키가 필요하다. [최신 실행 기록](report/metadata_checks/summary.json) · [I의 별도 설치 시험](report/quality_checks/trial_I/) · [검토 이력](report/fresh_generation_review.md)
+
+[출처별 재사용 기록](data/SOURCES_AND_REUSE.md)

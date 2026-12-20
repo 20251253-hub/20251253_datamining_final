@@ -1,0 +1,54 @@
+{
+  "pass": true,
+  "figures": [
+    {
+      "file": "08_evidence_lineage.png",
+      "page": 3,
+      "width_mm": 178.06,
+      "height_mm": 141.82,
+      "inside_page": true,
+      "full_caption_same_page": true
+    },
+    {
+      "file": "07_data_selection_sensitivity.png",
+      "page": 5,
+      "width_mm": 178.06,
+      "height_mm": 155.05,
+      "inside_page": true,
+      "full_caption_same_page": true
+    },
+    {
+      "file": "02_clinical_context.png",
+      "page": 6,
+      "width_mm": 178.06,
+      "height_mm": 73.02,
+      "inside_page": true,
+      "full_caption_same_page": true
+    },
+    {
+      "file": "04_psychiatric_evidence.png",
+      "page": 8,
+      "width_mm": 178.06,
+      "height_mm": 136.79,
+      "inside_page": true,
+      "full_caption_same_page": true
+    },
+    {
+      "file": "06_pgx_gap.png",
+      "page": 9,
+      "width_mm": 178.06,
+      "height_mm": 83.08,
+      "inside_page": true,
+      "full_caption_same_page": true
+    }
+  ],
+  "pages": 11,
+  "last_page_text_characters": 463,
+  "document_reference_entries": 23,
+  "last_page_reference_entries": 3,
+  "reference_ids_starting_on_last_page": [
+    "23",
+    "24",
+    "25"
+  ]
+}

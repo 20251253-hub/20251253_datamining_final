@@ -1,0 +1,687 @@
+{
+  "meta": {
+    "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+    "terms": "https://open.fda.gov/terms/",
+    "license": "https://open.fda.gov/license/",
+    "last_updated": "2026-10-28",
+    "results": {
+      "skip": 0,
+      "limit": 1,
+      "total": 323
+    }
+  },
+  "results": [
+    {
+      "safetyreportversion": "3",
+      "safetyreportid": "10070415",
+      "primarysourcecountry": "PT",
+      "occurcountry": "PT",
+      "transmissiondateformat": "102",
+      "transmissiondate": "20141212",
+      "reporttype": "1",
+      "serious": "1",
+      "seriousnesshospitalization": "1",
+      "receivedateformat": "102",
+      "receivedate": "20140410",
+      "receiptdateformat": "102",
+      "receiptdate": "20140618",
+      "fulfillexpeditecriteria": "1",
+      "companynumb": "PT-PFIZER INC-2014098812",
+      "duplicate": "1",
+      "reportduplicate": {
+        "duplicatesource": "PFIZER",
+        "duplicatenumb": "PT-PFIZER INC-2014098812"
+      },
+      "primarysource": {
+        "reportercountry": "PT",
+        "qualification": "2"
+      },
+      "sender": {
+        "sendertype": "2",
+        "senderorganization": "FDA-Public Use"
+      },
+      "receiver": {
+        "receivertype": "6",
+        "receiverorganization": "FDA"
+      },
+      "patient": {
+        "patientonsetage": "70",
+        "patientonsetageunit": "801",
+        "patientweight": "66",
+        "patientsex": "1",
+        "reaction": [
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Hyperkalaemia",
+            "reactionoutcome": "1"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Bradycardia",
+            "reactionoutcome": "1"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Dizziness",
+            "reactionoutcome": "6"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Malaise",
+            "reactionoutcome": "6"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Vomiting",
+            "reactionoutcome": "6"
+          }
+        ],
+        "drug": [
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "ALDACTONE",
+            "drugauthorizationnumb": "012151",
+            "drugstructuredosagenumb": "25",
+            "drugstructuredosageunit": "003",
+            "drugseparatedosagenumb": "1",
+            "drugintervaldosageunitnumb": "1",
+            "drugintervaldosagedefinition": "804",
+            "drugcumulativedosagenumb": "1906.354",
+            "drugcumulativedosageunit": "003",
+            "drugdosagetext": "25 MG, 1X/DAY",
+            "drugdosageform": "TABLET",
+            "drugadministrationroute": "048",
+            "drugindication": "HYPERTENSION",
+            "drugstartdateformat": "102",
+            "drugstartdate": "20130329",
+            "drugenddateformat": "102",
+            "drugenddate": "20140121",
+            "actiondrug": "1",
+            "openfda": {
+              "application_number": [
+                "NDA012151"
+              ],
+              "brand_name": [
+                "ALDACTONE"
+              ],
+              "generic_name": [
+                "SPIRONOLACTONE"
+              ],
+              "manufacturer_name": [
+                "Pfizer Laboratories Div Pfizer Inc"
+              ],
+              "product_ndc": [
+                "0025-1041",
+                "0025-1001",
+                "0025-1031"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "ORAL"
+              ],
+              "substance_name": [
+                "SPIRONOLACTONE"
+              ],
+              "rxcui": [
+                "198222",
+                "198223",
+                "200817",
+                "200820",
+                "200825",
+                "313096"
+              ],
+              "spl_id": [
+                "9cb06edd-8b3f-419b-8f87-d3e4f76a8679"
+              ],
+              "spl_set_id": [
+                "0fed2822-3a03-4b64-9857-c682fcd462bc"
+              ],
+              "package_ndc": [
+                "0025-1001-31",
+                "0025-1041-31",
+                "0025-1031-31"
+              ],
+              "nui": [
+                "N0000175557",
+                "N0000011310"
+              ],
+              "pharm_class_epc": [
+                "Aldosterone Antagonist [EPC]"
+              ],
+              "pharm_class_moa": [
+                "Aldosterone Antagonists [MoA]"
+              ],
+              "unii": [
+                "27O7W4T232"
+              ]
+            }
+          },
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "AMIODARONE",
+            "drugstructuredosagenumb": "100",
+            "drugstructuredosageunit": "003",
+            "drugseparatedosagenumb": "1",
+            "drugintervaldosageunitnumb": "1",
+            "drugintervaldosagedefinition": "804",
+            "drugdosagetext": "100 MG, 1X/DAY (1/2 DF)",
+            "drugadministrationroute": "048",
+            "drugindication": "HYPERTENSION",
+            "drugstartdateformat": "102",
+            "drugstartdate": "20131220",
+            "drugenddateformat": "102",
+            "drugenddate": "20140121",
+            "actiondrug": "1"
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "PLASTRANIT",
+            "drugseparatedosagenumb": "1",
+            "drugintervaldosageunitnumb": "1",
+            "drugintervaldosagedefinition": "804",
+            "drugdosagetext": "5 MG/24H, 1X/DAY",
+            "drugdosageform": "TRANSDERMAL PATCH",
+            "drugadministrationroute": "062",
+            "drugstartdateformat": "102",
+            "drugstartdate": "20111031",
+            "actiondrug": "4"
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "LOPRESSOR",
+            "drugstructuredosagenumb": "100",
+            "drugstructuredosageunit": "003",
+            "drugseparatedosagenumb": "2",
+            "drugintervaldosageunitnumb": "1",
+            "drugintervaldosagedefinition": "804",
+            "drugdosagetext": "100 MG, 2X/DAY",
+            "drugdosageform": "FILM-COATED TABLET",
+            "drugadministrationroute": "048",
+            "drugstartdateformat": "102",
+            "drugstartdate": "20120301",
+            "actiondrug": "4",
+            "openfda": {
+              "application_number": [
+                "NDA219373",
+                "NDA218698",
+                "NDA017963"
+              ],
+              "brand_name": [
+                "LOPRESSOR"
+              ],
+              "generic_name": [
+                "METOPROLOL TARTRATE"
+              ],
+              "manufacturer_name": [
+                "VALIDUS PHARMACEUTICALS LLC",
+                "Validus Pharmaceuticals LLC"
+              ],
+              "product_ndc": [
+                "30698-464",
+                "30698-460",
+                "30698-458",
+                "30698-459"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "ORAL"
+              ],
+              "substance_name": [
+                "METOPROLOL TARTRATE"
+              ],
+              "rxcui": [
+                "2712147",
+                "2712152",
+                "2723025",
+                "2723027",
+                "866511",
+                "866513",
+                "866514",
+                "866516"
+              ],
+              "spl_id": [
+                "352cee93-db0d-1c05-e063-6294a90a7533",
+                "494efa43-aa90-d6f4-e063-6294a90a11ac",
+                "28c4fc69-5609-49ec-8fe5-4d7bc8f88288"
+              ],
+              "spl_set_id": [
+                "9f448171-9588-4a54-88b3-5d870060ce86",
+                "b5f4fed2-369c-4808-a682-8a5b8cfdbb4f",
+                "0283bc9d-6998-493a-824a-d4c85f704111"
+              ],
+              "package_ndc": [
+                "30698-464-30",
+                "30698-464-31",
+                "30698-460-03",
+                "30698-460-01",
+                "30698-460-10",
+                "30698-458-01",
+                "30698-459-01"
+              ],
+              "unii": [
+                "W5S57Y3A5L"
+              ]
+            }
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "COVERAM",
+            "drugstructuredosagenumb": "1",
+            "drugstructuredosageunit": "032",
+            "drugseparatedosagenumb": "1",
+            "drugintervaldosageunitnumb": "1",
+            "drugintervaldosagedefinition": "804",
+            "drugdosagetext": "1 DF (10MG+10MG), 1X/DAY",
+            "drugadministrationroute": "048",
+            "drugstartdateformat": "610",
+            "drugstartdate": "201105",
+            "actiondrug": "4"
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "HYPERIUM",
+            "drugstructuredosagenumb": "1",
+            "drugstructuredosageunit": "003",
+            "drugseparatedosagenumb": "1",
+            "drugintervaldosageunitnumb": "1",
+            "drugintervaldosagedefinition": "804",
+            "drugdosagetext": "1 MG, 1X/DAY",
+            "drugdosageform": "TABLET",
+            "drugadministrationroute": "048",
+            "drugstartdateformat": "102",
+            "drugstartdate": "20130301",
+            "actiondrug": "4"
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "HYGROTON",
+            "drugstructuredosagenumb": "50",
+            "drugstructuredosageunit": "003",
+            "drugseparatedosagenumb": "1",
+            "drugintervaldosageunitnumb": "1",
+            "drugintervaldosagedefinition": "804",
+            "drugdosagetext": "50 MG, 1X/DAY",
+            "drugdosageform": "TABLET",
+            "drugadministrationroute": "048",
+            "drugstartdateformat": "102",
+            "drugstartdate": "20120225",
+            "actiondrug": "4"
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "ASPIRINA GR",
+            "drugstructuredosagenumb": "100",
+            "drugstructuredosageunit": "003",
+            "drugseparatedosagenumb": "1",
+            "drugintervaldosageunitnumb": "1",
+            "drugintervaldosagedefinition": "804",
+            "drugdosagetext": "100 MG, 1X/DAY",
+            "drugdosageform": "GASTRO-RESISTANT TABLET",
+            "drugadministrationroute": "048",
+            "drugstartdateformat": "602",
+            "drugstartdate": "2012",
+            "actiondrug": "4"
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "ACARBOSE",
+            "drugstructuredosagenumb": "100",
+            "drugstructuredosageunit": "003",
+            "drugseparatedosagenumb": "2",
+            "drugintervaldosageunitnumb": "1",
+            "drugintervaldosagedefinition": "804",
+            "drugdosagetext": "100 MG, 2X/DAY",
+            "drugadministrationroute": "048",
+            "drugstartdateformat": "102",
+            "drugstartdate": "20131108",
+            "actiondrug": "4",
+            "openfda": {
+              "application_number": [
+                "ANDA202271",
+                "ANDA090912",
+                "ANDA078470"
+              ],
+              "brand_name": [
+                "ACARBOSE"
+              ],
+              "generic_name": [
+                "ACARBOSE"
+              ],
+              "manufacturer_name": [
+                "Chartwell RX, LLC",
+                "Strides Pharma Science Limited",
+                "Hikma Pharmaceuticals USA Inc.",
+                "Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals Inc."
+              ],
+              "product_ndc": [
+                "62135-453",
+                "62135-454",
+                "62135-455",
+                "64380-758",
+                "64380-759",
+                "64380-760",
+                "0054-0140",
+                "0054-0141",
+                "0054-0142",
+                "23155-147",
+                "23155-148",
+                "23155-149"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "ORAL"
+              ],
+              "substance_name": [
+                "ACARBOSE"
+              ],
+              "rxcui": [
+                "199149",
+                "199150",
+                "200132"
+              ],
+              "spl_id": [
+                "5fedb34f-2688-86da-e063-6294a90aa0dc",
+                "dad62dcf-e1fe-4982-aece-136f46269185",
+                "2d7f6918-65c3-4db3-b775-b74e1e637cea",
+                "dc1b5c0e-cd6b-482e-9388-e9183ca499e9"
+              ],
+              "spl_set_id": [
+                "d1b627e1-d78d-47dd-93f5-2bf4998466ba",
+                "656769ee-e292-4950-83df-a38e6b1a9d6e",
+                "352dd336-d3f9-4ac5-a000-91d3aef7aca3",
+                "29939129-7d09-4c22-bf3e-491a8a97f4c4"
+              ],
+              "package_ndc": [
+                "62135-453-90",
+                "62135-454-90",
+                "62135-455-90",
+                "64380-758-06",
+                "64380-758-08",
+                "64380-759-06",
+                "64380-759-08",
+                "64380-760-06",
+                "64380-760-08",
+                "0054-0140-25",
+                "0054-0141-20",
+                "0054-0141-25",
+                "0054-0142-25",
+                "23155-147-05",
+                "23155-147-01",
+                "23155-147-10",
+                "23155-148-05",
+                "23155-148-01",
+                "23155-148-10",
+                "23155-149-01",
+                "23155-149-05",
+                "23155-149-10"
+              ],
+              "nui": [
+                "N0000000166",
+                "N0000175559"
+              ],
+              "pharm_class_moa": [
+                "alpha Glucosidase Inhibitors [MoA]"
+              ],
+              "pharm_class_epc": [
+                "alpha-Glucosidase Inhibitor [EPC]"
+              ],
+              "unii": [
+                "T58MSI464G"
+              ]
+            }
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "GLICLAZIDE",
+            "drugstructuredosagenumb": "30",
+            "drugstructuredosageunit": "003",
+            "drugseparatedosagenumb": "1",
+            "drugintervaldosageunitnumb": "1",
+            "drugintervaldosagedefinition": "804",
+            "drugdosagetext": "30 MG, 1X/DAY",
+            "drugadministrationroute": "048",
+            "drugstartdateformat": "102",
+            "drugstartdate": "20131101",
+            "actiondrug": "4"
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "SIMVASTATIN STADA",
+            "drugstructuredosagenumb": "40",
+            "drugstructuredosageunit": "003",
+            "drugseparatedosagenumb": "1",
+            "drugintervaldosageunitnumb": "1",
+            "drugintervaldosagedefinition": "804",
+            "drugdosagetext": "40 MG, 1X/DAY",
+            "drugdosageform": "FILM-COATED TABLET",
+            "drugadministrationroute": "048",
+            "drugstartdateformat": "102",
+            "drugstartdate": "20111031",
+            "actiondrug": "4"
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "CLOXAZOLAM",
+            "drugstructuredosagenumb": "2",
+            "drugstructuredosageunit": "003",
+            "drugseparatedosagenumb": "1",
+            "drugintervaldosageunitnumb": "1",
+            "drugintervaldosagedefinition": "804",
+            "drugdosagetext": "2 MG, 1X/DAY",
+            "drugadministrationroute": "048",
+            "drugstartdateformat": "602",
+            "drugstartdate": "2006",
+            "actiondrug": "4"
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "BROMALEX",
+            "drugstructuredosagenumb": "1.5",
+            "drugstructuredosageunit": "003",
+            "drugseparatedosagenumb": "1",
+            "drugintervaldosageunitnumb": "1",
+            "drugintervaldosagedefinition": "804",
+            "drugdosagetext": "1.5 MG, 1X/DAY",
+            "drugdosageform": "TABLET",
+            "drugadministrationroute": "048",
+            "drugstartdateformat": "602",
+            "drugstartdate": "2006",
+            "actiondrug": "4"
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "OMEPRAZOL",
+            "drugstructuredosagenumb": "20",
+            "drugstructuredosageunit": "003",
+            "drugseparatedosagenumb": "1",
+            "drugintervaldosageunitnumb": "1",
+            "drugintervaldosagedefinition": "804",
+            "drugdosagetext": "20 MG, 1X/DAY",
+            "drugadministrationroute": "048",
+            "drugstartdateformat": "610",
+            "drugstartdate": "201102",
+            "actiondrug": "4"
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "PENTOXIFYLLINE",
+            "drugstructuredosagenumb": "400",
+            "drugstructuredosageunit": "003",
+            "drugseparatedosagenumb": "3",
+            "drugintervaldosageunitnumb": "1",
+            "drugintervaldosagedefinition": "804",
+            "drugdosagetext": "400 MG, 3X/DAY",
+            "drugadministrationroute": "048",
+            "actiondrug": "4",
+            "openfda": {
+              "application_number": [
+                "ANDA075191",
+                "ANDA074878",
+                "NDA018631",
+                "ANDA074425"
+              ],
+              "brand_name": [
+                "PENTOXIFYLLINE",
+                "TRENTAL"
+              ],
+              "generic_name": [
+                "PENTOXIFYLLINE"
+              ],
+              "manufacturer_name": [
+                "Apotex Corp.",
+                "ANI Pharmaceuticals, Inc.",
+                "Advagen Pharma Ltd.,",
+                "Rising Pharma Holdings, Inc.",
+                "Validus Pharmaceuticals LLC"
+              ],
+              "product_ndc": [
+                "60505-0033",
+                "70954-668",
+                "72888-268",
+                "16571-856",
+                "30698-006"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "ORAL"
+              ],
+              "substance_name": [
+                "PENTOXIFYLLINE"
+              ],
+              "rxcui": [
+                "312301",
+                "207476"
+              ],
+              "spl_id": [
+                "8ebb3bcf-3415-64a7-4b78-f94ee3fb9470",
+                "9732cf08-dad4-42a4-a10e-0284848724d7",
+                "5b32a4ae-24c9-c81c-e063-6394a90a867d",
+                "465e591b-4af7-4b59-a076-73bc26758eda",
+                "5b329d9b-a63d-78d7-e063-6294a90a2032"
+              ],
+              "spl_set_id": [
+                "40ae2d9a-0d95-640d-0640-f76e7e1a13cb",
+                "9ca79c97-e4e5-4297-85eb-7a9b3d8083b5",
+                "2141f08f-1623-4c88-a157-8dc4aebd3bda",
+                "cd840a2c-2a0e-4b2b-84ff-a0406bb6fa37",
+                "b0d1d50f-9023-4e2f-889f-a5febba70fa5"
+              ],
+              "package_ndc": [
+                "60505-0033-6",
+                "60505-0033-7",
+                "60505-0033-9",
+                "60505-0033-8",
+                "70954-668-10",
+                "70954-668-20",
+                "72888-268-01",
+                "72888-268-02",
+                "72888-268-03",
+                "16571-856-01",
+                "16571-856-50",
+                "16571-856-90",
+                "16571-856-11",
+                "16571-856-05",
+                "30698-006-01",
+                "30698-006-02",
+                "30698-006-03"
+              ],
+              "nui": [
+                "N0000175895",
+                "N0000009065"
+              ],
+              "pharm_class_epc": [
+                "Blood Viscosity Reducer [EPC]"
+              ],
+              "pharm_class_pe": [
+                "Hematologic Activity Alteration [PE]"
+              ],
+              "unii": [
+                "SD6QCT3TSU"
+              ]
+            }
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "JANUVIA",
+            "drugstructuredosagenumb": "100",
+            "drugstructuredosageunit": "003",
+            "drugseparatedosagenumb": "1",
+            "drugintervaldosageunitnumb": "1",
+            "drugintervaldosagedefinition": "804",
+            "drugdosagetext": "100 MG, 1X/DAY",
+            "drugdosageform": "FILM-COATED TABLET",
+            "drugadministrationroute": "048",
+            "drugstartdateformat": "102",
+            "drugstartdate": "20131101",
+            "actiondrug": "4",
+            "openfda": {
+              "application_number": [
+                "NDA021995"
+              ],
+              "brand_name": [
+                "JANUVIA"
+              ],
+              "generic_name": [
+                "SITAGLIPTIN"
+              ],
+              "manufacturer_name": [
+                "Merck Sharp & Dohme LLC"
+              ],
+              "product_ndc": [
+                "0006-0112",
+                "0006-0221",
+                "0006-0277"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "ORAL"
+              ],
+              "substance_name": [
+                "SITAGLIPTIN PHOSPHATE"
+              ],
+              "spl_id": [
+                "72d167c5-63e5-486a-933a-44bc620f3d60"
+              ],
+              "spl_set_id": [
+                "f85a48d0-0407-4c50-b0fa-7673a160bf01"
+              ],
+              "package_ndc": [
+                "0006-0221-01",
+                "0006-0221-28",
+                "0006-0221-31",
+                "0006-0221-54",
+                "0006-0112-01",
+                "0006-0112-28",
+                "0006-0112-31",
+                "0006-0112-54",
+                "0006-0277-01",
+                "0006-0277-28",
+                "0006-0277-31",
+                "0006-0277-54",
+                "0006-0277-02",
+                "0006-0277-33",
+                "0006-0277-82",
+                "0006-0277-14",
+                "0006-0277-27",
+                "0006-0277-30"
+              ],
+              "unii": [
+                "TS63EW8X6F"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

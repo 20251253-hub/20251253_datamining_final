@@ -1,0 +1,992 @@
+{
+  "pass": true,
+  "checks": [
+    {
+      "name": "source_table_schema:data/processed/public_pubchem.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "source_table_count:data/processed/public_pubchem.csv",
+      "pass": true,
+      "detail": "8"
+    },
+    {
+      "name": "source_table_schema:data/processed/public_molecules.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "source_table_count:data/processed/public_molecules.csv",
+      "pass": true,
+      "detail": "4"
+    },
+    {
+      "name": "source_table_schema:data/processed/public_mechanisms.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "source_table_count:data/processed/public_mechanisms.csv",
+      "pass": true,
+      "detail": "3"
+    },
+    {
+      "name": "source_table_schema:data/processed/public_activities.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "source_table_count:data/processed/public_activities.csv",
+      "pass": true,
+      "detail": "820"
+    },
+    {
+      "name": "source_table_schema:data/processed/public_target_components.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "source_table_count:data/processed/public_target_components.csv",
+      "pass": true,
+      "detail": "224"
+    },
+    {
+      "name": "source_table_schema:data/processed/public_assays.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "source_table_count:data/processed/public_assays.csv",
+      "pass": true,
+      "detail": "373"
+    },
+    {
+      "name": "source_table_schema:data/processed/public_documents.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "source_table_count:data/processed/public_documents.csv",
+      "pass": true,
+      "detail": "61"
+    },
+    {
+      "name": "source_table_schema:data/processed/public_uniprot.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "source_table_count:data/processed/public_uniprot.csv",
+      "pass": true,
+      "detail": "11"
+    },
+    {
+      "name": "source_table_schema:data/processed/public_reactome.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "source_table_count:data/processed/public_reactome.csv",
+      "pass": true,
+      "detail": "19"
+    },
+    {
+      "name": "source_table_schema:data/processed/public_ot_disease.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "source_table_count:data/processed/public_ot_disease.csv",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "source_table_schema:data/processed/public_ot_associations.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "source_table_count:data/processed/public_ot_associations.csv",
+      "pass": true,
+      "detail": "11"
+    },
+    {
+      "name": "source_table_schema:data/processed/public_ot_evidence.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "source_table_count:data/processed/public_ot_evidence.csv",
+      "pass": true,
+      "detail": "302"
+    },
+    {
+      "name": "raw_sha256:12d9301594d18497",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_sha256:e8189e95fc743c79",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_sha256:4360b28b37afd9ed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_sha256:0641c6c2bf55bf6a",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_sha256:a674205ad1374c59",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_sha256:1f00da0df8ca16a6",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_sha256:138079c778be1c51",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_sha256:dd131bb753f34088",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_sha256:ff5e39932d862b63",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_sha256:063feb51536392e8",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_sha256:1c317c152b1ac9db",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_sha256:12787b7cc32dda9e",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_sha256:33eecfcc4e83d2cc",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_sha256:3074f112245152da",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_sha256:89a41e8e9c8762e4",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_sha256:4a1ac02102982ccc",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_sha256:3aba194dddd599cf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_sha256:cb8b871fdb78c54a",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_sha256:c1ed55162c143ef3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_sha256:fcc4b465cbe5d90d",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_sha256:9bd5c6b48f8ba059",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_sha256:5e32ebc7ebad0f6d",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_sha256:84988f576ec93696",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_sha256:eb1d59e184e8ff1a",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_sha256:a4d80414b7673275",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_sha256:9dccfb712b20d358",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_sha256:6cc89390032ba992",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_sha256:b05e9ec6738686dd",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_sha256:e9e342a857f7be16",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_sha256:b29297d178522de9",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_sha256:6117de9526f9c189",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "row_provenance:data/processed/public_pubchem.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "row_provenance:data/processed/public_molecules.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "row_provenance:data/processed/public_mechanisms.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "row_provenance:data/processed/public_activities.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "row_provenance:data/processed/public_target_components.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "row_provenance:data/processed/public_assays.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "row_provenance:data/processed/public_documents.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "row_provenance:data/processed/public_uniprot.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "row_provenance:data/processed/public_reactome.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "row_provenance:data/processed/public_ot_disease.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "row_provenance:data/processed/public_ot_associations.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "row_provenance:data/processed/public_ot_evidence.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "public_retrieval_gaps",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "INCB_Yellow_rows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "INCB_Green_rows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "known_unresolved:PM 017",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "known_unresolved:PT 002",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "INCB_main_anchors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "selected_identity_no_mismatch",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "selected_source_live_keys",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "identity_lookup_dates",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "four_forms_exact_full_inchikey",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "salt_parent_preserved",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "activity_ids_unique",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "activity_target_species",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "activity_types",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "assay_foreign_keys",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "document_foreign_keys",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "target_foreign_keys",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "OT_evidence_unique",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "OT_exact_disease",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "OT_direct_scope",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "identifier_link_query_scope",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "identifier_link_uniprot_cross_references",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "identifier_link_normalized_association_sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "identifier_link_exact_source_rows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "identifier_link_statuses_and_channels",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "identifier_link_complete_id_coverage",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "identifier_link_summary_counts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "PGx_drug_gene_filter",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "PGx_not_exact_pair",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "clinical_evidence_unique",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "clinical_sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "clinical_scope_and_limitations",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "label_not_independent_replication",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "alprazolam_extension_separate_studies",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "clinical_primary_source_dependency",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "curated_PMIDs_present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "edge_evidence_fk",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "reported_clearance_ratio",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "reported_half_life_ratio",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no_invented_patient_data",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "missing_coverage_is_not_zero",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "matched_context_min_drugs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "figure:01_assay_coverage.png",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "figure_source:01_assay_coverage.png",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "figure:02_clinical_context.png",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "figure_source:02_clinical_context.png",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "figure:03_metabolic_connections.png",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "figure_source:03_metabolic_connections.png",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "figure:04_psychiatric_evidence.png",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "figure_source:04_psychiatric_evidence.png",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "figure:05_source_sensitivity.png",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "figure_source:05_source_sensitivity.png",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "figure:06_pgx_gap.png",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "figure_source:06_pgx_gap.png",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "class_screen_activity_count_matches_table",
+      "pass": true,
+      "detail": "3564 vs 3564"
+    },
+    {
+      "name": "class_screen_matches_chembl_reported_total",
+      "pass": true,
+      "detail": "3564 vs 3564"
+    },
+    {
+      "name": "class_screen_molecule_count_matches_table",
+      "pass": true,
+      "detail": "32 vs 32"
+    },
+    {
+      "name": "class_screen_target_count_matches_table",
+      "pass": true,
+      "detail": "236 vs 236"
+    },
+    {
+      "name": "class_screen_targets_cover_activity_rows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "class_screen_leaves_frozen_subset_untouched",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "faers_rows_match_table:pair_counts",
+      "pass": true,
+      "detail": "32 vs 32"
+    },
+    {
+      "name": "faers_rows_match_table:reports",
+      "pass": true,
+      "detail": "1456 vs 1456"
+    },
+    {
+      "name": "faers_rows_match_table:report_drugs",
+      "pass": true,
+      "detail": "25271 vs 25271"
+    },
+    {
+      "name": "faers_rows_match_table:report_reactions",
+      "pass": true,
+      "detail": "8087 vs 8087"
+    },
+    {
+      "name": "faers_rows_match_table:reaction_profiles",
+      "pass": true,
+      "detail": "150 vs 150"
+    },
+    {
+      "name": "faers_rows_match_table:demographics",
+      "pass": true,
+      "detail": "48 vs 48"
+    },
+    {
+      "name": "faers_reaction_rows_belong_to_retrieved_reports",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "faers_report_ids_are_unique_within_pair",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "faers_retrieved_counts_match_summary",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "faers_states_its_interpretation_limit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "faers_leaves_frozen_subset_untouched",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "breadth_rows_match_table:bioassay_summary",
+      "pass": true,
+      "detail": "25318 vs 25318"
+    },
+    {
+      "name": "breadth_rows_match_table:bioassay_compounds",
+      "pass": true,
+      "detail": "34 vs 34"
+    },
+    {
+      "name": "breadth_rows_match_table:string_interactions",
+      "pass": true,
+      "detail": "843 vs 843"
+    },
+    {
+      "name": "breadth_rows_match_table:kegg_drugs",
+      "pass": true,
+      "detail": "49 vs 49"
+    },
+    {
+      "name": "breadth_rows_match_table:kegg_pathways",
+      "pass": true,
+      "detail": "40 vs 40"
+    },
+    {
+      "name": "breadth_bioassay_rows_sum_to_per_compound_coverage",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "breadth_bioassay_outcomes_sum_within_rows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "breadth_string_edges_are_unordered_and_unique",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "breadth_string_gaba_cyp_count_matches_table",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "breadth_states_its_interpretation_limit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "breadth_leaves_frozen_subset_untouched",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "background_rows_match_table:faers_background_reports",
+      "pass": true,
+      "detail": "20606 vs 20606"
+    },
+    {
+      "name": "background_rows_match_table:faers_background_reactions",
+      "pass": true,
+      "detail": "120814 vs 120814"
+    },
+    {
+      "name": "background_rows_match_table:faers_profile_comparison",
+      "pass": true,
+      "detail": "354 vs 354"
+    },
+    {
+      "name": "background_cohort_counts_match_summary",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "background_cohorts_are_the_three_benzodiazepines_and_the_partner",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "background_comparison_shares_are_percentages",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "background_comparison_difference_is_the_stated_subtraction",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "background_comparison_pairs_are_the_three_core_pairs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "background_sample_is_spread_over_years",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "background_names_its_sampling_basis",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "background_states_its_interpretation_limit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "background_leaves_frozen_subset_untouched",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "depth_rows_match_table:depth_chembl_activities",
+      "pass": true,
+      "detail": "13105 vs 13105"
+    },
+    {
+      "name": "depth_rows_match_table:depth_chembl_coverage",
+      "pass": true,
+      "detail": "33 vs 33"
+    },
+    {
+      "name": "depth_rows_match_table:depth_labels",
+      "pass": true,
+      "detail": "99 vs 99"
+    },
+    {
+      "name": "depth_rows_match_table:depth_label_interactions",
+      "pass": true,
+      "detail": "293 vs 293"
+    },
+    {
+      "name": "depth_rows_match_table:depth_trials",
+      "pass": true,
+      "detail": "1355 vs 1355"
+    },
+    {
+      "name": "depth_activity_rows_sum_to_per_compound_coverage",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "depth_retrieved_never_exceeds_reported",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "depth_human_records_are_a_subset_of_all_records",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "depth_human_subset_matches_the_activity_table",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "depth_label_partner_mentions_match_the_table",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "depth_trial_partner_mentions_match_the_table",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "depth_states_its_interpretation_limit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "depth_leaves_frozen_subset_untouched",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "offline_replay": {
+    "performed": false
+  },
+  "verified_artifacts": {
+    "data/curated/candidate_screen.csv": "4f93966730f59494347469c316f5b0bc97ff36312dcc2973c17adc375c3772eb",
+    "data/curated/clinical_evidence.csv": "c56f71d979e26f5b3633a67c80658c5e44298c9555e8c224107ceda450d0f941",
+    "data/curated/clinical_measurements.csv": "cb3dbf134575fe7feb8b651da627473342b329d80de950909005b1ca78e4db27",
+    "data/curated/mechanistic_edges.csv": "122cbe6cee26f46b6bc15dcc8832be6cef3fb790284a0e555485f346cd1fe9ad",
+    "data/processed/benzo_class_activities.csv": "87389e5f757df91347cd8d4c1683fad9473361650c23ad112db6d0a79a73f62b",
+    "data/processed/benzo_class_molecules.csv": "9bbd653e4acf28f07accebd016468d7e877e13ac84599dd42966f8c89387c5ba",
+    "data/processed/benzo_class_targets.csv": "876033988b511f91c9b419a9fda03e4a474741b06bae3ab48b4ada70f62b4547",
+    "data/processed/breadth_bioassay_compounds.csv": "3ee34201cb83cf16875c30a48bbb3eac3c33ddad1aadc2c05caba89e8d8d7ce8",
+    "data/processed/breadth_bioassay_summary.csv": "ef0fc36b4a2e1bd015c1d85be83b93006635c30e31509f90fbb2a1e801574dc6",
+    "data/processed/breadth_kegg_drugs.csv": "ff32cc6f2835db89967f04e9fb260e5e1fb374f55bb5ade04f1a47dd22063e44",
+    "data/processed/breadth_kegg_pathways.csv": "c6e734cc0338a0eedf50e2a4f912435177ebef751555ee66c8dee0001ebbb709",
+    "data/processed/breadth_string_interactions.csv": "9eae6b8d578b6a95c385466c39e378ee69847d8f0712fba00dec8ff635efcff0",
+    "data/processed/clinpgx_annotations.csv": "e6ca3d2f917d89fe572e7fb5ff40b9e900e227918465b7df2fbb5e6e6423d424",
+    "data/processed/cpic_pairs.csv": "ca31eddb74ea2c2de3184ac36d89924013d338b435e4feafe9a536dd34185b23",
+    "data/processed/depth_chembl_activities.csv": "7b0a25c36bfa0eaa482d9b2d2544607d012457c660d5107b0a04b9d664ff526c",
+    "data/processed/depth_chembl_coverage.csv": "150c5133f697f942015391cb1416b464be51a4988978c72506017473133834dd",
+    "data/processed/depth_label_interactions.csv": "228c85a9bf15fe3dbb6b8d5d03164cf56eb9112f4306add76ed06488801b9cee",
+    "data/processed/depth_labels.csv": "f0b02ddf84940c2cc867b557f1708eea424c16bc74665d3bb95e07307e7fb110",
+    "data/processed/depth_trials.csv": "1acfff6453c12aeb3edf1d6fd5017c2604b06d5aca4ca2df98410714f2a84558",
+    "data/processed/faers_background_reactions.csv": "c96c69fdf62c090728e78c37546fe28fcacc9b373f417a6e8846c61258b46be2",
+    "data/processed/faers_background_reports.csv": "bf752075b34e8c8e18135a6a0bb438dbd0cf42e8794192d48ed58d4238aeb95d",
+    "data/processed/faers_demographics.csv": "1b26618bf38dc3b95d07c7b977a05a17210e4af9f698f2bad3f509144ff8b0f1",
+    "data/processed/faers_pair_counts.csv": "ceceaee4cf538ba1ae275208002c4c697621b94f1c8c41ace1216d2db8a410a1",
+    "data/processed/faers_profile_comparison.csv": "fe26cc6c4ae494d6849cb7306044b0fd020f10c8a9406955c55100606cf6fd39",
+    "data/processed/faers_reaction_profiles.csv": "feeaa7f05a79b9d06163748b35576a62707ab78ecd881f364926be7d061ecd8a",
+    "data/processed/faers_report_drugs.csv": "f4bbdb4e0d9fe952d8c354d5a1c7fdcd1dc44b6627fc5d19e59b2c51d1bd8347",
+    "data/processed/faers_report_reactions.csv": "f6d390321a6c0fbf4e523ddbb6ef4910de1c31b3c043037b58552827b48b9600",
+    "data/processed/faers_reports.csv": "aecb5f0188e6b85ffd5ea2389a0f05e33f5b35d97532e70d4b362f820b618e8f",
+    "data/processed/incb_records.csv": "649be81a926403997821912b519d72fbfc7bca3adf757d480126544641e7af83",
+    "data/processed/literature_metadata.csv": "d80b58b51deb70ddf67265a984c7ad1a411e7a11a8075ef297d5690791de8656",
+    "data/processed/public_activities.csv": "58b47af736a2e2dbc696dadedc458ba3312aaaabf5fe1be358aa88201153c7c3",
+    "data/processed/public_assays.csv": "cdaf278ed659d00ac7607df29125b643bf3f5dd919d83c361965743d879bb7fd",
+    "data/processed/public_documents.csv": "ba9233049f53a6a1508ee997168d8e783a04c7c4d279132ed41b91ecbfc1d0a8",
+    "data/processed/public_mechanisms.csv": "fca6f1311d125dbce13aabe13fbe04905036af09c18fdac3f06eebf65bf6daf2",
+    "data/processed/public_molecules.csv": "bc61bc96572fbf16b195f8b1e5339ecc43824ab5472509feadd5833482aa21e9",
+    "data/processed/public_ot_associations.csv": "5ad5477181f5e5f94338e34df77e945534fcbbce66fe2d98e49b5e2687d57c81",
+    "data/processed/public_ot_disease.csv": "49ef65e45110a4775fe4c0e135534313901ab6b95303e0ccdcb019b9b8fe3e6d",
+    "data/processed/public_ot_evidence.csv": "da6701185768bfa1671ea0de81f8b4ff77111f681c002a1e015fbdd02c7f81bb",
+    "data/processed/public_pubchem.csv": "aa825d670e354aabce9822ea520d9977d5265c88b9c4379d021593d9b596c622",
+    "data/processed/public_reactome.csv": "e83065641ee21e79a58f01a913a0fc30b9def844a499400514854821434b92e2",
+    "data/processed/public_target_components.csv": "fe3313fedffde8a91e166412eae84656a440737e21d7c885b037e11ac4fb6fa1",
+    "data/processed/public_uniprot.csv": "3591bb2f3651c0e9ec513ca267d5aae1c7913085f23646349e57deefeb4627c2",
+    "data/processed/selected_compounds.csv": "67544369e7331a6c587263901d8b928b34b15a4fd9a58fcdc93401fec1b00658",
+    "data/provenance/benzo_class_requests.jsonl": "37a9496f628b7fe8605d319d91eff0ed6aa77ce689ff34855320477a9c57436e",
+    "data/provenance/breadth_requests.jsonl": "e94a0374cd3ed01bc61d39341c807970da1da4e369129900bc92bbc53884af2a",
+    "data/provenance/depth_requests.jsonl": "acb43ec0a25313ed4bd5daf190131dc906ec4502b8d5eac53d3d5ababc0c59ec",
+    "data/provenance/faers_background_requests.jsonl": "51edbda56d005047f2c26ada6b3354d25c9a3196ea7b9fbd9d93df9790e84db3",
+    "data/provenance/faers_requests.jsonl": "ddb3733e384bdbb4482527571ee43eee5e4a8c150e04a538d2dbd2ec49042387",
+    "data/provenance/public_requests.jsonl": "8129706366f03fba48ab3b7a4fc248cd938f589b3aee3f70fc79515d2d3db8a1",
+    "data/provenance/public_retrieval_summary.json": "0815fafd1c550ab8345b0d3ac987e7407095234e475c6a164e1a236bc6d113c4",
+    "data/raw/public/opentargets/direct-associations-6cc89390032ba992.json": "a7ff4ee92079aba8c2cae232b352012f31b9e20155eb5e96696432400296ace0",
+    "data/raw/public/uniprot/reviewed-human-genes-138079c778be1c51.json": "0dd7035362e106f795d1a908ae7e3c4215b45453cabcb6646bcf32c1b9b9a3f2",
+    "experiment/acquire_breadth_sources.py": "3c8111a4dd692612641ab4a082509321a3a3259294ce1463ce7e625137cca071",
+    "experiment/acquire_depth_sources.py": "9273362ea99a988e8b090278f1814eceeff29f24835e2ab4ef57acc1b931f424",
+    "experiment/acquire_faers.py": "9b14283da2171db7dfcb0c7c2420630ca9314f5af7c0a3d9a04c8fc6c7d1ebad",
+    "experiment/acquire_faers_background.py": "1f83a0de128fd6396e6ac13a878219f80dcf424b4a34386dbfb481d8b5885337",
+    "experiment/acquire_public.py": "4908129aa24f3d12d96260aa30403ed093bcfe04c483ea7d2190d474104539d1",
+    "experiment/acquire_support.py": "50311928f282c07bb9485219c24c3f8994956c4c3566ef44e0dac4536a85371d",
+    "experiment/analyze.py": "23b27b0532a171674b25dc298dbf3837baff71dff8ebe4e8200724aa9115911f",
+    "experiment/curate_evidence.py": "82b11355723a3758162e0671ae6da7bfd709e5523dc485121a4d1b48a4a7e612",
+    "experiment/figures/01_assay_coverage.png": "c0d2352c6af8dc1233c94bd74a40b9dd5bbe3a0a179a242b34683b5c81734b13",
+    "experiment/figures/02_clinical_context.png": "2dcfd33da22b4485bc013b7592803204376c289cde18b8e6eb5da387dac8cd80",
+    "experiment/figures/03_metabolic_connections.png": "deacf6a842a827e7dcb035cd44d62cd531a694b91557ae1d0ff436c3176e2c14",
+    "experiment/figures/04_psychiatric_evidence.png": "1bd9608d57d624acd08fba955502076a275a8bcd195e55910e2fb52ebaa786be",
+    "experiment/figures/05_source_sensitivity.png": "d53d3b993b647e8b76ef90d335caac3c01a8e4e09d6bd63888fd081ee6280bd5",
+    "experiment/figures/06_pgx_gap.png": "80f079608260f46b6a147b6e9131a5ba412461a6325888292410bc2f71fe766d",
+    "experiment/http_cache.py": "c29fc9a14181f0deefb019270c769b16d34cbea99bf83a28bc39359af0ae9c17",
+    "experiment/prepare_inputs.py": "49b5e5bb7f9e79512ab1342ea6b9dfc8fa2c10be3f58a79dfb95c7bc6a886076",
+    "experiment/regenerate_report.py": "d3db6376b3d2e311376810a835a44a63da421e6798a0bbb159b497c8939cba29",
+    "experiment/render_report.py": "050e62a98e8cb80f46b836d32525154e2842fe29065abd63e71b8796c1d1c800",
+    "experiment/reproduce_report.py": "3e1fda83c9961fcb701dd75fd2fc28c6cd729c58f68ffd5575da30dd913e8d74",
+    "experiment/results/analysis_summary.json": "e6f32aafc89cf2ef2eb94ad10cbaf7d5b946bca1037e299e9f3470165e70200b",
+    "experiment/results/benzodiazepine_class_screen.json": "475a7638533ad0f53f5eb06ea2fb1e0f19e5f11ceb0c0d0fa9f1a71fb3d809ef",
+    "experiment/results/breadth_sources.json": "46e3fd999c6a4e6b18f19538e05ef68ceec0450e92f4db5db7cf88c5a9bf188c",
+    "experiment/results/depth_sources.json": "a5978f401c739ea8ceeba40d8358324ad9a3ab5e10a09ef0b243b5778e2ecb2d",
+    "experiment/results/faers_background.json": "b2c4c1d0833e00d6297f0895addc47fe239d1afe1c30a5b33d7fd8f38c400974",
+    "experiment/results/faers_screen.json": "c841b9230fb8ca3fa0a0798d10c626b87cffd5b647e1d1b53e88d875a7478276",
+    "experiment/results/figure_manifest.json": "a51c8691b7352bcbd2ceddb938594309628479ae96d9b3b178f40d11d774f606",
+    "experiment/results/tables/activities_with_context.csv": "0f9cbd08dd9d5fd1238dd45b11569d5bb4aa6af411bff6395aa8a5a9abfb87d2",
+    "experiment/results/tables/activity_filter_audit.csv": "f498f11862a9de7c0a8d6b52a2639d5ab8344ca27e366801749d5d9b59284502",
+    "experiment/results/tables/activity_status_counts.csv": "2e1489c27777ddc97ae1b324c035a98e037ab490b508280badc7563da0f673e3",
+    "experiment/results/tables/chemical_gene_pathway_links.csv": "a64b6b83e4dbcf0e9affd1a9fca2765d4904eee18356666cc00f0a83cd820850",
+    "experiment/results/tables/clinical_claim_sensitivity.csv": "4e2dd40432e71c26a0da09e82ef29f918c6c639479e6b004a2f5dd21eb29ed45",
+    "experiment/results/tables/clinical_evidence_matrix.csv": "d2fd063e290d57e9370575d806bbd0f9946ea27efae64521b6cb25c46bb7a5b1",
+    "experiment/results/tables/clinical_measurement_ratios.csv": "c49919189da4dec180aa4ffc1bd8d7e6620aeb3342dad71eca759afa83e11b51",
+    "experiment/results/tables/clinical_source_independence.csv": "0d66381deafac3d4445595959c86fb158412683e75bff351436e3d401346fd8b",
+    "experiment/results/tables/drug_target_mechanisms.csv": "71b9a0882f54abfc4ca19c80b17ba140b973618875baf5026fc82473cdb2694a",
+    "experiment/results/tables/identity_audit.csv": "e486be5eea8fbcc14d51a125b2011ab86024c122f2e4d6238937bc60563e70e3",
+    "experiment/results/tables/leave_one_source_group_out.csv": "fdab342fb4928ba308de757260c48dbfe7c6d773556c88737b396ca2ba567096",
+    "experiment/results/tables/matched_assay_contexts.csv": "38016d907919a7b8de1dedbc0d23d398bd9098c9a28981bfbc01d86603bcd06f",
+    "experiment/results/tables/matched_screening_contexts.csv": "dd6e294f594b7d0160bd5aa1901653b8a0f468582bee2cb2b59076dfe2d3fed2",
+    "experiment/results/tables/metabolic_gene_edges.csv": "6315a2421928ddf8665bc4380307e9f8425586a1388d0ccf9fd07e349dd83a64",
+    "experiment/results/tables/pgx_evidence_map.csv": "c64acbeddb45cdcd88215d66c4705c90c8064ba2aae00ee68dedb279b5556a5d",
+    "experiment/results/tables/protein_disease_identifier_links.csv": "f991affa4b90e5e532c51ec6eccb020355ab44d3ec662eda223aeebd530cceab",
+    "experiment/results/tables/psychiatric_association_scores.csv": "7240ff81cc6aca784ef10e047c882d40ef6d39343bcf77d163753a9c6d12e8e1",
+    "experiment/results/tables/psychiatric_evidence_sources.csv": "0e18673225f9647e7b13c7513a6503d4abcef464dfc9abdeb8711f335328d96f",
+    "experiment/results/tables/quantitative_filter_sensitivity.csv": "da4bf66df15670b2fbb07b310b41948912040b88d199eab39d840ab73403dc8d",
+    "experiment/results/tables/sensitivity_matched_contexts.csv": "5b438f000f69cf6f729024cfd7e2283a948acb37411cea88f48108966fc2895d",
+    "experiment/results/tables/source_coverage.csv": "c82142ba1a2d8be7e9394da442c825981bf243c7477a7850cc43178d22c6a2c3",
+    "experiment/results/tables/source_form_coverage.csv": "a814c2333878b9a1fdab273897856f60138779b09fdf02facb5898a4d0f99de1",
+    "experiment/results/tables/target_gene_map.csv": "5093077e5e12e68b0bb9170c065aebdfec6133a23f2791c7b48046803d16669e",
+    "experiment/results/tables/target_overlap.csv": "87785429475eb64b538bae65d42670df84a36e1e622663ee976538b78e63f14c",
+    "experiment/run.py": "4e3526aedf5204c48e6f8f99634fd2262f8725411e8789e62b121ae9f79ba94f",
+    "experiment/screen_benzodiazepine_class.py": "a30bad03835751318e609cccc61536c242c2ca2bc5b0c84a1659f47a38550e12",
+    "experiment/verify.py": "9266c0f63a8e0d5ef1c27c570dfef62c059a573f19e2edd91c16885edf067ce7",
+    "experiment/verify_raw_normalization.py": "7fb9a238c41bae862c0eef877a1d16e706d890f35d298494b1b76ae73b44de6e",
+    "experiment/verify_report.py": "f8dfff0a91be11d7e1b1763d9c75d0357c4c948ce3185ea47c1c0f907a2991cc"
+  },
+  "limits": [
+    "Checks validate data contracts and replay, not biological truth or clinical utility.",
+    "Original source identity and evidence interpretation still require expert scientific review.",
+    "This analysis verifier does not test Solar Pro4 authorship or report page count; use experiment/verify_report.py for document checks."
+  ]
+}

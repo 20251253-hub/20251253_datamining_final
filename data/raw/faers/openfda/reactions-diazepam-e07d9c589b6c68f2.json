@@ -1,0 +1,410 @@
+{
+  "meta": {
+    "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+    "terms": "https://open.fda.gov/terms/",
+    "license": "https://open.fda.gov/license/",
+    "last_updated": "2026-10-28"
+  },
+  "results": [
+    {
+      "term": "DRUG INTERACTION",
+      "count": 113
+    },
+    {
+      "term": "HYPOTENSION",
+      "count": 82
+    },
+    {
+      "term": "BLOOD CREATINE PHOSPHOKINASE INCREASED",
+      "count": 72
+    },
+    {
+      "term": "SEROTONIN SYNDROME",
+      "count": 68
+    },
+    {
+      "term": "ALANINE AMINOTRANSFERASE INCREASED",
+      "count": 66
+    },
+    {
+      "term": "BLOOD LACTATE DEHYDROGENASE INCREASED",
+      "count": 64
+    },
+    {
+      "term": "TROPONIN INCREASED",
+      "count": 64
+    },
+    {
+      "term": "TOXIC ENCEPHALOPATHY",
+      "count": 62
+    },
+    {
+      "term": "AMYLASE INCREASED",
+      "count": 59
+    },
+    {
+      "term": "BLOOD POTASSIUM INCREASED",
+      "count": 59
+    },
+    {
+      "term": "MYOGLOBIN URINE PRESENT",
+      "count": 59
+    },
+    {
+      "term": "TOXICITY TO VARIOUS AGENTS",
+      "count": 54
+    },
+    {
+      "term": "OVERDOSE",
+      "count": 37
+    },
+    {
+      "term": "ANXIETY",
+      "count": 28
+    },
+    {
+      "term": "COMPLETED SUICIDE",
+      "count": 27
+    },
+    {
+      "term": "SUICIDE ATTEMPT",
+      "count": 24
+    },
+    {
+      "term": "DEPRESSION",
+      "count": 22
+    },
+    {
+      "term": "INTENTIONAL OVERDOSE",
+      "count": 22
+    },
+    {
+      "term": "OFF LABEL USE",
+      "count": 22
+    },
+    {
+      "term": "DRUG LEVEL BELOW THERAPEUTIC",
+      "count": 20
+    },
+    {
+      "term": "MENTAL IMPAIRMENT",
+      "count": 20
+    },
+    {
+      "term": "SOMNOLENCE",
+      "count": 20
+    },
+    {
+      "term": "BRADYCARDIA",
+      "count": 19
+    },
+    {
+      "term": "CARDIOMYOPATHY",
+      "count": 19
+    },
+    {
+      "term": "DELIRIUM",
+      "count": 19
+    },
+    {
+      "term": "RESPIRATORY FAILURE",
+      "count": 19
+    },
+    {
+      "term": "SCHIZOPHRENIA",
+      "count": 19
+    },
+    {
+      "term": "BRAIN INJURY",
+      "count": 18
+    },
+    {
+      "term": "CARDIOGENIC SHOCK",
+      "count": 18
+    },
+    {
+      "term": "ENCEPHALITIS TOXIC",
+      "count": 18
+    },
+    {
+      "term": "HYPOTHERMIA",
+      "count": 18
+    },
+    {
+      "term": "PERICARDIAL EFFUSION",
+      "count": 18
+    },
+    {
+      "term": "SEPTIC SHOCK",
+      "count": 18
+    },
+    {
+      "term": "CARDIAC DYSFUNCTION",
+      "count": 17
+    },
+    {
+      "term": "COMA SCALE ABNORMAL",
+      "count": 17
+    },
+    {
+      "term": "HYPOXIA",
+      "count": 17
+    },
+    {
+      "term": "RHABDOMYOLYSIS",
+      "count": 16
+    },
+    {
+      "term": "CHEST PAIN",
+      "count": 15
+    },
+    {
+      "term": "DEATH",
+      "count": 15
+    },
+    {
+      "term": "ELECTROCARDIOGRAM QT PROLONGED",
+      "count": 15
+    },
+    {
+      "term": "FATIGUE",
+      "count": 15
+    },
+    {
+      "term": "CARDIO-RESPIRATORY ARREST",
+      "count": 13
+    },
+    {
+      "term": "CONGESTIVE CARDIOMYOPATHY",
+      "count": 13
+    },
+    {
+      "term": "DRUG DEPENDENCE",
+      "count": 13
+    },
+    {
+      "term": "INSOMNIA",
+      "count": 13
+    },
+    {
+      "term": "INTENTIONAL SELF-INJURY",
+      "count": 13
+    },
+    {
+      "term": "MENTAL DISORDER",
+      "count": 13
+    },
+    {
+      "term": "DRUG INEFFECTIVE",
+      "count": 12
+    },
+    {
+      "term": "COMA",
+      "count": 11
+    },
+    {
+      "term": "NAUSEA",
+      "count": 11
+    },
+    {
+      "term": "ACCIDENTAL OVERDOSE",
+      "count": 10
+    },
+    {
+      "term": "CONDITION AGGRAVATED",
+      "count": 10
+    },
+    {
+      "term": "NEUROLEPTIC MALIGNANT SYNDROME",
+      "count": 10
+    },
+    {
+      "term": "PERSONALITY DISORDER",
+      "count": 10
+    },
+    {
+      "term": "SUICIDAL IDEATION",
+      "count": 10
+    },
+    {
+      "term": "AGGRESSION",
+      "count": 9
+    },
+    {
+      "term": "BALANCE DISORDER",
+      "count": 9
+    },
+    {
+      "term": "HEART RATE INCREASED",
+      "count": 9
+    },
+    {
+      "term": "NEUTROPENIA",
+      "count": 9
+    },
+    {
+      "term": "PAIN",
+      "count": 9
+    },
+    {
+      "term": "PULMONARY EMBOLISM",
+      "count": 9
+    },
+    {
+      "term": "TREATMENT NONCOMPLIANCE",
+      "count": 9
+    },
+    {
+      "term": "VOMITING",
+      "count": 9
+    },
+    {
+      "term": "ACUTE RESPIRATORY DISTRESS SYNDROME",
+      "count": 8
+    },
+    {
+      "term": "CARDIAC FAILURE ACUTE",
+      "count": 8
+    },
+    {
+      "term": "LYMPHOCYTE COUNT DECREASED",
+      "count": 8
+    },
+    {
+      "term": "RESPIRATORY DEPRESSION",
+      "count": 8
+    },
+    {
+      "term": "WHITE BLOOD CELL COUNT DECREASED",
+      "count": 8
+    },
+    {
+      "term": "WHITE BLOOD CELL COUNT INCREASED",
+      "count": 8
+    },
+    {
+      "term": "CATATONIA",
+      "count": 7
+    },
+    {
+      "term": "COGNITIVE DISORDER",
+      "count": 7
+    },
+    {
+      "term": "DECREASED APPETITE",
+      "count": 7
+    },
+    {
+      "term": "DELUSION",
+      "count": 7
+    },
+    {
+      "term": "HAEMOGLOBIN DECREASED",
+      "count": 7
+    },
+    {
+      "term": "HANGING",
+      "count": 7
+    },
+    {
+      "term": "MEMORY IMPAIRMENT",
+      "count": 7
+    },
+    {
+      "term": "PARKINSONISM",
+      "count": 7
+    },
+    {
+      "term": "SALIVARY HYPERSECRETION",
+      "count": 7
+    },
+    {
+      "term": "ADVERSE DRUG REACTION",
+      "count": 6
+    },
+    {
+      "term": "AKATHISIA",
+      "count": 6
+    },
+    {
+      "term": "ASTHENIA",
+      "count": 6
+    },
+    {
+      "term": "BLOOD GLUCOSE INCREASED",
+      "count": 6
+    },
+    {
+      "term": "BUNDLE BRANCH BLOCK LEFT",
+      "count": 6
+    },
+    {
+      "term": "DEPRESSED LEVEL OF CONSCIOUSNESS",
+      "count": 6
+    },
+    {
+      "term": "DIARRHOEA",
+      "count": 6
+    },
+    {
+      "term": "DISTURBANCE IN ATTENTION",
+      "count": 6
+    },
+    {
+      "term": "DRUG ABUSE",
+      "count": 6
+    },
+    {
+      "term": "EOSINOPHIL COUNT INCREASED",
+      "count": 6
+    },
+    {
+      "term": "HEPATIC CYTOLYSIS",
+      "count": 6
+    },
+    {
+      "term": "PSYCHOTIC DISORDER",
+      "count": 6
+    },
+    {
+      "term": "PULMONARY OEDEMA",
+      "count": 6
+    },
+    {
+      "term": "PYREXIA",
+      "count": 6
+    },
+    {
+      "term": "THERAPEUTIC PRODUCT EFFECT INCOMPLETE",
+      "count": 6
+    },
+    {
+      "term": "URINARY TRACT INFECTION",
+      "count": 6
+    },
+    {
+      "term": "WEIGHT INCREASED",
+      "count": 6
+    },
+    {
+      "term": "ANTIPSYCHOTIC DRUG LEVEL ABOVE THERAPEUTIC",
+      "count": 5
+    },
+    {
+      "term": "BACK PAIN",
+      "count": 5
+    },
+    {
+      "term": "BEHAVIOUR DISORDER",
+      "count": 5
+    },
+    {
+      "term": "BLOOD ALBUMIN DECREASED",
+      "count": 5
+    },
+    {
+      "term": "BLOOD CREATININE INCREASED",
+      "count": 5
+    }
+  ]
+}

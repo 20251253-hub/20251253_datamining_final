@@ -1,0 +1,33 @@
+benzodiazepine,partner,reports_with_benzodiazepine,reports_with_partner,reports_with_both,share_of_benzodiazepine_reports,share_of_partner_reports,incb_ids_code,incb_schedule
+lorazepam,fluvoxamine,141161,6609,670,0.00475,0.10138,PL 004,Schedule IV
+clonazepam,fluvoxamine,124442,6609,658,0.00529,0.09956,PC 005,Schedule IV
+diazepam,fluvoxamine,93498,6609,426,0.00456,0.06446,PD 006,Schedule IV
+alprazolam,fluvoxamine,121070,6609,360,0.00297,0.05447,PA 004,Schedule IV
+zolpidem,fluvoxamine,80095,6609,337,0.00421,0.05099,PZ 002,Schedule IV
+midazolam,fluvoxamine,31950,6609,160,0.00501,0.02421,PM 016,Schedule IV
+flunitrazepam,fluvoxamine,3901,6609,106,0.02717,0.01604,PF 002,Schedule III
+oxazepam,fluvoxamine,22832,6609,106,0.00464,0.01604,PO 001,Schedule IV
+bromazepam,fluvoxamine,12992,6609,62,0.00477,0.00938,PB 003,Schedule IV
+flurazepam,fluvoxamine,2948,6609,49,0.01662,0.00741,PF 003,Schedule IV
+temazepam,fluvoxamine,31870,6609,37,0.00116,0.0056,PT 003,Schedule IV
+triazolam,fluvoxamine,4190,6609,36,0.00859,0.00545,PT 005,Schedule IV
+ethyl loflazepate,fluvoxamine,824,6609,29,0.03519,0.00439,PE 004,Schedule IV
+nitrazepam,fluvoxamine,4320,6609,29,0.00671,0.00439,PN 002,Schedule IV
+delorazepam,fluvoxamine,2162,6609,25,0.01156,0.00378,PD 005,Schedule IV
+estazolam,fluvoxamine,2153,6609,24,0.01115,0.00363,PE 003,Schedule IV
+lormetazepam,fluvoxamine,6630,6609,18,0.00271,0.00272,PL 005,Schedule IV
+clotiazepam,fluvoxamine,1010,6609,16,0.01584,0.00242,PC 007,Schedule IV
+nordazepam,fluvoxamine,2718,6609,15,0.00552,0.00227,PN 003,Schedule IV
+prazepam,fluvoxamine,3039,6609,9,0.00296,0.00136,PP 016,Schedule IV
+cloxazolam,fluvoxamine,323,6609,8,0.02477,0.00121,PC 008,Schedule IV
+fludiazepam,fluvoxamine,81,6609,2,0.02469,0.0003,PF 001,Schedule IV
+haloxazolam,fluvoxamine,25,6609,2,0.08,0.0003,PH 002,Schedule IV
+medazepam,fluvoxamine,99,6609,2,0.0202,0.0003,PM 010,Schedule IV
+nimetazepam,fluvoxamine,24,6609,1,0.04167,0.00015,PN 001,Schedule IV
+oxazolam,fluvoxamine,68,6609,1,0.01471,0.00015,PO 002,Schedule IV
+tetrazepam,fluvoxamine,909,6609,1,0.0011,0.00015,PT 004,Schedule IV
+camazepam,fluvoxamine,4,6609,0,0.0,0.0,PC 002,Schedule IV
+halazepam,fluvoxamine,26,6609,0,0.0,0.0,PH 001,Schedule IV
+ketazolam,fluvoxamine,80,6609,0,0.0,0.0,PK 001,Schedule IV
+loprazolam,fluvoxamine,409,6609,0,0.0,0.0,PL 003,Schedule IV
+pinazepam,fluvoxamine,11,6609,0,0.0,0.0,PP 015,Schedule IV

@@ -1,0 +1,410 @@
+{
+  "meta": {
+    "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+    "terms": "https://open.fda.gov/terms/",
+    "license": "https://open.fda.gov/license/",
+    "last_updated": "2026-10-28"
+  },
+  "results": [
+    {
+      "term": "DRUG INTERACTION",
+      "count": 46
+    },
+    {
+      "term": "ANXIETY",
+      "count": 41
+    },
+    {
+      "term": "TOXICITY TO VARIOUS AGENTS",
+      "count": 40
+    },
+    {
+      "term": "DRUG INEFFECTIVE",
+      "count": 38
+    },
+    {
+      "term": "COMPLETED SUICIDE",
+      "count": 37
+    },
+    {
+      "term": "DEPRESSION",
+      "count": 23
+    },
+    {
+      "term": "SUICIDAL IDEATION",
+      "count": 22
+    },
+    {
+      "term": "ELECTROCARDIOGRAM QT PROLONGED",
+      "count": 19
+    },
+    {
+      "term": "NAUSEA",
+      "count": 19
+    },
+    {
+      "term": "DRUG ABUSE",
+      "count": 18
+    },
+    {
+      "term": "OFF LABEL USE",
+      "count": 17
+    },
+    {
+      "term": "SOMNOLENCE",
+      "count": 17
+    },
+    {
+      "term": "CARDIOMEGALY",
+      "count": 14
+    },
+    {
+      "term": "CONDITION AGGRAVATED",
+      "count": 14
+    },
+    {
+      "term": "ACUTE KIDNEY INJURY",
+      "count": 12
+    },
+    {
+      "term": "INSOMNIA",
+      "count": 12
+    },
+    {
+      "term": "ASTHENIA",
+      "count": 11
+    },
+    {
+      "term": "INTENTIONAL OVERDOSE",
+      "count": 11
+    },
+    {
+      "term": "TREMOR",
+      "count": 11
+    },
+    {
+      "term": "DIZZINESS",
+      "count": 10
+    },
+    {
+      "term": "DYSPHORIA",
+      "count": 10
+    },
+    {
+      "term": "FALL",
+      "count": 10
+    },
+    {
+      "term": "FATIGUE",
+      "count": 10
+    },
+    {
+      "term": "AGITATION",
+      "count": 9
+    },
+    {
+      "term": "DRUG WITHDRAWAL SYNDROME",
+      "count": 9
+    },
+    {
+      "term": "PARAESTHESIA",
+      "count": 9
+    },
+    {
+      "term": "WEIGHT DECREASED",
+      "count": 9
+    },
+    {
+      "term": "CARDIAC FAILURE ACUTE",
+      "count": 8
+    },
+    {
+      "term": "COUGH",
+      "count": 8
+    },
+    {
+      "term": "DEPERSONALISATION",
+      "count": 8
+    },
+    {
+      "term": "HEADACHE",
+      "count": 8
+    },
+    {
+      "term": "METABOLIC ACIDOSIS",
+      "count": 8
+    },
+    {
+      "term": "OBSESSIVE-COMPULSIVE DISORDER",
+      "count": 8
+    },
+    {
+      "term": "OVERDOSE",
+      "count": 8
+    },
+    {
+      "term": "RESPIRATORY DEPRESSION",
+      "count": 8
+    },
+    {
+      "term": "SOPOR",
+      "count": 8
+    },
+    {
+      "term": "AGGRESSION",
+      "count": 7
+    },
+    {
+      "term": "ALTERED STATE OF CONSCIOUSNESS",
+      "count": 7
+    },
+    {
+      "term": "CHRONIC KIDNEY DISEASE",
+      "count": 7
+    },
+    {
+      "term": "DRUG DEPENDENCE",
+      "count": 7
+    },
+    {
+      "term": "DRUG SCREEN FALSE POSITIVE",
+      "count": 7
+    },
+    {
+      "term": "HYPERHIDROSIS",
+      "count": 7
+    },
+    {
+      "term": "PAIN",
+      "count": 7
+    },
+    {
+      "term": "RASH",
+      "count": 7
+    },
+    {
+      "term": "SINUS BRADYCARDIA",
+      "count": 7
+    },
+    {
+      "term": "SUICIDE ATTEMPT",
+      "count": 7
+    },
+    {
+      "term": "ATAXIA",
+      "count": 6
+    },
+    {
+      "term": "BLOOD CREATINE PHOSPHOKINASE INCREASED",
+      "count": 6
+    },
+    {
+      "term": "BRADYCARDIA",
+      "count": 6
+    },
+    {
+      "term": "CARDIO-RESPIRATORY ARREST",
+      "count": 6
+    },
+    {
+      "term": "CHILLS",
+      "count": 6
+    },
+    {
+      "term": "CONFUSIONAL STATE",
+      "count": 6
+    },
+    {
+      "term": "DIARRHOEA",
+      "count": 6
+    },
+    {
+      "term": "GAIT DISTURBANCE",
+      "count": 6
+    },
+    {
+      "term": "HAEMODYNAMIC INSTABILITY",
+      "count": 6
+    },
+    {
+      "term": "HALLUCINATION",
+      "count": 6
+    },
+    {
+      "term": "HYPERTENSION",
+      "count": 6
+    },
+    {
+      "term": "LETHARGY",
+      "count": 6
+    },
+    {
+      "term": "MALAISE",
+      "count": 6
+    },
+    {
+      "term": "OEDEMA PERIPHERAL",
+      "count": 6
+    },
+    {
+      "term": "PARANOIA",
+      "count": 6
+    },
+    {
+      "term": "PRODUCT USE IN UNAPPROVED INDICATION",
+      "count": 6
+    },
+    {
+      "term": "PULMONARY CONGESTION",
+      "count": 6
+    },
+    {
+      "term": "RENAL FAILURE",
+      "count": 6
+    },
+    {
+      "term": "RENAL INJURY",
+      "count": 6
+    },
+    {
+      "term": "SYNCOPE",
+      "count": 6
+    },
+    {
+      "term": "THERAPEUTIC RESPONSE DECREASED",
+      "count": 6
+    },
+    {
+      "term": "WITHDRAWAL SYNDROME",
+      "count": 6
+    },
+    {
+      "term": "ABDOMINAL DISCOMFORT",
+      "count": 5
+    },
+    {
+      "term": "ACCIDENTAL EXPOSURE TO PRODUCT BY CHILD",
+      "count": 5
+    },
+    {
+      "term": "ARTERIAL STENOSIS",
+      "count": 5
+    },
+    {
+      "term": "BACK PAIN",
+      "count": 5
+    },
+    {
+      "term": "BLOOD CHOLESTEROL INCREASED",
+      "count": 5
+    },
+    {
+      "term": "COMA",
+      "count": 5
+    },
+    {
+      "term": "COVID-19",
+      "count": 5
+    },
+    {
+      "term": "CYCLOTHYMIC DISORDER",
+      "count": 5
+    },
+    {
+      "term": "DEHYDRATION",
+      "count": 5
+    },
+    {
+      "term": "DEPRESSED MOOD",
+      "count": 5
+    },
+    {
+      "term": "INJECTION SITE PAIN",
+      "count": 5
+    },
+    {
+      "term": "IRRITABILITY",
+      "count": 5
+    },
+    {
+      "term": "LOSS OF CONSCIOUSNESS",
+      "count": 5
+    },
+    {
+      "term": "MEMORY IMPAIRMENT",
+      "count": 5
+    },
+    {
+      "term": "NEUROLEPTIC MALIGNANT SYNDROME",
+      "count": 5
+    },
+    {
+      "term": "OBSESSIVE THOUGHTS",
+      "count": 5
+    },
+    {
+      "term": "PARAESTHESIA ORAL",
+      "count": 5
+    },
+    {
+      "term": "POISONING DELIBERATE",
+      "count": 5
+    },
+    {
+      "term": "POOR QUALITY SLEEP",
+      "count": 5
+    },
+    {
+      "term": "PSYCHOTIC DISORDER",
+      "count": 5
+    },
+    {
+      "term": "PULMONARY OEDEMA",
+      "count": 5
+    },
+    {
+      "term": "SLEEP APNOEA SYNDROME",
+      "count": 5
+    },
+    {
+      "term": "ANGER",
+      "count": 4
+    },
+    {
+      "term": "ARTHRALGIA",
+      "count": 4
+    },
+    {
+      "term": "BIPOLAR DISORDER",
+      "count": 4
+    },
+    {
+      "term": "BLOOD GLUCOSE INCREASED",
+      "count": 4
+    },
+    {
+      "term": "BLOOD PRESSURE DECREASED",
+      "count": 4
+    },
+    {
+      "term": "BUNDLE BRANCH BLOCK LEFT",
+      "count": 4
+    },
+    {
+      "term": "BUNDLE BRANCH BLOCK RIGHT",
+      "count": 4
+    },
+    {
+      "term": "CONSTIPATION",
+      "count": 4
+    },
+    {
+      "term": "DECREASED APPETITE",
+      "count": 4
+    },
+    {
+      "term": "DISCOMFORT",
+      "count": 4
+    }
+  ]
+}

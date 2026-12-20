@@ -1,0 +1,151 @@
+pair,rank,reaction_term,reports,share_of_pair_reaction_mentions
+diazepam+fluvoxamine,1,DRUG INTERACTION,113,0.06056
+diazepam+fluvoxamine,2,HYPOTENSION,82,0.04394
+diazepam+fluvoxamine,3,BLOOD CREATINE PHOSPHOKINASE INCREASED,72,0.03859
+diazepam+fluvoxamine,4,SEROTONIN SYNDROME,68,0.03644
+diazepam+fluvoxamine,5,ALANINE AMINOTRANSFERASE INCREASED,66,0.03537
+diazepam+fluvoxamine,6,BLOOD LACTATE DEHYDROGENASE INCREASED,64,0.0343
+diazepam+fluvoxamine,7,TROPONIN INCREASED,64,0.0343
+diazepam+fluvoxamine,8,TOXIC ENCEPHALOPATHY,62,0.03323
+diazepam+fluvoxamine,9,AMYLASE INCREASED,59,0.03162
+diazepam+fluvoxamine,10,BLOOD POTASSIUM INCREASED,59,0.03162
+diazepam+fluvoxamine,11,MYOGLOBIN URINE PRESENT,59,0.03162
+diazepam+fluvoxamine,12,TOXICITY TO VARIOUS AGENTS,54,0.02894
+diazepam+fluvoxamine,13,OVERDOSE,37,0.01983
+diazepam+fluvoxamine,14,ANXIETY,28,0.01501
+diazepam+fluvoxamine,15,COMPLETED SUICIDE,27,0.01447
+diazepam+fluvoxamine,16,SUICIDE ATTEMPT,24,0.01286
+diazepam+fluvoxamine,17,DEPRESSION,22,0.01179
+diazepam+fluvoxamine,18,INTENTIONAL OVERDOSE,22,0.01179
+diazepam+fluvoxamine,19,OFF LABEL USE,22,0.01179
+diazepam+fluvoxamine,20,DRUG LEVEL BELOW THERAPEUTIC,20,0.01072
+diazepam+fluvoxamine,21,MENTAL IMPAIRMENT,20,0.01072
+diazepam+fluvoxamine,22,SOMNOLENCE,20,0.01072
+diazepam+fluvoxamine,23,BRADYCARDIA,19,0.01018
+diazepam+fluvoxamine,24,CARDIOMYOPATHY,19,0.01018
+diazepam+fluvoxamine,25,DELIRIUM,19,0.01018
+diazepam+fluvoxamine,26,RESPIRATORY FAILURE,19,0.01018
+diazepam+fluvoxamine,27,SCHIZOPHRENIA,19,0.01018
+diazepam+fluvoxamine,28,BRAIN INJURY,18,0.00965
+diazepam+fluvoxamine,29,CARDIOGENIC SHOCK,18,0.00965
+diazepam+fluvoxamine,30,ENCEPHALITIS TOXIC,18,0.00965
+diazepam+fluvoxamine,31,HYPOTHERMIA,18,0.00965
+diazepam+fluvoxamine,32,PERICARDIAL EFFUSION,18,0.00965
+diazepam+fluvoxamine,33,SEPTIC SHOCK,18,0.00965
+diazepam+fluvoxamine,34,CARDIAC DYSFUNCTION,17,0.00911
+diazepam+fluvoxamine,35,COMA SCALE ABNORMAL,17,0.00911
+diazepam+fluvoxamine,36,HYPOXIA,17,0.00911
+diazepam+fluvoxamine,37,RHABDOMYOLYSIS,16,0.00857
+diazepam+fluvoxamine,38,CHEST PAIN,15,0.00804
+diazepam+fluvoxamine,39,DEATH,15,0.00804
+diazepam+fluvoxamine,40,ELECTROCARDIOGRAM QT PROLONGED,15,0.00804
+diazepam+fluvoxamine,41,FATIGUE,15,0.00804
+diazepam+fluvoxamine,42,CARDIO-RESPIRATORY ARREST,13,0.00697
+diazepam+fluvoxamine,43,CONGESTIVE CARDIOMYOPATHY,13,0.00697
+diazepam+fluvoxamine,44,DRUG DEPENDENCE,13,0.00697
+diazepam+fluvoxamine,45,INSOMNIA,13,0.00697
+diazepam+fluvoxamine,46,INTENTIONAL SELF-INJURY,13,0.00697
+diazepam+fluvoxamine,47,MENTAL DISORDER,13,0.00697
+diazepam+fluvoxamine,48,DRUG INEFFECTIVE,12,0.00643
+diazepam+fluvoxamine,49,COMA,11,0.00589
+diazepam+fluvoxamine,50,NAUSEA,11,0.00589
+lorazepam+fluvoxamine,1,DRUG INEFFECTIVE,166,0.06726
+lorazepam+fluvoxamine,2,SUICIDE ATTEMPT,164,0.06645
+lorazepam+fluvoxamine,3,CONDITION AGGRAVATED,160,0.06483
+lorazepam+fluvoxamine,4,SUICIDAL IDEATION,145,0.05875
+lorazepam+fluvoxamine,5,OFF LABEL USE,106,0.04295
+lorazepam+fluvoxamine,6,ADVERSE DRUG REACTION,88,0.03566
+lorazepam+fluvoxamine,7,DRUG INTERACTION,74,0.02998
+lorazepam+fluvoxamine,8,THERAPY NON-RESPONDER,63,0.02553
+lorazepam+fluvoxamine,9,UNDERDOSE,62,0.02512
+lorazepam+fluvoxamine,10,DEPRESSION,57,0.0231
+lorazepam+fluvoxamine,11,ANXIETY,46,0.01864
+lorazepam+fluvoxamine,12,MENTAL DISORDER,46,0.01864
+lorazepam+fluvoxamine,13,CONSTIPATION,39,0.0158
+lorazepam+fluvoxamine,14,FATIGUE,39,0.0158
+lorazepam+fluvoxamine,15,SEDATION,36,0.01459
+lorazepam+fluvoxamine,16,NAUSEA,34,0.01378
+lorazepam+fluvoxamine,17,TOXICITY TO VARIOUS AGENTS,33,0.01337
+lorazepam+fluvoxamine,18,CONFUSIONAL STATE,31,0.01256
+lorazepam+fluvoxamine,19,SOMNOLENCE,31,0.01256
+lorazepam+fluvoxamine,20,PRODUCT USE IN UNAPPROVED INDICATION,29,0.01175
+lorazepam+fluvoxamine,21,TREATMENT NONCOMPLIANCE,27,0.01094
+lorazepam+fluvoxamine,22,DRUG ABUSE,26,0.01053
+lorazepam+fluvoxamine,23,ELECTROCARDIOGRAM QT PROLONGED,26,0.01053
+lorazepam+fluvoxamine,24,INTENTIONAL SELF-INJURY,24,0.00972
+lorazepam+fluvoxamine,25,TREMOR,22,0.00891
+lorazepam+fluvoxamine,26,DRUG REACTION WITH EOSINOPHILIA AND SYSTEMIC SYMPTOMS,21,0.00851
+lorazepam+fluvoxamine,27,DRUG LEVEL BELOW THERAPEUTIC,20,0.0081
+lorazepam+fluvoxamine,28,HEADACHE,20,0.0081
+lorazepam+fluvoxamine,29,MEMORY IMPAIRMENT,19,0.0077
+lorazepam+fluvoxamine,30,DYSPHEMIA,18,0.00729
+lorazepam+fluvoxamine,31,HYPOAESTHESIA,18,0.00729
+lorazepam+fluvoxamine,32,THINKING ABNORMAL,18,0.00729
+lorazepam+fluvoxamine,33,DRUG INEFFECTIVE FOR UNAPPROVED INDICATION,17,0.00689
+lorazepam+fluvoxamine,34,DRUG LEVEL DECREASED,17,0.00689
+lorazepam+fluvoxamine,35,DRUG WITHDRAWAL SYNDROME,17,0.00689
+lorazepam+fluvoxamine,36,NEUROLEPTIC MALIGNANT SYNDROME,16,0.00648
+lorazepam+fluvoxamine,37,OBSESSIVE-COMPULSIVE DISORDER,16,0.00648
+lorazepam+fluvoxamine,38,WEIGHT DECREASED,16,0.00648
+lorazepam+fluvoxamine,39,WITHDRAWAL SYNDROME,16,0.00648
+lorazepam+fluvoxamine,40,CHEST PAIN,15,0.00608
+lorazepam+fluvoxamine,41,SALIVARY HYPERSECRETION,15,0.00608
+lorazepam+fluvoxamine,42,SYNCOPE,15,0.00608
+lorazepam+fluvoxamine,43,WEIGHT INCREASED,15,0.00608
+lorazepam+fluvoxamine,44,CONGESTIVE CARDIOMYOPATHY,14,0.00567
+lorazepam+fluvoxamine,45,CRYING,14,0.00567
+lorazepam+fluvoxamine,46,SCHIZOPHRENIA,14,0.00567
+lorazepam+fluvoxamine,47,SOPOR,14,0.00567
+lorazepam+fluvoxamine,48,ANGER,13,0.00527
+lorazepam+fluvoxamine,49,BLOOD PROLACTIN INCREASED,13,0.00527
+lorazepam+fluvoxamine,50,VOMITING,13,0.00527
+alprazolam+fluvoxamine,1,DRUG INTERACTION,46,0.04989
+alprazolam+fluvoxamine,2,ANXIETY,41,0.04447
+alprazolam+fluvoxamine,3,TOXICITY TO VARIOUS AGENTS,40,0.04338
+alprazolam+fluvoxamine,4,DRUG INEFFECTIVE,38,0.04121
+alprazolam+fluvoxamine,5,COMPLETED SUICIDE,37,0.04013
+alprazolam+fluvoxamine,6,DEPRESSION,23,0.02495
+alprazolam+fluvoxamine,7,SUICIDAL IDEATION,22,0.02386
+alprazolam+fluvoxamine,8,ELECTROCARDIOGRAM QT PROLONGED,19,0.02061
+alprazolam+fluvoxamine,9,NAUSEA,19,0.02061
+alprazolam+fluvoxamine,10,DRUG ABUSE,18,0.01952
+alprazolam+fluvoxamine,11,OFF LABEL USE,17,0.01844
+alprazolam+fluvoxamine,12,SOMNOLENCE,17,0.01844
+alprazolam+fluvoxamine,13,CARDIOMEGALY,14,0.01518
+alprazolam+fluvoxamine,14,CONDITION AGGRAVATED,14,0.01518
+alprazolam+fluvoxamine,15,ACUTE KIDNEY INJURY,12,0.01302
+alprazolam+fluvoxamine,16,INSOMNIA,12,0.01302
+alprazolam+fluvoxamine,17,ASTHENIA,11,0.01193
+alprazolam+fluvoxamine,18,INTENTIONAL OVERDOSE,11,0.01193
+alprazolam+fluvoxamine,19,TREMOR,11,0.01193
+alprazolam+fluvoxamine,20,DIZZINESS,10,0.01085
+alprazolam+fluvoxamine,21,DYSPHORIA,10,0.01085
+alprazolam+fluvoxamine,22,FALL,10,0.01085
+alprazolam+fluvoxamine,23,FATIGUE,10,0.01085
+alprazolam+fluvoxamine,24,AGITATION,9,0.00976
+alprazolam+fluvoxamine,25,DRUG WITHDRAWAL SYNDROME,9,0.00976
+alprazolam+fluvoxamine,26,PARAESTHESIA,9,0.00976
+alprazolam+fluvoxamine,27,WEIGHT DECREASED,9,0.00976
+alprazolam+fluvoxamine,28,CARDIAC FAILURE ACUTE,8,0.00868
+alprazolam+fluvoxamine,29,COUGH,8,0.00868
+alprazolam+fluvoxamine,30,DEPERSONALISATION,8,0.00868
+alprazolam+fluvoxamine,31,HEADACHE,8,0.00868
+alprazolam+fluvoxamine,32,METABOLIC ACIDOSIS,8,0.00868
+alprazolam+fluvoxamine,33,OBSESSIVE-COMPULSIVE DISORDER,8,0.00868
+alprazolam+fluvoxamine,34,OVERDOSE,8,0.00868
+alprazolam+fluvoxamine,35,RESPIRATORY DEPRESSION,8,0.00868
+alprazolam+fluvoxamine,36,SOPOR,8,0.00868
+alprazolam+fluvoxamine,37,AGGRESSION,7,0.00759
+alprazolam+fluvoxamine,38,ALTERED STATE OF CONSCIOUSNESS,7,0.00759
+alprazolam+fluvoxamine,39,CHRONIC KIDNEY DISEASE,7,0.00759
+alprazolam+fluvoxamine,40,DRUG DEPENDENCE,7,0.00759
+alprazolam+fluvoxamine,41,DRUG SCREEN FALSE POSITIVE,7,0.00759
+alprazolam+fluvoxamine,42,HYPERHIDROSIS,7,0.00759
+alprazolam+fluvoxamine,43,PAIN,7,0.00759
+alprazolam+fluvoxamine,44,RASH,7,0.00759
+alprazolam+fluvoxamine,45,SINUS BRADYCARDIA,7,0.00759
+alprazolam+fluvoxamine,46,SUICIDE ATTEMPT,7,0.00759
+alprazolam+fluvoxamine,47,ATAXIA,6,0.00651
+alprazolam+fluvoxamine,48,BLOOD CREATINE PHOSPHOKINASE INCREASED,6,0.00651
+alprazolam+fluvoxamine,49,BRADYCARDIA,6,0.00651
+alprazolam+fluvoxamine,50,CARDIO-RESPIRATORY ARREST,6,0.00651

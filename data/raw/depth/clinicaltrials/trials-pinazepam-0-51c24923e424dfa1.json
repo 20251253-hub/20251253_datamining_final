@@ -1,0 +1,45 @@
+{
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04151485",
+          "briefTitle": "The Effect of the Mind/Body Program for Fertility, Hungarian Version, on Well-Being and Assisted Reproduction Outcomes"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2019-12-15"
+          },
+          "completionDateStruct": {
+            "date": "2023-08"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Infertility, Female"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 177
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Mind/Body Program for Fertility (Domar et al., 2011)"
+            },
+            {
+              "name": "Fertility Support Program"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

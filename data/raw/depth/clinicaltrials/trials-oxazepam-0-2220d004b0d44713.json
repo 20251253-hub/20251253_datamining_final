@@ -1,0 +1,1029 @@
+{
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04501874",
+          "briefTitle": "A Study to Evaluate EMB 001 in Subjects With Cocaine Use Disorder"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2020-07-29"
+          },
+          "completionDateStruct": {
+            "date": "2022-10-15"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Cocaine Use Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 82
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "EMB-001"
+            },
+            {
+              "name": "EMB-001 Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01967381",
+          "briefTitle": "Targeting GABA and Opioid Systems for a Pharmacotherapy for Methamphetamine Abuse"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2013-10"
+          },
+          "completionDateStruct": {
+            "date": "2018-09"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Methamphetamine Abuse",
+            "Methamphetamine Dependence"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "EARLY_PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 24
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Methamphetamine (Desoxyn®)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04933916",
+          "briefTitle": "Study of EMB-001 as a Potential Smoking Cessation Treatment"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2021-06-10"
+          },
+          "completionDateStruct": {
+            "date": "2023-05-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Tobacco Use Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 13
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "EMB-001"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06215456",
+          "briefTitle": "Virtual Reality to Reduce Periprocedural Anxiety During Invasive Coronary Angiography"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2023-09-18"
+          },
+          "completionDateStruct": {
+            "date": "2024-04-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Anxiety",
+            "Anxiety State"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 100
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Virtual reality therapy"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07941726",
+          "briefTitle": "Effect of GABAergic Treatments on Cortical Plasticity and Motor Learning Capacity in the Subacute Phase After Stroke"
+        },
+        "statusModule": {
+          "overallStatus": "NOT_YET_RECRUITING",
+          "startDateStruct": {
+            "date": "2026-11"
+          },
+          "completionDateStruct": {
+            "date": "2028-05"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Stroke",
+            "Brain Plasticity",
+            "GABAergic Modulation",
+            "Motor Learning",
+            "Spasticity",
+            "Anxiety",
+            "Neuropathic Pain"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 12
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Baclofen"
+            },
+            {
+              "name": "Oxazepam"
+            },
+            {
+              "name": "Gabapentin"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02090504",
+          "briefTitle": "Comparative Study of Gamma-hydroxy Butyrate Versus Oxazepam in the Treatment of Alcohol Withdrawal Syndrome"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2002-02"
+          },
+          "completionDateStruct": {
+            "date": "2009-05"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Alcohol Withdrawal Syndrome",
+            "Alcohol Dependence"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 127
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Sodium Oxybate (SMO)"
+            },
+            {
+              "name": "Oxazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06795581",
+          "briefTitle": "PET Imaging of Phosphodiesterase-4B (PDE4B) in Alcohol Use Disorder"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2025-03-20"
+          },
+          "completionDateStruct": {
+            "date": "2029-01-31"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Alcohol Use Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 30
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "18F-PF-06445974"
+            },
+            {
+              "name": "Oxazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00567814",
+          "briefTitle": "A Placebo-Controlled Study of a Combination of Metyrapone and Oxazepam in Cocaine Addiction"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2007-12"
+          },
+          "completionDateStruct": {
+            "date": "2008-11"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Cocaine Dependence",
+            "Cocaine Addiction"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 45
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Metyrapone"
+            },
+            {
+              "name": "Oxazepam"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04868253",
+          "briefTitle": "Efficacy and Safety of Combination EMB-001 as a Potential Smoking Cessation Treatment"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2021-05-19"
+          },
+          "completionDateStruct": {
+            "date": "2021-12-31"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Smoking Cessation",
+            "Tobacco Use Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2",
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 25
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "EMB-01"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02374567",
+          "briefTitle": "Pharmacovigilance in Gerontopsychiatric Patients"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2015-01"
+          },
+          "completionDateStruct": {
+            "date": "2017-06-28"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Dementia",
+            "Depression",
+            "Schizophrenia",
+            "Psychosomatic Disorders",
+            "Anxiety Disorders"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 407
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Phenobarbital"
+            },
+            {
+              "name": "Phenytoin"
+            },
+            {
+              "name": "Carbamazepine"
+            },
+            {
+              "name": "Oxcarbazepine"
+            },
+            {
+              "name": "Valproic Acid"
+            },
+            {
+              "name": "Lamotrigine"
+            },
+            {
+              "name": "Topiramate"
+            },
+            {
+              "name": "Gabapentin"
+            },
+            {
+              "name": "Levetiracetam"
+            },
+            {
+              "name": "Pregabalin"
+            },
+            {
+              "name": "Lacosamide"
+            },
+            {
+              "name": "Clonazepam"
+            },
+            {
+              "name": "Biperiden"
+            },
+            {
+              "name": "Levomepromazine"
+            },
+            {
+              "name": "Fluphenazine"
+            },
+            {
+              "name": "Perphenazine"
+            },
+            {
+              "name": "Perazine"
+            },
+            {
+              "name": "Thioridazine"
+            },
+            {
+              "name": "Haloperidol"
+            },
+            {
+              "name": "Melperone"
+            },
+            {
+              "name": "Pipamperone"
+            },
+            {
+              "name": "Bromperidol"
+            },
+            {
+              "name": "Benperidol"
+            },
+            {
+              "name": "Sertindole"
+            },
+            {
+              "name": "Ziprasidone"
+            },
+            {
+              "name": "Flupentixol"
+            },
+            {
+              "name": "Chlorprothixene"
+            },
+            {
+              "name": "Zuclopenthixol"
+            },
+            {
+              "name": "Fluspirilene"
+            },
+            {
+              "name": "Pimozide"
+            },
+            {
+              "name": "Clozapine"
+            },
+            {
+              "name": "Olanzapine"
+            },
+            {
+              "name": "Quetiapine"
+            },
+            {
+              "name": "Sulpiride"
+            },
+            {
+              "name": "Tiapride"
+            },
+            {
+              "name": "Amisulpride"
+            },
+            {
+              "name": "Prothipendyl"
+            },
+            {
+              "name": "Risperidone"
+            },
+            {
+              "name": "Aripiprazole"
+            },
+            {
+              "name": "Paliperidone"
+            },
+            {
+              "name": "Diazepam"
+            },
+            {
+              "name": "Oxazepam"
+            },
+            {
+              "name": "Lorazepam"
+            },
+            {
+              "name": "Bromazepam"
+            },
+            {
+              "name": "Clobazam"
+            },
+            {
+              "name": "Alprazolam"
+            },
+            {
+              "name": "Hydroxyzine"
+            },
+            {
+              "name": "Buspirone"
+            },
+            {
+              "name": "Chloral Hydrate"
+            },
+            {
+              "name": "Flurazepam"
+            },
+            {
+              "name": "Nitrazepam"
+            },
+            {
+              "name": "Triazolam"
+            },
+            {
+              "name": "Lormetazepam"
+            },
+            {
+              "name": "Temazepam"
+            },
+            {
+              "name": "Midazolam"
+            },
+            {
+              "name": "Brotizolam"
+            },
+            {
+              "name": "Zopiclone"
+            },
+            {
+              "name": "Zolpidem"
+            },
+            {
+              "name": "Zaleplon"
+            },
+            {
+              "name": "Melatonin"
+            },
+            {
+              "name": "Clomethiazole"
+            },
+            {
+              "name": "Diphenhydramine"
+            },
+            {
+              "name": "Promethazine"
+            },
+            {
+              "name": "Imipramine"
+            },
+            {
+              "name": "Clomipramine"
+            },
+            {
+              "name": "Opipramol"
+            },
+            {
+              "name": "Trimipramine"
+            },
+            {
+              "name": "Amitriptyline"
+            },
+            {
+              "name": "Nortriptyline"
+            },
+            {
+              "name": "Doxepin"
+            },
+            {
+              "name": "Maprotiline"
+            },
+            {
+              "name": "Amitriptyline oxide"
+            },
+            {
+              "name": "Fluoxetine"
+            },
+            {
+              "name": "Citalopram"
+            },
+            {
+              "name": "Paroxetine"
+            },
+            {
+              "name": "Sertraline"
+            },
+            {
+              "name": "Fluvoxamine"
+            },
+            {
+              "name": "Escitalopram"
+            },
+            {
+              "name": "Tranylcypromine"
+            },
+            {
+              "name": "Moclobemide"
+            },
+            {
+              "name": "Mianserin"
+            },
+            {
+              "name": "Trazodone"
+            },
+            {
+              "name": "Mirtazapine"
+            },
+            {
+              "name": "Bupropion"
+            },
+            {
+              "name": "Venlafaxine"
+            },
+            {
+              "name": "Reboxetine"
+            },
+            {
+              "name": "Duloxetine"
+            },
+            {
+              "name": "Agomelatine"
+            },
+            {
+              "name": "Pyritinol"
+            },
+            {
+              "name": "Piracetam"
+            },
+            {
+              "name": "Donepezil"
+            },
+            {
+              "name": "Rivastigmine"
+            },
+            {
+              "name": "Galantamine"
+            },
+            {
+              "name": "Memantine"
+            },
+            {
+              "name": "Nicergoline"
+            },
+            {
+              "name": "Acamprosate"
+            },
+            {
+              "name": "Lithium"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02570581",
+          "briefTitle": "MELA Study - Hedonic Study on the Taste of Drugs Crushed in Food: Observational Study Involving 16 Healthy Volunteers"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2014-06"
+          },
+          "completionDateStruct": {
+            "date": "2014-07"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 16
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Jelly with:Paracetamol"
+            },
+            {
+              "name": "Jelly with Furosemide"
+            },
+            {
+              "name": "Jelly with Levothyroxine sodium salt"
+            },
+            {
+              "name": "Jelly with Memantine"
+            },
+            {
+              "name": "Jelly with Zopiclone"
+            },
+            {
+              "name": "Jelly with Alprazolam"
+            },
+            {
+              "name": "Jelly with Oxazepam"
+            },
+            {
+              "name": "Jelly with Donepezil"
+            },
+            {
+              "name": "Jelly with Clopidogrel"
+            },
+            {
+              "name": "Jelly with Ramipril"
+            },
+            {
+              "name": "Jelly with Paracetamol + Furosemide + Levothyroxine sodium salt + Memantine + Zopiclone + Alprazolam"
+            },
+            {
+              "name": "Plain jelly control"
+            },
+            {
+              "name": "Apple compote Paracetamol"
+            },
+            {
+              "name": "Apple compote Furosemide"
+            },
+            {
+              "name": "Apple compote Levothyroxine sodium salt"
+            },
+            {
+              "name": "Apple compote Memantine"
+            },
+            {
+              "name": "Apple compote Zopiclone"
+            },
+            {
+              "name": "Apple compote Alprazolam"
+            },
+            {
+              "name": "Apple compote Oxazepam"
+            },
+            {
+              "name": "Apple compote Donepezil"
+            },
+            {
+              "name": "Apple compote Clopidogrel"
+            },
+            {
+              "name": "Apple compote Ramipril"
+            },
+            {
+              "name": "Apple compote + Paracetamol + Furosemide + Levothyroxine sodium salt + Memantine + Zopiclone + Alprazolam"
+            },
+            {
+              "name": "Plain apple compote control"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02406066",
+          "briefTitle": "Single and Multiple Rising Dose Study of Safety and PK of Metyrapone/Oxazepam Combination (EMB-001)"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2015-03"
+          },
+          "completionDateStruct": {
+            "date": "2016-06"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Cocaine Use Disorder",
+            "Tobacco Use Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 24
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "metyrapone & oxazepam"
+            },
+            {
+              "name": "metyrapone & oxazepam"
+            },
+            {
+              "name": "metyrapone & oxazepam"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00000661",
+          "briefTitle": "The Pharmacokinetics of Zidovudine and Oxazepam Alone and in Combination in the HIV-Infected Patient"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "HIV Infections"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 8
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Oxazepam"
+            },
+            {
+              "name": "Zidovudine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02856854",
+          "briefTitle": "A Study of Metyrapone and Oxazepam Combination Product (EMB-001) and Cocaine"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2016-07"
+          },
+          "completionDateStruct": {
+            "date": "2017-07-25"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Cocaine Use Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 18
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "EMB-001"
+            },
+            {
+              "name": "Placebo"
+            },
+            {
+              "name": "Cocaine IV"
+            },
+            {
+              "name": "Saline IV"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02273453",
+          "briefTitle": "Study to Evaluate the Presence of a Hangover Effect in Healthy Adults After Administration of Songha® Night Tablets"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2003-02"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 54
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Songha® Night"
+            },
+            {
+              "name": "Oxazepam"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03404817",
+          "briefTitle": "Single Dose Crossover Comparative Bioavailability and Food Effect Study of Two EMB-001 Formulations"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2018-03-01"
+          },
+          "completionDateStruct": {
+            "date": "2018-06-07"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Cocaine Use Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 9
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Original formulation EMB-001"
+            },
+            {
+              "name": "New formulation EMB-001"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

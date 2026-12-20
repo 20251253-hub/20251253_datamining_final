@@ -1,0 +1,4582 @@
+{
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02307591",
+          "briefTitle": "Clinical Study to Assess Efficacy and Safety of Amiodarone in Treating Patients With Ebola. Virus Disease (EVD) in Sierra Leone. EASE (EMERGENCY Amiodarone Study Against Ebola)"
+        },
+        "statusModule": {
+          "overallStatus": "WITHDRAWN",
+          "startDateStruct": {
+            "date": "2014-12"
+          },
+          "completionDateStruct": {
+            "date": "2015-07"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Ebola Virus Disease"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2",
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 0
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Best Supportive Care"
+            },
+            {
+              "name": "Best Supportive Care + Amiodarone"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07440342",
+          "briefTitle": "TEAS for Sedation During ERCP: A Multicenter Trial With Mechanistic Substudy"
+        },
+        "statusModule": {
+          "overallStatus": "NOT_YET_RECRUITING",
+          "startDateStruct": {
+            "date": "2026-09-01"
+          },
+          "completionDateStruct": {
+            "date": "2027-10-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Endoscopic Retrograde Cholangiopancreatography",
+            "Conscious Sedation Adverse Event",
+            "Procedural Pain",
+            "Sedation-related Complications"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 130
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "TEAS + Conscious Sedation"
+            },
+            {
+              "name": "Sham TEAS + Conscious Sedation"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06415331",
+          "briefTitle": "Effectiveness of Conventional Therapy Plus Pulsed-Radiofrequency for Herniated Nucleus Pulposus"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2023-02-02"
+          },
+          "completionDateStruct": {
+            "date": "2023-09-16"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Herniated Nucleus Pulposus",
+            "Pain"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 60
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Pulsed radiofrequency"
+            },
+            {
+              "name": "Conventional therapy"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06103188",
+          "briefTitle": "Comparing the Effect of Melatonin, Diazepam, and Placebo on Decreasing the Level of Anxiety Preoperatively"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2023-10-02"
+          },
+          "completionDateStruct": {
+            "date": "2023-10-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Anxiety",
+            "Preoperative Anxiety"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 87
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Placebo"
+            },
+            {
+              "name": "Diazepam"
+            },
+            {
+              "name": "Melatonin"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03236298",
+          "briefTitle": "Programmed Intermittent Epidural Bolus for Labor Analgesia During First Stage of Labor: Comparing 125 mL/h Versus 250 mL/h Bolus Delivery Flow"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2017-08-01"
+          },
+          "completionDateStruct": {
+            "date": "2020-01-23"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Labor Pain"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 90
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "CADD-Solis Ambulatory Infusion System"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01939093",
+          "briefTitle": "Therapeutic Effect of Quetiapine on Methamphetamine-Induced Psychosis"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2010-03"
+          },
+          "completionDateStruct": {
+            "date": "2011-09"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Methamphetamine-induced Psychosis"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 80
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Diazepam"
+            },
+            {
+              "name": "Vitamin B1-6-12"
+            },
+            {
+              "name": "Stugeron"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02223052",
+          "briefTitle": "Bioequivalence & Food Effect Study in Patients With Solid Tumor or Hematologic Malignancies"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2014-10-27"
+          },
+          "completionDateStruct": {
+            "date": "2018-12-18"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Hematological Neoplasms",
+            "Non-Hodgkin's Lymphoma",
+            "Hodgkin's Lymphoma",
+            "Lymphoma",
+            "Multiple Myeloma",
+            "Acute Myeloid Leukemia",
+            "Leukemia",
+            "Myelodysplastic Syndromes",
+            "Neoplasms",
+            "Melanoma",
+            "Breast Cancer",
+            "Metastatic Breast Cancer",
+            "Non-Small Cell Lung Cancer",
+            "Small Cell Lung Cancer",
+            "Renal Cell Carcinoma",
+            "Glioblastoma Multiforme",
+            "Osteosarcoma",
+            "Sarcoma",
+            "Thyroid Cancer",
+            "Genitourinary"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 89
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "CC-486"
+            },
+            {
+              "name": "Vidaza"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01652326",
+          "briefTitle": "Clinical Quality Improvement of Benzodiazepine-Resistant Alcohol Withdrawal Syndrome"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2012-07"
+          },
+          "completionDateStruct": {
+            "date": "2015-09"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Alcohol Withdrawal Syndrome"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL",
+          "enrollmentInfo": {
+            "count": 792
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Diazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00858104",
+          "briefTitle": "Percutaneous Laser Ablation in Benign Thyroid Nodules.Long Term Results"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2008-11"
+          },
+          "completionDateStruct": {
+            "date": "2013-05"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Thyroid Nodule"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 200
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Percutaneous Laser Ablation"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00621478",
+          "briefTitle": "Efficacy and Safety Study Comparing Lorazepam and Diazepam for Children in the Emergency Department With Seizures (Status 2)"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2008-02"
+          },
+          "completionDateStruct": {
+            "date": "2012-05"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Status Epilepticus"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2",
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 259
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "lorazepam or diazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00570219",
+          "briefTitle": "The Effect of Valproate on Benzodiazepine Withdrawal Severity"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2005-02"
+          },
+          "completionDateStruct": {
+            "date": "2008-05"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Substance Withdrawal Syndrome"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 30
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "valproate"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05860153",
+          "briefTitle": "Intermittent Levetricetam in Treatment of Febrile Convulsions"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2023-06-01"
+          },
+          "completionDateStruct": {
+            "date": "2024-08-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Febrile Convulsion"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 100
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Levetiracetam"
+            },
+            {
+              "name": "Diazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04523935",
+          "briefTitle": "Excessive Crying in Children With Cerebral Palsy and Communication Deficits"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2005-12-07"
+          },
+          "completionDateStruct": {
+            "date": "2020-08-04"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Cerebral Palsy",
+            "Excessive Crying",
+            "Pain"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 131
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Placebo"
+            },
+            {
+              "name": "Baclofen, Diazepam, Clonazepam, Trihexyphenidyl, Tetrabenazine, Gabapentin, Topiramate, Lamotrigine, Amitriptyline."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00287794",
+          "briefTitle": "Quality of Sleep in Patients With Rheumatoid Arthritis"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2006-02"
+          },
+          "completionDateStruct": {
+            "date": "2010-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Rheumatoid Arthritis"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL",
+          "enrollmentInfo": {
+            "count": 1000
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "diazepam, melatonin"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02935972",
+          "briefTitle": "Combined Intravenous Diazepam, Local Periprostatic Nerve Block for Prostate Biopsy"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2013-11"
+          },
+          "completionDateStruct": {
+            "date": "2015-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Pain Relief During Prostate Biopsy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2",
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 336
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Diazepam"
+            },
+            {
+              "name": "Lidocaine 1%"
+            },
+            {
+              "name": "Diazepam and Lidocaine 1%"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03562351",
+          "briefTitle": "Seizure Rescue Medication: Caregiver Education in a Simulation Setting"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2018-07-01"
+          },
+          "completionDateStruct": {
+            "date": "2019-09-17"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Status Epilepticus"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 17
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Verbal Instructions Educational Intervention"
+            },
+            {
+              "name": "Video Educational Intervention"
+            },
+            {
+              "name": "Mannequin Educational Intervention"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01696825",
+          "briefTitle": "Comparison of Absorption of Vaginal Diazepam Using Different Delivery Systems"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2012-10"
+          },
+          "completionDateStruct": {
+            "date": "2014-05"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Metabolism, Drug"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 3
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Diazepam tablet, 5 mg, vaginal"
+            },
+            {
+              "name": "Diazepam Suppository, 5 mg, vaginal"
+            },
+            {
+              "name": "Diazepam Cream, 5 mg, Vaginal"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01364558",
+          "briefTitle": "A Study of Diazepam After Intranasal and Intravenous Administration to Healthy Volunteers"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2011-02"
+          },
+          "completionDateStruct": {
+            "date": "2011-04"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Epilepsy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 24
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Diazepam"
+            },
+            {
+              "name": "Diazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02340806",
+          "briefTitle": "Association Between Bolus Rate and the Adequacy of Labor Analgesia Using Timed-intermittent Boluses"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2015-01"
+          },
+          "completionDateStruct": {
+            "date": "2017-03"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Labor Pain",
+            "Obstetric Pain"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 220
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "CADD-Solis pump (Smiths Medical)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02733757",
+          "briefTitle": "Clonidine Added Lidocaine in Intraocular Pressure and Hemodynamics Ocular in Sub-Tenon's and Peribulbar Anesthesia"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2013-05"
+          },
+          "completionDateStruct": {
+            "date": "2015-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Anesthesia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 80
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Clonidine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00502528",
+          "briefTitle": "Endothelin Receptor Blockade in Acute ST-elevation Myocardial Infarction"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2007-05"
+          },
+          "completionDateStruct": {
+            "date": "2012-08"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "ST-Elevation Myocardial Infarction"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 57
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Placebo"
+            },
+            {
+              "name": "BQ-123"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06316362",
+          "briefTitle": "Efficacy of SMOF Lipid in the Management of Acute Poisoning With Carbamazepine"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2022-01-01"
+          },
+          "completionDateStruct": {
+            "date": "2023-02-28"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Acute Poisoning"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 40
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "SMOF lipid 20%"
+            },
+            {
+              "name": "Standard treatment for carbamazepine toxicity"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06629324",
+          "briefTitle": "Evaluating Bone Marrow Cell Transplant for Treating Cerebral Palsy From Brain Hypoxia"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2024-10-15"
+          },
+          "completionDateStruct": {
+            "date": "2027-01-31"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Autism Spectrum Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 58
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Autologous Bone Marrow Mononuclear Cell Transfusion"
+            },
+            {
+              "name": "Rehabilitation"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02494180",
+          "briefTitle": "A Non-inferiority Trial on Pain Relief During Oocyte Retrieval"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2016-03"
+          },
+          "completionDateStruct": {
+            "date": "2018-02"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Infertility"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 170
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "fentanyl"
+            },
+            {
+              "name": "pethidine"
+            },
+            {
+              "name": "Diazepam"
+            },
+            {
+              "name": "Midazolam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03268837",
+          "briefTitle": "Programmed Intermittent Bolus During Continuous Interscalene Nerve Block for Shoulder Arthroplasty"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2022-01-01"
+          },
+          "completionDateStruct": {
+            "date": "2024-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Shoulder Arthroplasty",
+            "Shoulder Osteoarthritis",
+            "Pain Management"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 110
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Programmed Intermittent Bolus"
+            },
+            {
+              "name": "Continuous Infusion"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02191358",
+          "briefTitle": "YouScript IMPACT Registry"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2014-10"
+          },
+          "completionDateStruct": {
+            "date": "2015-08"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Adverse Drug Events",
+            "Adverse Drug Reactions",
+            "Drug Interaction Potentiation",
+            "Drug Metabolism, Poor, CYP2D6-RELATED",
+            "Drug Metabolism, Poor, CYP2C19-RELATED",
+            "Cytochrome P450 Enzyme Deficiency",
+            "Cytochrome P450 CYP2D6 Enzyme Deficiency",
+            "Cytochrome P450 CYP2C9 Enzyme Deficiency",
+            "Cytochrome P450 CYP2C19 Enzyme Deficiency",
+            "Cytochrome P450 CYP3A Enzyme Deficiency",
+            "Poor Metabolizer Due to Cytochrome P450 CYP2C9 Variant",
+            "Poor Metabolizer Due to Cytochrome P450 CYP2C19 Variant",
+            "Poor Metabolizer Due to Cytochrome P450 CYP2D6 Variant"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL",
+          "enrollmentInfo": {
+            "count": 800
+          }
+        },
+        "armsInterventionsModule": {}
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03222349",
+          "briefTitle": "Pharmacokinetics and Safety Study of Diazepam Buccal Film (DBF) in Pediatric Subjects With Epilepsy"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2017-08-31"
+          },
+          "completionDateStruct": {
+            "date": "2020-03-11"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Epilepsy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 24
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Diazepam Buccal Film"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00121563",
+          "briefTitle": "Evaluation of a TNF-Alpha Modulator for Clinical and Molecular Indicators of Analgesic Effect"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2005-07"
+          },
+          "completionDateStruct": {
+            "date": "2006-02"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Pain"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 90
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Thalidomide, Ibuprofen or Diazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03179891",
+          "briefTitle": "Study of Diazepam Buccal Film Administered in the Interictal and in the Ictal-Periictal States to Adults With Epilepsy"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2017-05-25"
+          },
+          "completionDateStruct": {
+            "date": "2018-12-21"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Epilepsy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 35
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Diazepam Buccal Film 12.5 mg"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02496650",
+          "briefTitle": "Dexmedetomidine Addition to Benzodiazepines for Patients With Alcohol Withdrawal State in the ICU"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2013-01"
+          },
+          "completionDateStruct": {
+            "date": "2015-06"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Alcohol Withdrawal State"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 70
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Dexmedetomidine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03938415",
+          "briefTitle": "Acupuncture for Vasectomy Pre-procedural Anxiety and Pain Control in the Primary Care Setting"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2019-06-01"
+          },
+          "completionDateStruct": {
+            "date": "2025-04-11"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Acupuncture",
+            "Pain, Postoperative",
+            "Vasectomy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 46
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Acupuncture"
+            },
+            {
+              "name": "Standardized pre-procedure medications"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01385839",
+          "briefTitle": "Efficacy of Hair Transplantation Compared With Hypodermic Needle Irritation in Alopecia Areata"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2009-10"
+          },
+          "completionDateStruct": {
+            "date": "2012-05"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Alopecia Areata",
+            "Alopecia",
+            "Balding"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 4
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Hair transplantation"
+            },
+            {
+              "name": "Hypodermic needle irritation"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03088306",
+          "briefTitle": "Improving Pain and Reducing Opioid Use (IPaRO) in Lumbar Spine Surgery Patients"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2017-07-01"
+          },
+          "completionDateStruct": {
+            "date": "2018-08-31"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Lumbar Spinal Stenosis",
+            "Lumbar Spinal Instability",
+            "Lumbar Spine Degeneration"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "EARLY_PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 49
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Standard analgesia use [Oxygen]"
+            },
+            {
+              "name": "Standard analgesia use [Hydromorphone]"
+            },
+            {
+              "name": "Standard analgesia use [Volatile Anesthesia]"
+            },
+            {
+              "name": "Standard analgesia use [Fentanyl]"
+            },
+            {
+              "name": "Multi-modal pain management [Acetaminophen + Gabapentin]"
+            },
+            {
+              "name": "Multi-modal pain management [Fentanyl]"
+            },
+            {
+              "name": "Multi-modal pain management [Intravenous Ketamine]"
+            },
+            {
+              "name": "Multi-modal pain management [Valium + Gabapentin]"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00004297",
+          "briefTitle": "Phase III Randomized Study of Diazepam Vs Lorazepam Vs Placebo for Prehospital Treatment of Status Epilepticus"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "1995-11"
+          },
+          "completionDateStruct": {
+            "date": "1999-02"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Status Epilepticus"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 210
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "diazepam"
+            },
+            {
+              "name": "lorazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03996564",
+          "briefTitle": "Battlefield Acupuncture for Acute/Subacute Back Pain in the Emergency Department"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2016-02-22"
+          },
+          "completionDateStruct": {
+            "date": "2016-12-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Low Back Pain, Mechanical"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 26
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Battlefield Acupuncture"
+            },
+            {
+              "name": "Acetaminophen"
+            },
+            {
+              "name": "Diclofenac"
+            },
+            {
+              "name": "Diazepam"
+            },
+            {
+              "name": "Hydrocodone"
+            },
+            {
+              "name": "Ketorolac"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06215456",
+          "briefTitle": "Virtual Reality to Reduce Periprocedural Anxiety During Invasive Coronary Angiography"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2023-09-18"
+          },
+          "completionDateStruct": {
+            "date": "2024-04-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Anxiety",
+            "Anxiety State"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 100
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Virtual reality therapy"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07995351",
+          "briefTitle": "Comparison Between the Efficacy of Melatonin and Diazepam for the Prevention of Recurrent Simple Febrile Seizures"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2026-09-10"
+          },
+          "completionDateStruct": {
+            "date": "2027-07-10"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Recurrent Simple Febrile Seizures"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 152
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Melatonin"
+            },
+            {
+              "name": "Diazepam 2Mg encapsulated Tab"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02904265",
+          "briefTitle": "Efficacy Study of Acetazolamide Versus Diazepam in Continuous Spike and Wave/Landau-Kleffner Syndrome"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2016-09"
+          },
+          "completionDateStruct": {
+            "date": "2019-07-26"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Landau-Kleffner Syndrome",
+            "Status Epilepticus, Electrographic"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2",
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 3
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Diazepam"
+            },
+            {
+              "name": "Acetazolamide"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00286221",
+          "briefTitle": "IVPCA in the Management of Pain Following Major Intracranial Surgery"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2006-03"
+          },
+          "completionDateStruct": {
+            "date": "2010-07"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Intracranial Surgery"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2",
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 159
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "PCA fentanyl"
+            },
+            {
+              "name": "PRN fentanyl"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05872789",
+          "briefTitle": "Impact of Diazepam 1% Oral Gel Efficacy in Burning Mouth Syndrome"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2020-05-02"
+          },
+          "completionDateStruct": {
+            "date": "2023-10-20"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Burning Mouth Syndrome"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 40
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Diazepam 1% oral gel"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02242955",
+          "briefTitle": "Impact of a One-month Long Detoxification Diazepam Treatment on Early Alcohol Relapse"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2014-07"
+          },
+          "completionDateStruct": {
+            "date": "2016-07"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Alcoholism"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 26
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Diazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01391962",
+          "briefTitle": "Sunitinib or Cediranib for Alveolar Soft Part Sarcoma"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2011-07-18"
+          },
+          "completionDateStruct": {
+            "date": "2026-01-16"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sarcoma, Alveolar Soft Part"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 34
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Cediranib"
+            },
+            {
+              "name": "Sunitinib"
+            },
+            {
+              "name": "Prochlorperazine"
+            },
+            {
+              "name": "Promethazine"
+            },
+            {
+              "name": "Benzodiazepine"
+            },
+            {
+              "name": "Filgrastim"
+            },
+            {
+              "name": "Sargramostim"
+            },
+            {
+              "name": "Lomotil"
+            },
+            {
+              "name": "Loperamide"
+            },
+            {
+              "name": "Vitamin B6"
+            },
+            {
+              "name": "Aquaphor"
+            },
+            {
+              "name": "Acetaminophen"
+            },
+            {
+              "name": "Levothyroxine"
+            },
+            {
+              "name": "Warfarin"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05041985",
+          "briefTitle": "Clinical Efficacy of Diazepam After Whiplash"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2020-01-01"
+          },
+          "completionDateStruct": {
+            "date": "2020-12-31"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Whiplash Injuries",
+            "Whiplash Injury of Cervical Spine"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 89
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Diazepam Tablets"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02044302",
+          "briefTitle": "A Prospective Trial to Reduce Post-Operative Pain in Implant Based Breast Reconstruction"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2014-04"
+          },
+          "completionDateStruct": {
+            "date": "2016-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Post-operative Pain"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 2
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Bupivacaine"
+            },
+            {
+              "name": "Botulinum Toxins"
+            },
+            {
+              "name": "Analgesics"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04538235",
+          "briefTitle": "Analgesic Non Inferiority of the Thoracic Bi-block in Comparison With Thoracic Epidural for VATS."
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2019-10-20"
+          },
+          "completionDateStruct": {
+            "date": "2019-12-31"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Erector Spinae Muscle Plane Block",
+            "Serratus Anterior Muscle Plane Block",
+            "Video-Assisted Thoracic Surgery",
+            "Lung Cancer",
+            "Pleural Diseases",
+            "Thoracic Epidural",
+            "Analgesia",
+            "Enhanced Recovery After Surgery"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL",
+          "enrollmentInfo": {
+            "count": 90
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Thoracic Regional Analgesia"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02550262",
+          "briefTitle": "Programmed Intermittent Epidural Bolus for Labor Analgesia During First Stage of Labor"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2015-09"
+          },
+          "completionDateStruct": {
+            "date": "2015-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Labor Pain"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 40
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Bupivacaine"
+            },
+            {
+              "name": "Fentanyl"
+            },
+            {
+              "name": "Infusion pump"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02646124",
+          "briefTitle": "Diazepam Use With Standard Management for Acute Low Back Pain"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2015-06"
+          },
+          "completionDateStruct": {
+            "date": "2016-05"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Low Back Pain"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2",
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 114
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Naproxen"
+            },
+            {
+              "name": "Placebo"
+            },
+            {
+              "name": "Diazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06293989",
+          "briefTitle": "Efficacy and Safety of Intravenous Diazepam Given at 2 Different Doses Compared to Placebo in Acute Peripheral Vertigo"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2024-05-01"
+          },
+          "completionDateStruct": {
+            "date": "2026-03-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Vertigo, Peripheral"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 1000
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Diazepam 5mg"
+            },
+            {
+              "name": "Diazepam 10 mg"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03953820",
+          "briefTitle": "Diazepam Buccal Film (DBF) - Diastat Rectal Gel (DRG) Crossover Study"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2019-04-13"
+          },
+          "completionDateStruct": {
+            "date": "2019-07-31"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Epilepsy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 31
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Diazepam Buccal Film"
+            },
+            {
+              "name": "Diastat® Rectal Gel (Valeant Pharmaceuticals USA)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03818932",
+          "briefTitle": "Nonopioid Analgesia After Anterior Cruciate Ligament Reconstruction"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2019-01-22"
+          },
+          "completionDateStruct": {
+            "date": "2020-05-20"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Anterior Cruciate Ligament Injury"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2",
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 90
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Celecoxib"
+            },
+            {
+              "name": "Hydrocodone-Acetaminophen"
+            },
+            {
+              "name": "Ketorolac"
+            },
+            {
+              "name": "Gabapentin"
+            },
+            {
+              "name": "Acetaminophen"
+            },
+            {
+              "name": "Diazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05326542",
+          "briefTitle": "Comparison of Efficacy of ESWL and Laser Lithotripsy in Chronic Pancreatitis With ERCP"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2022-09"
+          },
+          "completionDateStruct": {
+            "date": "2022-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Pancreatitis, Chronic",
+            "Pancreatic Duct Stone"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 80
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "ESWL and ERCP"
+            },
+            {
+              "name": "LL and ERCP"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02288923",
+          "briefTitle": "Trial to Compare Femoral Nerve Block With Local Anaesthetic Injection for Post-operative Pain After Knee Replacement."
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2015-03"
+          },
+          "completionDateStruct": {
+            "date": "2018-07-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Arthritis Knee"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 199
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Femoral nerve block"
+            },
+            {
+              "name": "Local Infiltration Analgesia"
+            },
+            {
+              "name": "Sub arachnoid analgesia"
+            },
+            {
+              "name": "Sedation or general anaesthesia"
+            },
+            {
+              "name": "Pre-medication"
+            },
+            {
+              "name": "Intra-operative medication"
+            },
+            {
+              "name": "Post-operative analgesia - morphine"
+            },
+            {
+              "name": "Post-operative analgesia - ibuprofen and paracetamol"
+            },
+            {
+              "name": "Regular anti emetics"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03653520",
+          "briefTitle": "Conscious Sedation Efficacy of the MKO Melt (Midazolam, Ketamine, Ondansetron)"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2017-06-28"
+          },
+          "completionDateStruct": {
+            "date": "2017-11-04"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Cataract"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 651
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Diazepam"
+            },
+            {
+              "name": "Tramadol"
+            },
+            {
+              "name": "Ondansetron"
+            },
+            {
+              "name": "MKO melt"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07020988",
+          "briefTitle": "A Study to Assess the Time to Onset of Action of Staccato Alprazolam Versus Midazolam and Diazepam in Healthy Participants"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2025-06-12"
+          },
+          "completionDateStruct": {
+            "date": "2026-01-21"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy Participants"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 55
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Staccato Alprazolam"
+            },
+            {
+              "name": "Midazolam"
+            },
+            {
+              "name": "Diazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07660952",
+          "briefTitle": "Effect of IE Glasses on MRI Patient Outcomes"
+        },
+        "statusModule": {
+          "overallStatus": "NOT_YET_RECRUITING",
+          "startDateStruct": {
+            "date": "2026-12-01"
+          },
+          "completionDateStruct": {
+            "date": "2027-12-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "MRI-related Anxiety",
+            "MRI Completion Rate"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 300
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Immersive entertainment glasses"
+            },
+            {
+              "name": "Standard of Care: Anesthesia"
+            },
+            {
+              "name": "Standard of Care: Sedative"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01675648",
+          "briefTitle": "Lofexidine for Inpatient Opiate Detox in Singapore"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2012-08"
+          },
+          "completionDateStruct": {
+            "date": "2015-07"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Opiate Dependent Patients Who Are Undergoing Inpatient Detoxification in Singapore"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 112
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Lofexidine"
+            },
+            {
+              "name": "Diazepam"
+            },
+            {
+              "name": "Placebo for Lofexidine"
+            },
+            {
+              "name": "Placebo for Diazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06889285",
+          "briefTitle": "Comparison of Safety and Efficacy Between PIEB and CEI for Labour Epidural Analgesia"
+        },
+        "statusModule": {
+          "overallStatus": "NOT_YET_RECRUITING",
+          "startDateStruct": {
+            "date": "2025-04-01"
+          },
+          "completionDateStruct": {
+            "date": "2025-12-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Analgesia, Epidural"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 76
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Continuos epidural infusion"
+            },
+            {
+              "name": "Programmed intermittent epidural bolus"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02232035",
+          "briefTitle": "Diazepam at the Active Phase of Labor"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2014-09"
+          },
+          "completionDateStruct": {
+            "date": "2015-09"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Pain",
+            "Prolonged Labour"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 400
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "normal saline/diazepam at the active phase of labor"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04364321",
+          "briefTitle": "Single Dose of Clonazepam Versus Intermiittent Diazepam for Febrile Seizures Prevention"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2020-05-13"
+          },
+          "completionDateStruct": {
+            "date": "2023-06"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Recurrent Febrile Convulsion"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 74
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Clonazepam 0.5 MG"
+            },
+            {
+              "name": "Diazepam Tablets"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02648776",
+          "briefTitle": "Risk and Benefit Assessment of Hypnotic Agents for Sleep Disorders Among Elderly"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2016-01"
+          },
+          "completionDateStruct": {
+            "date": "2018-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sleep Disorders"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL",
+          "enrollmentInfo": {
+            "count": 1400
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Exposure to sedative-hypnotic drugs"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07605598",
+          "briefTitle": "Measuring Pelvic Floor Muscle Fitness Before and After Treatment"
+        },
+        "statusModule": {
+          "overallStatus": "NOT_YET_RECRUITING",
+          "startDateStruct": {
+            "date": "2026-09-01"
+          },
+          "completionDateStruct": {
+            "date": "2029-07-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Myofacial Pain",
+            "Pelvic Pain",
+            "Myofascial Pelvic Pain",
+            "Chronic Pelvic Pain"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 120
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Near Infrared Imaging"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00319501",
+          "briefTitle": "Efficacy and Safety of Diazepam in the Management of Refractory Epilepsy in Selected Patients Who Require Intermittent Medical Intervention for Acute Repetitive Seizures."
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2006-01"
+          },
+          "completionDateStruct": {
+            "date": "2014-07"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Seizures",
+            "Epilepsies, Partial",
+            "Epilepsy, Complex Partial",
+            "Epilepsy, Generalized",
+            "Epilepsy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 234
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Placebo"
+            },
+            {
+              "name": "Vanquix Auto-Injector (Diazepam Injection)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02707094",
+          "briefTitle": "A Pilot Study Examining the Efficacy of Biomodulator Treatment for Chronic Low Back Pain"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2013-01"
+          },
+          "completionDateStruct": {
+            "date": "2016-08-31"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Chronic Low Back Pain"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 75
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Biomodulator"
+            },
+            {
+              "name": "Usual Care (Medication + Exercise)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01221883",
+          "briefTitle": "Prevention of Posttraumatic Stress Disorder (PTSD) With Diazepam"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2013-05"
+          },
+          "completionDateStruct": {
+            "date": "2014-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Posttraumatic Stress Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 40
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Diazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02474407",
+          "briefTitle": "Bioavailability, Safety and Tolerability of Diazepam Nasal Spray Versus Diazepam Rectal Gel (Diastat®)"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2015-06"
+          },
+          "completionDateStruct": {
+            "date": "2016-07"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Refractory Epilepsy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 78
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "diazepam nasal spray"
+            },
+            {
+              "name": "diazepam rectal gel"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06223191",
+          "briefTitle": "Reducing Readmissions: BNI Trial in Substance Use Disorder"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2024-01-29"
+          },
+          "completionDateStruct": {
+            "date": "2024-09-15"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Substance Use Disorders",
+            "Substance Withdrawal"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 150
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Brief Negotiated Interview"
+            },
+            {
+              "name": "Narrative Interview"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03427216",
+          "briefTitle": "Baclofen/Diazepam Supps for Treatment of Pelvic Floor Myalgia"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2018-09-01"
+          },
+          "completionDateStruct": {
+            "date": "2018-12-31"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Pelvic Floor Dyssynergia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 60
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Baclofen/diazepam"
+            },
+            {
+              "name": "Vaginal placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04885075",
+          "briefTitle": "Comparing the Efficacy of Intranasal Midazolam Versus Intravenous Diazepam for Control of Seizures in Children"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2021-05-30"
+          },
+          "completionDateStruct": {
+            "date": "2021-11-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Seizures"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 60
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "IV diazepam"
+            },
+            {
+              "name": "I/N Midazolam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00146471",
+          "briefTitle": "Efficacy and Safety of Levetiracetam in the Inpatient Treatment of Alcohol Withdrawal Syndrome"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2006-01"
+          },
+          "completionDateStruct": {
+            "date": "2007-09"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Alcohol Withdrawal Syndrome"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 120
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Levetiracetam"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05273398",
+          "briefTitle": "Effects of Diazepam on RNS Detections"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2022-03-01"
+          },
+          "completionDateStruct": {
+            "date": "2022-11-10"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Epilepsies, Partial"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 4
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "nasal diazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00127257",
+          "briefTitle": "Biofeedback for Dyssynergic Constipation"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "1999-09"
+          },
+          "completionDateStruct": {
+            "date": "2006-06"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Constipation"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 117
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Biofeedback"
+            },
+            {
+              "name": "Diazepam"
+            },
+            {
+              "name": "Pelvic floor retraining"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03056365",
+          "briefTitle": "Advanced Nurses vs. General Practitioners for the Management of Outpatient Alcohol Detox: a Safety and Cost Comparison"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2017-01-01"
+          },
+          "completionDateStruct": {
+            "date": "2021-02-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Alcohol Dependence"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 73
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Advanced Nurse (AN)"
+            },
+            {
+              "name": "General Practitioner (GP)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01759706",
+          "briefTitle": "Safety and Feasibility Study of Enhanced Recovery in Pancreaticoduodenectomy"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2010-10"
+          },
+          "completionDateStruct": {
+            "date": "2013-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Pancreatic Neoplasms"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 123
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Enhanced recovery after surgery protocol"
+            },
+            {
+              "name": "Standard perioperative care"
+            },
+            {
+              "name": "PONV prophylaxis with Ondansetron + Dexamethasone"
+            },
+            {
+              "name": "Postoperative mobilization program"
+            },
+            {
+              "name": "Epidural analgesia with naropin + sufentanil"
+            },
+            {
+              "name": "Pre-anesthetic medication with diazepam"
+            },
+            {
+              "name": "Preadmission counselling"
+            },
+            {
+              "name": "Preoperative bowel preparation with sodium phosphate"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02313337",
+          "briefTitle": "The Comparison of Different Administration Routes of Pediatric Premedication"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2014-12"
+          },
+          "completionDateStruct": {
+            "date": "2015-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Anesthesia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 80
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Oral administration"
+            },
+            {
+              "name": "Intramuscular injection"
+            },
+            {
+              "name": "Rectal perfusion"
+            },
+            {
+              "name": "Dripping nose"
+            },
+            {
+              "name": "Anesthesia induction(midazolam,fentanyl,propofol,atracurium)"
+            },
+            {
+              "name": "Intubation"
+            },
+            {
+              "name": "Anesthesia maintenance(midazolam,fentanyl,propofol,atracurium)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01438749",
+          "briefTitle": "A Study of The Abuse Liability Potential of RO4917838 in Recreational Drug Users"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2011-10"
+          },
+          "completionDateStruct": {
+            "date": "2012-05"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy Volunteer"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 177
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Placebo"
+            },
+            {
+              "name": "RO4917838"
+            },
+            {
+              "name": "diazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03246620",
+          "briefTitle": "Oral Olanzapine Versus Haloperidol or Diazepam"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2017-09-01"
+          },
+          "completionDateStruct": {
+            "date": "2018-06-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Acute Agitation",
+            "Behavioural Emergency"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 12
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Olanzapine oro-dispersible 5Mg Tab"
+            },
+            {
+              "name": "Haloperidol 2Mg encapsulated Tab"
+            },
+            {
+              "name": "Diazepam 2Mg encapsulated Tab"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01658410",
+          "briefTitle": "Short-term Endothelin A Receptor Blockade in Patients With On-pump CABG"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2012-07"
+          },
+          "completionDateStruct": {
+            "date": "2016-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Coronary Artery Disease",
+            "Aorto-coronary Bypass Grafting"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 120
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "BQ-123"
+            },
+            {
+              "name": "NaCl"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05289362",
+          "briefTitle": "Comparison of Efficacy of Basket and Balloon in the Removal of Pancreatic Duct Stones in Chronic Pancreatitis Under ERCP"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2022-06-15"
+          },
+          "completionDateStruct": {
+            "date": "2023-03-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Pancreatitis, Chronic",
+            "Pancreatic Duct Stone"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 104
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Basket group"
+            },
+            {
+              "name": "Balloon group"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06346262",
+          "briefTitle": "Seizure Rescue Medication (RM) as Part of a Comprehensive Epilepsy Self-management Package of Care"
+        },
+        "statusModule": {
+          "overallStatus": "ACTIVE_NOT_RECRUITING",
+          "startDateStruct": {
+            "date": "2024-03-05"
+          },
+          "completionDateStruct": {
+            "date": "2026-12-31"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Epilepsy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 31
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "SMART RM"
+            },
+            {
+              "name": "Valtoco Nasal Product"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02033707",
+          "briefTitle": "Effects of Hallucinogens and Other Drugs on Mood and Performance"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2014-04"
+          },
+          "completionDateStruct": {
+            "date": "2019-02"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 20
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Hallucinogens and psychoactive substances"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04570436",
+          "briefTitle": "Evaluating the Abuse Potential of NEURONTIN® When Taken Orally in Healthy Non-drug Dependent Participants With Sedative Drug Abuse Experience"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2021-03-29"
+          },
+          "completionDateStruct": {
+            "date": "2022-11-10"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Abuse Potential"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 52
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "gabapentin 600 mg"
+            },
+            {
+              "name": "gabapentin 1200 mg"
+            },
+            {
+              "name": "gabapentin 1800 mg"
+            },
+            {
+              "name": "diazepam 20 mg"
+            },
+            {
+              "name": "placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02374567",
+          "briefTitle": "Pharmacovigilance in Gerontopsychiatric Patients"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2015-01"
+          },
+          "completionDateStruct": {
+            "date": "2017-06-28"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Dementia",
+            "Depression",
+            "Schizophrenia",
+            "Psychosomatic Disorders",
+            "Anxiety Disorders"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 407
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Phenobarbital"
+            },
+            {
+              "name": "Phenytoin"
+            },
+            {
+              "name": "Carbamazepine"
+            },
+            {
+              "name": "Oxcarbazepine"
+            },
+            {
+              "name": "Valproic Acid"
+            },
+            {
+              "name": "Lamotrigine"
+            },
+            {
+              "name": "Topiramate"
+            },
+            {
+              "name": "Gabapentin"
+            },
+            {
+              "name": "Levetiracetam"
+            },
+            {
+              "name": "Pregabalin"
+            },
+            {
+              "name": "Lacosamide"
+            },
+            {
+              "name": "Clonazepam"
+            },
+            {
+              "name": "Biperiden"
+            },
+            {
+              "name": "Levomepromazine"
+            },
+            {
+              "name": "Fluphenazine"
+            },
+            {
+              "name": "Perphenazine"
+            },
+            {
+              "name": "Perazine"
+            },
+            {
+              "name": "Thioridazine"
+            },
+            {
+              "name": "Haloperidol"
+            },
+            {
+              "name": "Melperone"
+            },
+            {
+              "name": "Pipamperone"
+            },
+            {
+              "name": "Bromperidol"
+            },
+            {
+              "name": "Benperidol"
+            },
+            {
+              "name": "Sertindole"
+            },
+            {
+              "name": "Ziprasidone"
+            },
+            {
+              "name": "Flupentixol"
+            },
+            {
+              "name": "Chlorprothixene"
+            },
+            {
+              "name": "Zuclopenthixol"
+            },
+            {
+              "name": "Fluspirilene"
+            },
+            {
+              "name": "Pimozide"
+            },
+            {
+              "name": "Clozapine"
+            },
+            {
+              "name": "Olanzapine"
+            },
+            {
+              "name": "Quetiapine"
+            },
+            {
+              "name": "Sulpiride"
+            },
+            {
+              "name": "Tiapride"
+            },
+            {
+              "name": "Amisulpride"
+            },
+            {
+              "name": "Prothipendyl"
+            },
+            {
+              "name": "Risperidone"
+            },
+            {
+              "name": "Aripiprazole"
+            },
+            {
+              "name": "Paliperidone"
+            },
+            {
+              "name": "Diazepam"
+            },
+            {
+              "name": "Oxazepam"
+            },
+            {
+              "name": "Lorazepam"
+            },
+            {
+              "name": "Bromazepam"
+            },
+            {
+              "name": "Clobazam"
+            },
+            {
+              "name": "Alprazolam"
+            },
+            {
+              "name": "Hydroxyzine"
+            },
+            {
+              "name": "Buspirone"
+            },
+            {
+              "name": "Chloral Hydrate"
+            },
+            {
+              "name": "Flurazepam"
+            },
+            {
+              "name": "Nitrazepam"
+            },
+            {
+              "name": "Triazolam"
+            },
+            {
+              "name": "Lormetazepam"
+            },
+            {
+              "name": "Temazepam"
+            },
+            {
+              "name": "Midazolam"
+            },
+            {
+              "name": "Brotizolam"
+            },
+            {
+              "name": "Zopiclone"
+            },
+            {
+              "name": "Zolpidem"
+            },
+            {
+              "name": "Zaleplon"
+            },
+            {
+              "name": "Melatonin"
+            },
+            {
+              "name": "Clomethiazole"
+            },
+            {
+              "name": "Diphenhydramine"
+            },
+            {
+              "name": "Promethazine"
+            },
+            {
+              "name": "Imipramine"
+            },
+            {
+              "name": "Clomipramine"
+            },
+            {
+              "name": "Opipramol"
+            },
+            {
+              "name": "Trimipramine"
+            },
+            {
+              "name": "Amitriptyline"
+            },
+            {
+              "name": "Nortriptyline"
+            },
+            {
+              "name": "Doxepin"
+            },
+            {
+              "name": "Maprotiline"
+            },
+            {
+              "name": "Amitriptyline oxide"
+            },
+            {
+              "name": "Fluoxetine"
+            },
+            {
+              "name": "Citalopram"
+            },
+            {
+              "name": "Paroxetine"
+            },
+            {
+              "name": "Sertraline"
+            },
+            {
+              "name": "Fluvoxamine"
+            },
+            {
+              "name": "Escitalopram"
+            },
+            {
+              "name": "Tranylcypromine"
+            },
+            {
+              "name": "Moclobemide"
+            },
+            {
+              "name": "Mianserin"
+            },
+            {
+              "name": "Trazodone"
+            },
+            {
+              "name": "Mirtazapine"
+            },
+            {
+              "name": "Bupropion"
+            },
+            {
+              "name": "Venlafaxine"
+            },
+            {
+              "name": "Reboxetine"
+            },
+            {
+              "name": "Duloxetine"
+            },
+            {
+              "name": "Agomelatine"
+            },
+            {
+              "name": "Pyritinol"
+            },
+            {
+              "name": "Piracetam"
+            },
+            {
+              "name": "Donepezil"
+            },
+            {
+              "name": "Rivastigmine"
+            },
+            {
+              "name": "Galantamine"
+            },
+            {
+              "name": "Memantine"
+            },
+            {
+              "name": "Nicergoline"
+            },
+            {
+              "name": "Acamprosate"
+            },
+            {
+              "name": "Lithium"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06190483",
+          "briefTitle": "Investigating the Role of Diazepam on Brain Function and Chemistry in Psychosis Risk"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2019-07-24"
+          },
+          "completionDateStruct": {
+            "date": "2023-03-24"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Prodromal Schizophrenia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 24
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Diazepam 5 Mg Oral Tablet"
+            },
+            {
+              "name": "Ascorbic Acid 50 Mg Oral Tablet"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03631901",
+          "briefTitle": "Comparison Between Melatonin and Diazepam for Prevention of Recurrent Simple Febrile Seizures"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2017-04-01"
+          },
+          "completionDateStruct": {
+            "date": "2018-09-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Febrile Seizures"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 60
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "oral melatonin"
+            },
+            {
+              "name": "oral diazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01417078",
+          "briefTitle": "A Pharmacokinetic Study of a Single-Dose of Diazepam Nasal Spray in Adult Epileptic Patients Experiencing a Seizure Episode"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2011-09"
+          },
+          "completionDateStruct": {
+            "date": "2013-03"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Epilepsy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 31
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Diazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03636958",
+          "briefTitle": "Efficacy and Safety of Perampanel in Combination in Glioma-refractory Epilepsy"
+        },
+        "statusModule": {
+          "overallStatus": "WITHDRAWN",
+          "startDateStruct": {
+            "date": "2021-02-15"
+          },
+          "completionDateStruct": {
+            "date": "2026-12-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Refractory Epilepsy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 0
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Perampanel"
+            },
+            {
+              "name": "conventional antiepileptic treatment"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01790555",
+          "briefTitle": "Perioperative Δ9-THC for Postsurgical Pain"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2013-07"
+          },
+          "completionDateStruct": {
+            "date": "2014-04"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Pain"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 40
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Namisol"
+            },
+            {
+              "name": "Diazepam/placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03428360",
+          "briefTitle": "Safety and Tolerability Study of Diazepam Buccal Film (DBF) in Subjects With Epilepsy"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2018-01-23"
+          },
+          "completionDateStruct": {
+            "date": "2020-06-25"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Epilepsy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 149
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Diazepam Buccal Soluble Film 5, 7.5,10, 12.5,15 or 17.5 mg with individual dose determined according to age and weight category"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07844759",
+          "briefTitle": "SOLIS: Single-Dose Radiotherapy With Omission of Lumpectomy for Intact Small Breast Cancers"
+        },
+        "statusModule": {
+          "overallStatus": "NOT_YET_RECRUITING",
+          "startDateStruct": {
+            "date": "2027-01-01"
+          },
+          "completionDateStruct": {
+            "date": "2032-01-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Breast Cancer",
+            "Early-Stage Breast Carcinoma",
+            "Hormone Receptor-Positive Breast Cancer",
+            "HER2-Negative Breast Cancer"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 30
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Stereotactic Radiation Therapy"
+            },
+            {
+              "name": "Endocrine Therapy"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04858490",
+          "briefTitle": "Remote Treatment of Alcohol Withdrawal"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2021-09-24"
+          },
+          "completionDateStruct": {
+            "date": "2023-11-21"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Alcohol Withdrawal"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 30
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Diazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03165500",
+          "briefTitle": "Comparative Evaluation of Three Anxiety Control Protocols in Third Molar Extraction"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2015-12-23"
+          },
+          "completionDateStruct": {
+            "date": "2017-05-04"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Anxiety Disease"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "EARLY_PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 3
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Diazepam"
+            },
+            {
+              "name": "Midazolam"
+            },
+            {
+              "name": "Nitrous Oxide + Oxygen Gas"
+            },
+            {
+              "name": "Third molar extraction"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05076838",
+          "briefTitle": "Pharmacokinetics Study of VALTOCO® in Pediatric Subjects With Epilepsy"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2021-11-08"
+          },
+          "completionDateStruct": {
+            "date": "2025-03-11"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Epilepsy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 36
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Diazepam Nasal Spray [Valtoco]"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00707915",
+          "briefTitle": "Effects of Discontinuation of Benzodiazepine-derivative Hypnotics on Cognitive and Motor Functions in Elderly Persons"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2008-01"
+          },
+          "completionDateStruct": {
+            "date": "2010-07"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Adverse Effects"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 30
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Drug: Benzodiazepine (listed out below)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05361447",
+          "briefTitle": "Diazepam Trial in GAD65 Associated Epilepsy"
+        },
+        "statusModule": {
+          "overallStatus": "WITHDRAWN",
+          "startDateStruct": {
+            "date": "2023-01-11"
+          },
+          "completionDateStruct": {
+            "date": "2024-12-13"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "GAD 65 Antibody-associated Epilepsy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 0
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Diazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05069779",
+          "briefTitle": "Diazepam and Blood Pressure Regulation"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2017-08-01"
+          },
+          "completionDateStruct": {
+            "date": "2019-05-20"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "EARLY_PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 40
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Diazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00566683",
+          "briefTitle": "Comparison Between Nurse-Administered Propofol Sedation and Diazemuls / Pethidine in Outpatient Colonoscopy"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2005-07"
+          },
+          "completionDateStruct": {
+            "date": "2006-06"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Colonoscopy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 194
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "diazemuls, pethidine"
+            },
+            {
+              "name": "Propofol and Alfentanil"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04777552",
+          "briefTitle": "Fixed-schedule Benzodiazepine Dosing vs Based on a CIWA-Ar Alcohol Protocol in Alcohol Detoxification."
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2015-10"
+          },
+          "completionDateStruct": {
+            "date": "2016-05"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Alcoholdependence",
+            "CIWA-R",
+            "Benzodiazepines"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL",
+          "enrollmentInfo": {
+            "count": 50
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "diazepam (or equivalence if other benzodiazepine)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02822937",
+          "briefTitle": "Sensitivity of Project: EVO Monitor Cognitive Measurements to Pharmacological Agents"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2016-07"
+          },
+          "completionDateStruct": {
+            "date": "2016-11"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 18
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Methylphenidate"
+            },
+            {
+              "name": "Triazolam"
+            },
+            {
+              "name": "Project: EVO"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02659501",
+          "briefTitle": "Liposomal Bupivacaine in Implant Based Breast Reconstruction"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2015-07"
+          },
+          "completionDateStruct": {
+            "date": "2017-07"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Breast Cancer",
+            "Postoperative Pain"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 24
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Liposomal bupivacaine"
+            },
+            {
+              "name": "Bupivacaine with epinephrine"
+            },
+            {
+              "name": "Morphine sulfate"
+            },
+            {
+              "name": "Hydrocodone/acetaminophen"
+            },
+            {
+              "name": "Diazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00533286",
+          "briefTitle": "Do Benzodiazepines Improve the Outcome of Mechanical Physiotherapy for Lumbar Disk Prolapse"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2002-08"
+          },
+          "completionDateStruct": {
+            "date": "2007-04"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Pain",
+            "Disability",
+            "Paresis"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ]
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "benzodiacepine"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "nextPageToken": "ZVNj7o2Elu8o3lp9T82ju7LumpOQJJxtYfSg2fUSkA"
+}

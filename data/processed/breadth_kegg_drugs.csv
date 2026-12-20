@@ -1,0 +1,50 @@
+query_compound,kegg_drug_id,kegg_label,raw_path
+alprazolam,D00225,Alprazolam (JP19/USP/INN); Xanax (TN),data/raw/breadth/kegg/find-drug-alprazolam-277440ea2ba18ac6.json
+bromazepam,D01245,Bromazepam (JP19/USAN/INN); Lectopam (TN),data/raw/breadth/kegg/find-drug-bromazepam-494373946f5ff80d.json
+camazepam,D07315,Camazepam (INN),data/raw/breadth/kegg/find-drug-camazepam-4f2633dd412c5e38.json
+clonazepam,D00280,Clonazepam (JP19/USP/INN); Klonopin (TN),data/raw/breadth/kegg/find-drug-clonazepam-ba047af6354b2d4b.json
+clotiazepam,D01328,Clotiazepam (JP19/INN); Rize (TN),data/raw/breadth/kegg/find-drug-clotiazepam-b72ecbf66cf6e0bb.json
+cloxazolam,D01268,Cloxazolam (JP19/INN); Sepazon (TN),data/raw/breadth/kegg/find-drug-cloxazolam-34e17f7b6a190ed8.json
+delorazepam,D07784,Delorazepam (INN); Dadumir (TN),data/raw/breadth/kegg/find-drug-delorazepam-678f299df2071492.json
+diazepam,D00293,Diazepam (JP19/USP/INN); Diastat (TN); Valium (TN),data/raw/breadth/kegg/find-drug-diazepam-6bd88c7e96f3bb86.json
+diazepam,D01354,Fludiazepam (JP19/INN); Erispan (TN),data/raw/breadth/kegg/find-drug-diazepam-6bd88c7e96f3bb86.json
+estazolam,D00311,Estazolam (JP19/USP/INN); ProSom (TN),data/raw/breadth/kegg/find-drug-estazolam-a93f2d32e377650c.json
+ethyl loflazepate,D01293,Ethyl loflazepate (JP19/INN); Meilax (TN),data/raw/breadth/kegg/find-drug-ethyl loflazepate-47589fee5ed91e8c.json
+fludiazepam,D01354,Fludiazepam (JP19/INN); Erispan (TN),data/raw/breadth/kegg/find-drug-fludiazepam-dfe1e309944f7095.json
+flunitrazepam,D01230,Flunitrazepam (JP19/USAN/INN); Rohypnol (TN),data/raw/breadth/kegg/find-drug-flunitrazepam-e7d2105acf8cc7f9.json
+flurazepam,D00329,Flurazepam (JAN/INN); Insumin (TN),data/raw/breadth/kegg/find-drug-flurazepam-58aa816b5b034b30.json
+flurazepam,D00695,Flurazepam hydrochloride (USP); Flurazepam dihydrochloride; Dalmane (TN),data/raw/breadth/kegg/find-drug-flurazepam-58aa816b5b034b30.json
+flurazepam,D01408,Flurazepam hydrochloride (JP19); Flurazepam monohydrochloride; Dalmate (TN),data/raw/breadth/kegg/find-drug-flurazepam-58aa816b5b034b30.json
+fluvoxamine,D00824,Fluvoxamine maleate (JP19/USP); Luvox (TN),data/raw/breadth/kegg/find-drug-fluvoxamine-85f561ac0577257e.json
+fluvoxamine,D07984,Fluvoxamine (INN),data/raw/breadth/kegg/find-drug-fluvoxamine-85f561ac0577257e.json
+fluvoxamine maleate,D00824,Fluvoxamine maleate (JP19/USP); Luvox (TN),data/raw/breadth/kegg/find-drug-fluvoxamine maleate-02151c184c524a7e.json
+halazepam,D00338,Halazepam (USAN/INN); Paxipam (TN),data/raw/breadth/kegg/find-drug-halazepam-736143ebe8ab9fa8.json
+haloxazolam,D01758,Haloxazolam (JP19/INN); Somelin (TN),data/raw/breadth/kegg/find-drug-haloxazolam-e07da2d2bfcefd03.json
+ketazolam,D04650,Ketazolam (USAN/INN),data/raw/breadth/kegg/find-drug-ketazolam-35b34e7e4ad96051.json
+loprazolam,D07326,Loprazolam (INN); Dormonoct (TN),data/raw/breadth/kegg/find-drug-loprazolam-2eec88bc332d2685.json
+loprazolam,D08145,Loprazolam mesilate; Loprazolam mesylate; Loprazolam methanesulfonate; Havlane (TN),data/raw/breadth/kegg/find-drug-loprazolam-2eec88bc332d2685.json
+lorazepam,D00365,Lorazepam (JP19/USP/INN); Ativan (TN),data/raw/breadth/kegg/find-drug-lorazepam-beef1f4cf8a10552.json
+lorazepam,D07784,Delorazepam (INN); Dadumir (TN),data/raw/breadth/kegg/find-drug-lorazepam-beef1f4cf8a10552.json
+lormetazepam,D01657,Lormetazepam (JAN/USAN/INN); Loramet (TN),data/raw/breadth/kegg/find-drug-lormetazepam-852f9ca01447a4f0.json
+medazepam,D01292,Medazepam (JP19/INN); Pamnace (TN),data/raw/breadth/kegg/find-drug-medazepam-69c0fc5e9e3413e4.json
+medazepam,D04882,Medazepam hydrochloride (USAN); Nobrium (TN),data/raw/breadth/kegg/find-drug-medazepam-69c0fc5e9e3413e4.json
+midazolam,D00550,Midazolam (JAN/USP/INN); Dormicum (TN); Buccolam (TN); Nayzilam (TN),data/raw/breadth/kegg/find-drug-midazolam-25a437358115d405.json
+midazolam,D00696,Midazolam hydrochloride (USAN); Versed (TN),data/raw/breadth/kegg/find-drug-midazolam-25a437358115d405.json
+midazolam,D05028,Midazolam maleate (USAN),data/raw/breadth/kegg/find-drug-midazolam-25a437358115d405.json
+nimetazepam,D01593,Nimetazepam (JAN/INN); Erimin (TN),data/raw/breadth/kegg/find-drug-nimetazepam-1b5097ccda5533d7.json
+nitrazepam,D00531,Nitrazepam (JP19/USAN/INN); Benzalin (TN); Nitrazepam (TN),data/raw/breadth/kegg/find-drug-nitrazepam-74152d1215dc6686.json
+nitrazepam,D01230,Flunitrazepam (JP19/USAN/INN); Rohypnol (TN),data/raw/breadth/kegg/find-drug-nitrazepam-74152d1215dc6686.json
+nordazepam,D08283,Nordazepam (INN); Calmday (TN),data/raw/breadth/kegg/find-drug-nordazepam-4ecd456ff7ae835a.json
+oxazepam,D00464,Oxazepam (JAN/USP/INN); Serax (TN),data/raw/breadth/kegg/find-drug-oxazepam-6491460f44cd1107.json
+oxazolam,D01268,Cloxazolam (JP19/INN); Sepazon (TN),data/raw/breadth/kegg/find-drug-oxazolam-96a8e8f71a19116c.json
+oxazolam,D01278,Oxazolam (JP19/INN); Serenal (TN),data/raw/breadth/kegg/find-drug-oxazolam-96a8e8f71a19116c.json
+oxazolam,D01758,Haloxazolam (JP19/INN); Somelin (TN),data/raw/breadth/kegg/find-drug-oxazolam-96a8e8f71a19116c.json
+pinazepam,D07314,Pinazepam (INN); Domar (TN),data/raw/breadth/kegg/find-drug-pinazepam-328c1ebb6daa28e2.json
+prazepam,D00470,Prazepam (JP19/USAN/INN); Centrax (TN),data/raw/breadth/kegg/find-drug-prazepam-4531eeabab5efb06.json
+prazepam,D01279,Flutoprazepam (JAN/INN); Restas (TN),data/raw/breadth/kegg/find-drug-prazepam-4531eeabab5efb06.json
+prazepam,D03631,Cyprazepam (USAN/INN),data/raw/breadth/kegg/find-drug-prazepam-4531eeabab5efb06.json
+temazepam,D00370,Temazepam (USP/INN); Restoril (TN),data/raw/breadth/kegg/find-drug-temazepam-6f3f6306aee3366f.json
+tetrazepam,D07277,Tetrazepam (INN); Myolastan (TN),data/raw/breadth/kegg/find-drug-tetrazepam-0f7eb851f1b89da7.json
+triazolam,D00387,Triazolam (JP19/USP/INN); Halcion (TN),data/raw/breadth/kegg/find-drug-triazolam-d885d44f73f50729.json
+zolpidem,D00706,Zolpidem tartrate (JP19/USP); Ambien (TN); Intermezzo (TN),data/raw/breadth/kegg/find-drug-zolpidem-9c6c7a9b06bf978e.json
+zolpidem,D08690,Zolpidem (INN); Sanval (TN),data/raw/breadth/kegg/find-drug-zolpidem-9c6c7a9b06bf978e.json

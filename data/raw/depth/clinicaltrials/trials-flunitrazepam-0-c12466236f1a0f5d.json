@@ -1,0 +1,77 @@
+{
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02648776",
+          "briefTitle": "Risk and Benefit Assessment of Hypnotic Agents for Sleep Disorders Among Elderly"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2016-01"
+          },
+          "completionDateStruct": {
+            "date": "2018-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sleep Disorders"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL",
+          "enrollmentInfo": {
+            "count": 1400
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Exposure to sedative-hypnotic drugs"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00707915",
+          "briefTitle": "Effects of Discontinuation of Benzodiazepine-derivative Hypnotics on Cognitive and Motor Functions in Elderly Persons"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2008-01"
+          },
+          "completionDateStruct": {
+            "date": "2010-07"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Adverse Effects"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 30
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Drug: Benzodiazepine (listed out below)"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

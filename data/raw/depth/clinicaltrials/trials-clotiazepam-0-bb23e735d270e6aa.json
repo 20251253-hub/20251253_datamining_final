@@ -1,0 +1,45 @@
+{
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04440423",
+          "briefTitle": "Bioavailability of Clotiazepam 5 mg With Regards to Reference Product"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2020-03-11"
+          },
+          "completionDateStruct": {
+            "date": "2020-03-28"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Bioequivalence"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 26
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Clotiazepam 5 mg Test Product Coated Tablets"
+            },
+            {
+              "name": "Clotiazepam 5 mg Reference Product Coated Tablets"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

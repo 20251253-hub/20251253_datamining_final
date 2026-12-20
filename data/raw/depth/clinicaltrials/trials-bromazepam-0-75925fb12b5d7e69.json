@@ -1,0 +1,519 @@
+{
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04410536",
+          "briefTitle": "Home Detox in Medication Overuse Headache (MOH) During Covid-19 Emergency"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2020-06-15"
+          },
+          "completionDateStruct": {
+            "date": "2022-07-31"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Migraine, Hemicrania"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 25
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Symptomatic drugs"
+            },
+            {
+              "name": "Bridge therapy"
+            },
+            {
+              "name": "Mindfulness program"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06993662",
+          "briefTitle": "The Combination of Pharmacotherapy and Cognitive Behavioral Psychotherapy Under the Recovery Perspective."
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2025-06-02"
+          },
+          "completionDateStruct": {
+            "date": "2026-08-03"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Anxiety",
+            "Depression",
+            "Obsessive-compulsive Disorder",
+            "Personality Disorder",
+            "Bipolar Disorder",
+            "Schizophrenia",
+            "Psychotic Disorders",
+            "PTSD"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 107
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Group A. The combination of pharmacotherapy and individual cognitive behavioral psychotherapy by anxiety disorders and depression."
+            },
+            {
+              "name": "Group B. The combination of pharmacotherapy and individual cognitive behavioral psychotherapy by PTSD"
+            },
+            {
+              "name": "Group C. The combination of pharmacotherapy and individual cognitive behavioral psychotherapy by obsessive-compulsive disorder."
+            },
+            {
+              "name": "Group D.The combination of pharmacotherapy and individual cognitive behavioral psychotherapy by bipolar disorder"
+            },
+            {
+              "name": "Group E. The combination of pharmacotherapy and individual cognitive behavioral psychotherapy by schizophrenia and psychotic disorders"
+            },
+            {
+              "name": "Group F.The combination of pharmacotherapy and individual cognitive behavioral psychotherapy by personality disorders"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01984931",
+          "briefTitle": "Study of Trimebutine Maleate (NEWBUTIN SR 300 mg Tab)for Treatment of Post Operative Nausea and Vomiting"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2013-10"
+          },
+          "completionDateStruct": {
+            "date": "2013-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Nausea",
+            "Vomiting"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 45
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Trimebutine Maleate (NEWBUTIN SR 300 mg Tab)"
+            },
+            {
+              "name": "Metoclopramide hydrochloride monohydrate"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02374567",
+          "briefTitle": "Pharmacovigilance in Gerontopsychiatric Patients"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2015-01"
+          },
+          "completionDateStruct": {
+            "date": "2017-06-28"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Dementia",
+            "Depression",
+            "Schizophrenia",
+            "Psychosomatic Disorders",
+            "Anxiety Disorders"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 407
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Phenobarbital"
+            },
+            {
+              "name": "Phenytoin"
+            },
+            {
+              "name": "Carbamazepine"
+            },
+            {
+              "name": "Oxcarbazepine"
+            },
+            {
+              "name": "Valproic Acid"
+            },
+            {
+              "name": "Lamotrigine"
+            },
+            {
+              "name": "Topiramate"
+            },
+            {
+              "name": "Gabapentin"
+            },
+            {
+              "name": "Levetiracetam"
+            },
+            {
+              "name": "Pregabalin"
+            },
+            {
+              "name": "Lacosamide"
+            },
+            {
+              "name": "Clonazepam"
+            },
+            {
+              "name": "Biperiden"
+            },
+            {
+              "name": "Levomepromazine"
+            },
+            {
+              "name": "Fluphenazine"
+            },
+            {
+              "name": "Perphenazine"
+            },
+            {
+              "name": "Perazine"
+            },
+            {
+              "name": "Thioridazine"
+            },
+            {
+              "name": "Haloperidol"
+            },
+            {
+              "name": "Melperone"
+            },
+            {
+              "name": "Pipamperone"
+            },
+            {
+              "name": "Bromperidol"
+            },
+            {
+              "name": "Benperidol"
+            },
+            {
+              "name": "Sertindole"
+            },
+            {
+              "name": "Ziprasidone"
+            },
+            {
+              "name": "Flupentixol"
+            },
+            {
+              "name": "Chlorprothixene"
+            },
+            {
+              "name": "Zuclopenthixol"
+            },
+            {
+              "name": "Fluspirilene"
+            },
+            {
+              "name": "Pimozide"
+            },
+            {
+              "name": "Clozapine"
+            },
+            {
+              "name": "Olanzapine"
+            },
+            {
+              "name": "Quetiapine"
+            },
+            {
+              "name": "Sulpiride"
+            },
+            {
+              "name": "Tiapride"
+            },
+            {
+              "name": "Amisulpride"
+            },
+            {
+              "name": "Prothipendyl"
+            },
+            {
+              "name": "Risperidone"
+            },
+            {
+              "name": "Aripiprazole"
+            },
+            {
+              "name": "Paliperidone"
+            },
+            {
+              "name": "Diazepam"
+            },
+            {
+              "name": "Oxazepam"
+            },
+            {
+              "name": "Lorazepam"
+            },
+            {
+              "name": "Bromazepam"
+            },
+            {
+              "name": "Clobazam"
+            },
+            {
+              "name": "Alprazolam"
+            },
+            {
+              "name": "Hydroxyzine"
+            },
+            {
+              "name": "Buspirone"
+            },
+            {
+              "name": "Chloral Hydrate"
+            },
+            {
+              "name": "Flurazepam"
+            },
+            {
+              "name": "Nitrazepam"
+            },
+            {
+              "name": "Triazolam"
+            },
+            {
+              "name": "Lormetazepam"
+            },
+            {
+              "name": "Temazepam"
+            },
+            {
+              "name": "Midazolam"
+            },
+            {
+              "name": "Brotizolam"
+            },
+            {
+              "name": "Zopiclone"
+            },
+            {
+              "name": "Zolpidem"
+            },
+            {
+              "name": "Zaleplon"
+            },
+            {
+              "name": "Melatonin"
+            },
+            {
+              "name": "Clomethiazole"
+            },
+            {
+              "name": "Diphenhydramine"
+            },
+            {
+              "name": "Promethazine"
+            },
+            {
+              "name": "Imipramine"
+            },
+            {
+              "name": "Clomipramine"
+            },
+            {
+              "name": "Opipramol"
+            },
+            {
+              "name": "Trimipramine"
+            },
+            {
+              "name": "Amitriptyline"
+            },
+            {
+              "name": "Nortriptyline"
+            },
+            {
+              "name": "Doxepin"
+            },
+            {
+              "name": "Maprotiline"
+            },
+            {
+              "name": "Amitriptyline oxide"
+            },
+            {
+              "name": "Fluoxetine"
+            },
+            {
+              "name": "Citalopram"
+            },
+            {
+              "name": "Paroxetine"
+            },
+            {
+              "name": "Sertraline"
+            },
+            {
+              "name": "Fluvoxamine"
+            },
+            {
+              "name": "Escitalopram"
+            },
+            {
+              "name": "Tranylcypromine"
+            },
+            {
+              "name": "Moclobemide"
+            },
+            {
+              "name": "Mianserin"
+            },
+            {
+              "name": "Trazodone"
+            },
+            {
+              "name": "Mirtazapine"
+            },
+            {
+              "name": "Bupropion"
+            },
+            {
+              "name": "Venlafaxine"
+            },
+            {
+              "name": "Reboxetine"
+            },
+            {
+              "name": "Duloxetine"
+            },
+            {
+              "name": "Agomelatine"
+            },
+            {
+              "name": "Pyritinol"
+            },
+            {
+              "name": "Piracetam"
+            },
+            {
+              "name": "Donepezil"
+            },
+            {
+              "name": "Rivastigmine"
+            },
+            {
+              "name": "Galantamine"
+            },
+            {
+              "name": "Memantine"
+            },
+            {
+              "name": "Nicergoline"
+            },
+            {
+              "name": "Acamprosate"
+            },
+            {
+              "name": "Lithium"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06463210",
+          "briefTitle": "Virtual Reality for Pain Management and Patient Satisfaction During Outpatient Hysteroscopy"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2022-01-01"
+          },
+          "completionDateStruct": {
+            "date": "2022-06-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Pain, Acute",
+            "Satisfaction, Patient"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 120
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Virtual reality as a distraction technique"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

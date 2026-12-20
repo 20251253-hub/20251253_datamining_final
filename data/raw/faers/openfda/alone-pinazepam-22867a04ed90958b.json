@@ -1,0 +1,1431 @@
+{
+  "meta": {
+    "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+    "terms": "https://open.fda.gov/terms/",
+    "license": "https://open.fda.gov/license/",
+    "last_updated": "2026-10-28",
+    "results": {
+      "skip": 0,
+      "limit": 1,
+      "total": 11
+    }
+  },
+  "results": [
+    {
+      "safetyreportversion": "2",
+      "safetyreportid": "10267014",
+      "primarysourcecountry": "US",
+      "occurcountry": "US",
+      "transmissiondateformat": "102",
+      "transmissiondate": "20160815",
+      "reporttype": "2",
+      "serious": "1",
+      "seriousnesshospitalization": "1",
+      "receivedateformat": "102",
+      "receivedate": "20140630",
+      "receiptdateformat": "102",
+      "receiptdate": "20160516",
+      "fulfillexpeditecriteria": "1",
+      "companynumb": "US-ROCHE-1369567",
+      "duplicate": "1",
+      "reportduplicate": {
+        "duplicatesource": "ROCHE",
+        "duplicatenumb": "US-ROCHE-1369567"
+      },
+      "primarysource": {
+        "reportercountry": "US",
+        "qualification": "1"
+      },
+      "sender": {
+        "sendertype": "2",
+        "senderorganization": "FDA-Public Use"
+      },
+      "receiver": {
+        "receivertype": "6",
+        "receiverorganization": "FDA"
+      },
+      "patient": {
+        "patientweight": "71.4",
+        "patientsex": "1",
+        "reaction": [
+          {
+            "reactionmeddraversionpt": "19.0",
+            "reactionmeddrapt": "Weight increased",
+            "reactionoutcome": "6"
+          },
+          {
+            "reactionmeddraversionpt": "19.0",
+            "reactionmeddrapt": "Sputum discoloured",
+            "reactionoutcome": "6"
+          },
+          {
+            "reactionmeddraversionpt": "19.0",
+            "reactionmeddrapt": "Malaise",
+            "reactionoutcome": "6"
+          }
+        ],
+        "drug": [
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "MYCOPHENOLATE MOFETIL.",
+            "drugauthorizationnumb": "050722",
+            "drugadministrationroute": "065",
+            "drugindication": "PRODUCT USED FOR UNKNOWN INDICATION",
+            "actiondrug": "5",
+            "activesubstance": {
+              "activesubstancename": "MYCOPHENOLATE MOFETIL"
+            },
+            "openfda": {
+              "application_number": [
+                "ANDA203575",
+                "ANDA216390",
+                "ANDA218566",
+                "ANDA214283",
+                "ANDA210370",
+                "ANDA214525",
+                "ANDA214871",
+                "ANDA214079",
+                "NDA216482",
+                "ANDA218227",
+                "ANDA210181",
+                "ANDA212087",
+                "ANDA203859",
+                "ANDA090456",
+                "ANDA090055",
+                "ANDA065416",
+                "ANDA090253",
+                "ANDA207022",
+                "ANDA213955",
+                "ANDA065491",
+                "ANDA217828",
+                "ANDA208119",
+                "ANDA091249",
+                "ANDA200197",
+                "ANDA203005",
+                "NDA050722",
+                "NDA050723",
+                "NDA050759",
+                "ANDA212130",
+                "ANDA212634",
+                "ANDA217937",
+                "ANDA065379",
+                "ANDA065451"
+              ],
+              "brand_name": [
+                "MYCOPHENOLATE MOFETIL",
+                "MYHIBBIN",
+                "CELLCEPT"
+              ],
+              "generic_name": [
+                "MYCOPHENOLATE MOFETIL",
+                "MYCOPHENOLATE MOFETIL HYDROCHLORIDE"
+              ],
+              "manufacturer_name": [
+                "Par Health USA, LLC",
+                "ONESOURCE SPECIALTY PHARMA LIMITED",
+                "Stellon Biotech Inc.",
+                "BPI Labs LLC",
+                "VistaPharm, LLC",
+                "Lannett Company, LLC",
+                "Amneal Pharmaceuticals LLC",
+                "Wuxi Fortune Pharmaceutical Co.,Ltd.",
+                "Azurity Pharmaceuticals, Inc.",
+                "ARMAS PHARMACEUTICALS INC",
+                "Aurobindo Pharma Limited",
+                "CONCORD BIOTECH LIMITED",
+                "Mylan Institutional LLC",
+                "Strides Pharma Science Limited",
+                "Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals Inc.",
+                "Accord Healthcare Inc.",
+                "QUAGEN PHARMACEUTICALS LLC",
+                "Camber Pharmaceuticals, Inc.",
+                "Rising Pharma Holdings, Inc.",
+                "Teva Pharmaceuticals USA, Inc.",
+                "Ascend Laboratories, LLC",
+                "Advagen Pharma Limited",
+                "Genentech, Inc.",
+                "Amneal Pharmaceuticals NY LLC",
+                "Meitheal Pharmaceuticals Inc.",
+                "Sandoz Inc",
+                "Strides Pharma Inc.",
+                "NorthStar Rx LLC"
+              ],
+              "product_ndc": [
+                "42023-172",
+                "83270-000",
+                "85972-131",
+                "54288-141",
+                "66689-307",
+                "0527-5160",
+                "69238-1595",
+                "65050-2073",
+                "24338-018",
+                "72485-415",
+                "59651-646",
+                "68254-5000",
+                "68254-5003",
+                "68254-5008",
+                "67457-386",
+                "64380-725",
+                "64380-726",
+                "23155-830",
+                "23155-836",
+                "16729-019",
+                "16729-094",
+                "70752-294",
+                "31722-878",
+                "16571-282",
+                "0093-7334",
+                "59651-624",
+                "31722-879",
+                "67877-225",
+                "67877-266",
+                "67877-230",
+                "72888-185",
+                "72888-192",
+                "0004-0259",
+                "0004-0260",
+                "0004-0298",
+                "0004-0261",
+                "60219-1595",
+                "71288-803",
+                "23155-848",
+                "59651-638",
+                "0781-2067",
+                "0781-5175",
+                "42543-988",
+                "42543-989",
+                "72603-751",
+                "64380-899"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "INTRAVENOUS",
+                "ORAL"
+              ],
+              "substance_name": [
+                "MYCOPHENOLATE MOFETIL",
+                "MYCOPHENOLATE MOFETIL HYDROCHLORIDE"
+              ],
+              "rxcui": [
+                "311881",
+                "311880",
+                "199058",
+                "2684851",
+                "200060",
+                "213394",
+                "616435",
+                "616444",
+                "616447"
+              ],
+              "spl_id": [
+                "1df5a45a-835a-454f-b9b1-5265b801cdca",
+                "42ed2be4-bc3d-281a-e063-6394a90aeb7f",
+                "29589abf-8fa1-4da3-a032-245f8a45b788",
+                "5256e12d-9172-485c-8126-9f4414375dc2",
+                "3890838f-43bb-4547-9b10-ca083a43285e",
+                "759c9e90-2912-4bc1-aed4-b86e8ffc2dd1",
+                "3c088103-bf1f-44d4-add3-4a01acb30b4f",
+                "61cbbc20-6158-cc94-e063-6294a90a07f6",
+                "4a03cc1d-8a3d-4b41-a8df-2772a513bd61",
+                "42edff88-f01d-0908-e063-6294a90a3b0f",
+                "8a61f3b8-01d2-4e75-b828-4fc3a8c495f2",
+                "fca56679-0b66-41fe-abf3-6591c1984538",
+                "5b9a63b0-3dd5-4978-aa72-dcf25a456ece",
+                "4c643876-2577-4197-ac9b-81bab65d1362",
+                "51752987-c49c-40b6-8fe2-1d1c99554312",
+                "4c6ca7cd-80b3-4703-904c-6d6d78965f4b",
+                "50ae55f7-2f85-5d74-e063-6394a90acdb1",
+                "215ded5d-6271-4568-af2b-75e5f21501ba",
+                "3b604c8c-672d-7b1e-e063-6394a90a255f",
+                "05bd9607-bf17-4efc-9677-e6d2b71eb072",
+                "2664837b-63f9-4ee2-914b-117b79951de2",
+                "467c7d28-a9c8-4283-9ca9-92762b700ce0",
+                "5ebb7856-5d51-954b-e063-6394a90aecfb",
+                "f8b5a092-55fd-4e91-aa56-98fe69f1c091",
+                "967b53be-dfe4-4767-878c-d6a16cd3d391",
+                "f2ff4283-6a46-451e-9a9e-e7090ecf2b3a",
+                "1e79ff42-b246-420f-96af-a7b8cbf6e76e",
+                "545a5c62-f746-4667-91ec-68673bfa787f",
+                "8c49656c-3408-41e6-be90-e003e057d2fc",
+                "b5316b1d-ed7b-426d-9b86-dd17018c97a5",
+                "bf940921-8ba5-4588-8ffb-2febf7343c19",
+                "f16b81a1-be72-4568-a842-d06fae154a55",
+                "f2e4fa33-6e09-487c-aa77-bb4937983db6",
+                "127eabe2-8386-452a-ad6b-d879e1f2c099",
+                "25c9821b-c69f-41c2-8808-ddb21f22373a"
+              ],
+              "spl_set_id": [
+                "35ba0428-e267-49a5-99a9-c58853f7989d",
+                "461a252f-ff81-4e08-b256-a497b14835fa",
+                "b88aa0e3-97cc-4b0e-8ffb-5ec363772a28",
+                "32001417-130d-4c08-8e63-94ba3627ce5f",
+                "175d8b87-e06a-4c9e-b3de-378114b52274",
+                "24c0b94a-c141-44b6-a6f0-ade1669b254c",
+                "27fd9381-8d82-4187-897f-98f41f94e90f",
+                "ca633c6a-1e58-4faa-8e5d-71f89cefaa01",
+                "d9af72d6-7b3e-4c08-94b9-1d8b499cb7f9",
+                "ffcc237c-f31b-77b8-e053-6294a90a603e",
+                "20fa7709-a203-481f-aaf4-e98fab1acd0d",
+                "64ac00ee-298c-49cf-a91c-78019a0d014d",
+                "0694b4b3-52e3-499b-85d9-a46df11aba67",
+                "da02b428-42a4-4007-b0b7-695f2db010f2",
+                "32dd890a-cfe3-4129-bce6-1d3dbe38e4f3",
+                "3ac54299-15cc-4c7a-8831-60c15a859b85",
+                "741e079a-646b-47ec-84ac-8e12574c2aaf",
+                "838449b3-4397-4e35-b9b9-683f5a48bff2",
+                "118e9bc8-c1a9-41d0-89e6-251f3be0b99c",
+                "bbe03c1d-02ca-4d39-ace6-6f47e916d5b7",
+                "b414303f-e6f3-4e22-a537-96be352b59a4",
+                "3eb584dc-f72d-4545-96fa-ab3d47be41ce",
+                "c3ded171-89da-4644-9ee8-dbcf6258036f",
+                "9f84ea84-2d8b-4d91-a33f-7dfb5df937dc",
+                "21ff53b0-b4ba-4473-91e4-76ef41681064",
+                "a15c26d8-5a27-48ba-a669-8546803d901f",
+                "37241e87-4af4-4dc3-a1aa-ea6f20d8dc40",
+                "5d7f7b88-79e3-4a56-a9f3-796c28049a60",
+                "9650af9b-d36f-4a2f-9647-d0f798933402",
+                "df3ba2e9-00bb-40af-8658-2c5fd2e398ef",
+                "8faf357b-99a1-440b-8eac-8545cb19a69c",
+                "99b2eb58-8d14-48fc-bbe1-aacb711a783e",
+                "9d8c09fc-1df2-4f39-8e1a-c4b296d1a260",
+                "127eabe2-8386-452a-ad6b-d879e1f2c099",
+                "c1c4cb31-00a7-417e-9775-24e849d62791"
+              ],
+              "package_ndc": [
+                "42023-172-04",
+                "83270-000-04",
+                "85972-131-11",
+                "54288-141-04",
+                "66689-307-08",
+                "0527-5160-82",
+                "69238-1595-2",
+                "65050-2073-0",
+                "24338-018-01",
+                "72485-415-04",
+                "59651-646-26",
+                "68254-5000-2",
+                "68254-5000-1",
+                "68254-5003-1",
+                "68254-5003-2",
+                "68254-5003-3",
+                "68254-5008-1",
+                "67457-386-00",
+                "67457-386-81",
+                "64380-725-06",
+                "64380-725-07",
+                "64380-726-06",
+                "64380-726-07",
+                "64380-726-11",
+                "23155-836-01",
+                "23155-836-05",
+                "23155-830-01",
+                "23155-830-05",
+                "16729-094-01",
+                "16729-094-29",
+                "16729-094-16",
+                "16729-019-01",
+                "16729-019-16",
+                "70752-294-60",
+                "31722-878-01",
+                "31722-878-05",
+                "16571-282-17",
+                "0093-7334-01",
+                "0093-7334-05",
+                "59651-624-01",
+                "59651-624-05",
+                "31722-879-01",
+                "31722-879-05",
+                "67877-225-01",
+                "67877-225-05",
+                "67877-225-84",
+                "67877-225-38",
+                "67877-266-01",
+                "67877-266-05",
+                "67877-266-84",
+                "67877-266-38",
+                "67877-230-22",
+                "72888-192-01",
+                "72888-192-05",
+                "72888-185-01",
+                "72888-185-05",
+                "0004-0260-01",
+                "0004-0260-43",
+                "0004-0259-01",
+                "0004-0259-43",
+                "0004-0298-09",
+                "0004-0261-29",
+                "60219-1595-2",
+                "71288-803-20",
+                "71288-803-21",
+                "23155-848-51",
+                "59651-638-01",
+                "59651-638-05",
+                "0781-2067-89",
+                "0781-2067-01",
+                "0781-2067-05",
+                "0781-2067-72",
+                "0781-5175-01",
+                "0781-5175-05",
+                "0781-5175-10",
+                "42543-989-06",
+                "42543-989-07",
+                "42543-988-06",
+                "42543-988-07",
+                "72603-751-01",
+                "64380-899-00"
+              ],
+              "unii": [
+                "9242ECW6R0",
+                "UXH81S8ZVB"
+              ]
+            }
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "PINAZEPAM"
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "ZITHROMAX",
+            "activesubstance": {
+              "activesubstancename": "AZITHROMYCIN DIHYDRATE"
+            },
+            "openfda": {
+              "application_number": [
+                "NDA050711",
+                "NDA050784",
+                "NDA050710",
+                "NDA050733"
+              ],
+              "brand_name": [
+                "ZITHROMAX"
+              ],
+              "generic_name": [
+                "AZITHROMYCIN DIHYDRATE"
+              ],
+              "manufacturer_name": [
+                "Pfizer Laboratories Div Pfizer Inc"
+              ],
+              "product_ndc": [
+                "0069-3060",
+                "0069-3070",
+                "0069-3110",
+                "0069-3120",
+                "0069-3130",
+                "0069-3140",
+                "0069-4061",
+                "0069-3150",
+                "0069-0400"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "ORAL",
+                "INTRAVENOUS"
+              ],
+              "substance_name": [
+                "AZITHROMYCIN DIHYDRATE"
+              ],
+              "rxcui": [
+                "105260",
+                "141963",
+                "211307",
+                "212446",
+                "226827",
+                "248656",
+                "308459",
+                "308460",
+                "749780",
+                "749783",
+                "750149",
+                "750157",
+                "1668238",
+                "1668240"
+              ],
+              "spl_id": [
+                "1c5f0fcc-88ce-47e9-a128-b7326b7a5a02",
+                "73a19258-3cc4-49b1-8f18-e17fd418fe36",
+                "1e05ce8c-940d-4250-929a-02e7fbc4665f"
+              ],
+              "spl_set_id": [
+                "db52b91e-79f7-4cc1-9564-f2eee8e31c45",
+                "3b631aa1-2d46-40bc-a614-d698301ea4f9",
+                "8d24bacb-feff-4c6a-b8df-625e1435387a"
+              ],
+              "package_ndc": [
+                "0069-3060-30",
+                "0069-3060-75",
+                "0069-3060-86",
+                "0069-3070-30",
+                "0069-3070-75",
+                "0069-3110-19",
+                "0069-3120-19",
+                "0069-3130-19",
+                "0069-3140-19",
+                "0069-4061-01",
+                "0069-4061-75",
+                "0069-4061-89",
+                "0069-3150-84",
+                "0069-3150-83",
+                "0069-0400-01",
+                "0069-0400-10"
+              ],
+              "unii": [
+                "5FD1131I7S"
+              ]
+            }
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "ZYVOX",
+            "activesubstance": {
+              "activesubstancename": "LINEZOLID"
+            },
+            "openfda": {
+              "application_number": [
+                "NDA021131",
+                "NDA021132",
+                "NDA021130"
+              ],
+              "brand_name": [
+                "ZYVOX"
+              ],
+              "generic_name": [
+                "LINEZOLID"
+              ],
+              "manufacturer_name": [
+                "Hp Halden Pharma AS",
+                "Pharmacia & Upjohn Company LLC"
+              ],
+              "product_ndc": [
+                "66298-7807",
+                "0009-5136",
+                "0009-5137",
+                "0009-5140",
+                "0009-5138",
+                "66298-5137",
+                "66298-5140",
+                "0009-7807"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "INTRAVENOUS",
+                "ORAL"
+              ],
+              "substance_name": [
+                "LINEZOLID"
+              ],
+              "rxcui": [
+                "1662285",
+                "1662286",
+                "262091",
+                "311345",
+                "311347",
+                "581614",
+                "1662278",
+                "1662280"
+              ],
+              "spl_id": [
+                "19877e50-8bfb-427d-e063-6294a90a150f",
+                "93afd361-0b17-47b7-88f6-4f13b4ad0e9c",
+                "1988348c-3b04-2b38-e063-6394a90ada27",
+                "19883774-59a8-7251-e063-6294a90a3f5e",
+                "579f1fdc-c3a4-43fa-a529-ac9386c009e2"
+              ],
+              "spl_set_id": [
+                "b0c75e79-bf29-4f1d-a45d-ae28398a52d9",
+                "6e70e63b-bfd5-478d-a8ee-8ba22c9efabd",
+                "ce57225b-4580-442b-8c48-8045297cbb50",
+                "efe6818c-b798-4d1d-8196-6447a305ad71",
+                "3e5e9975-6f36-42e4-ab46-0e75dda83592"
+              ],
+              "package_ndc": [
+                "66298-7807-1",
+                "0009-5137-01",
+                "0009-5137-04",
+                "0009-5140-01",
+                "0009-5140-04",
+                "0009-5136-01",
+                "0009-5136-04",
+                "0009-5138-02",
+                "0009-5138-03",
+                "66298-5137-1",
+                "66298-5140-1",
+                "0009-7807-01",
+                "0009-7807-02"
+              ],
+              "nui": [
+                "N0000175495",
+                "M0361132"
+              ],
+              "pharm_class_epc": [
+                "Oxazolidinone Antibacterial [EPC]"
+              ],
+              "pharm_class_cs": [
+                "Oxazolidinones [CS]"
+              ],
+              "unii": [
+                "ISQ9I6J12J"
+              ]
+            }
+          },
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "XOLAIR",
+            "drugauthorizationnumb": "103976",
+            "drugstructuredosagenumb": "375",
+            "drugstructuredosageunit": "003",
+            "drugdosageform": "SOLUTION FOR INJECTION",
+            "drugadministrationroute": "058",
+            "actiondrug": "5",
+            "activesubstance": {
+              "activesubstancename": "OMALIZUMAB"
+            },
+            "openfda": {
+              "application_number": [
+                "BLA103976"
+              ],
+              "brand_name": [
+                "XOLAIR"
+              ],
+              "generic_name": [
+                "OMALIZUMAB"
+              ],
+              "manufacturer_name": [
+                "Genentech, Inc."
+              ],
+              "product_ndc": [
+                "50242-040",
+                "50242-214",
+                "50242-215",
+                "50242-227"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "SUBCUTANEOUS"
+              ],
+              "substance_name": [
+                "OMALIZUMAB"
+              ],
+              "rxcui": [
+                "1657209",
+                "1657212",
+                "2058943",
+                "2058946",
+                "2058949",
+                "2058950",
+                "2663917",
+                "2663918",
+                "2663920",
+                "2663923",
+                "2673760",
+                "2673761",
+                "2673762",
+                "2673763"
+              ],
+              "spl_id": [
+                "114d9208-9ec3-4ba0-99aa-719ddd7a56fe"
+              ],
+              "spl_set_id": [
+                "7f6a2191-adfb-48b9-9bfa-0d9920479f0d"
+              ],
+              "package_ndc": [
+                "50242-040-62",
+                "50242-040-86",
+                "50242-214-03",
+                "50242-214-55",
+                "50242-214-99",
+                "50242-214-83",
+                "50242-215-03",
+                "50242-215-55",
+                "50242-215-99",
+                "50242-215-83",
+                "50242-227-01",
+                "50242-227-55",
+                "50242-227-99",
+                "50242-227-86"
+              ],
+              "nui": [
+                "N0000175794",
+                "N0000175793",
+                "N0000175792"
+              ],
+              "pharm_class_epc": [
+                "Anti-IgE [EPC]"
+              ],
+              "pharm_class_pe": [
+                "Decreased IgE Activity [PE]"
+              ],
+              "pharm_class_moa": [
+                "IgE-directed Antibody Interactions [MoA]"
+              ],
+              "unii": [
+                "2P471X1Z11"
+              ]
+            }
+          },
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "XOLAIR",
+            "drugauthorizationnumb": "103976",
+            "drugstructuredosagenumb": "375",
+            "drugstructuredosageunit": "003",
+            "drugseparatedosagenumb": "1",
+            "drugintervaldosageunitnumb": "2",
+            "drugintervaldosagedefinition": "803",
+            "drugdosageform": "SOLUTION FOR INJECTION",
+            "drugadministrationroute": "058",
+            "actiondrug": "5",
+            "activesubstance": {
+              "activesubstancename": "OMALIZUMAB"
+            },
+            "openfda": {
+              "application_number": [
+                "BLA103976"
+              ],
+              "brand_name": [
+                "XOLAIR"
+              ],
+              "generic_name": [
+                "OMALIZUMAB"
+              ],
+              "manufacturer_name": [
+                "Genentech, Inc."
+              ],
+              "product_ndc": [
+                "50242-040",
+                "50242-214",
+                "50242-215",
+                "50242-227"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "SUBCUTANEOUS"
+              ],
+              "substance_name": [
+                "OMALIZUMAB"
+              ],
+              "rxcui": [
+                "1657209",
+                "1657212",
+                "2058943",
+                "2058946",
+                "2058949",
+                "2058950",
+                "2663917",
+                "2663918",
+                "2663920",
+                "2663923",
+                "2673760",
+                "2673761",
+                "2673762",
+                "2673763"
+              ],
+              "spl_id": [
+                "114d9208-9ec3-4ba0-99aa-719ddd7a56fe"
+              ],
+              "spl_set_id": [
+                "7f6a2191-adfb-48b9-9bfa-0d9920479f0d"
+              ],
+              "package_ndc": [
+                "50242-040-62",
+                "50242-040-86",
+                "50242-214-03",
+                "50242-214-55",
+                "50242-214-99",
+                "50242-214-83",
+                "50242-215-03",
+                "50242-215-55",
+                "50242-215-99",
+                "50242-215-83",
+                "50242-227-01",
+                "50242-227-55",
+                "50242-227-99",
+                "50242-227-86"
+              ],
+              "nui": [
+                "N0000175794",
+                "N0000175793",
+                "N0000175792"
+              ],
+              "pharm_class_epc": [
+                "Anti-IgE [EPC]"
+              ],
+              "pharm_class_pe": [
+                "Decreased IgE Activity [PE]"
+              ],
+              "pharm_class_moa": [
+                "IgE-directed Antibody Interactions [MoA]"
+              ],
+              "unii": [
+                "2P471X1Z11"
+              ]
+            }
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "SINGULAIR",
+            "activesubstance": {
+              "activesubstancename": "MONTELUKAST SODIUM"
+            },
+            "openfda": {
+              "application_number": [
+                "NDA020830",
+                "NDA021409",
+                "NDA020829"
+              ],
+              "brand_name": [
+                "SINGULAIR"
+              ],
+              "generic_name": [
+                "MONTELUKAST SODIUM"
+              ],
+              "manufacturer_name": [
+                "Organon LLC"
+              ],
+              "product_ndc": [
+                "78206-170",
+                "78206-171",
+                "78206-173",
+                "78206-172"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "ORAL"
+              ],
+              "substance_name": [
+                "MONTELUKAST SODIUM"
+              ],
+              "rxcui": [
+                "153892",
+                "153893",
+                "200224",
+                "242438",
+                "261367",
+                "311759",
+                "351246",
+                "404406"
+              ],
+              "spl_id": [
+                "6d2d638e-9167-4f3f-a4e2-2b680d8b728e"
+              ],
+              "spl_set_id": [
+                "482dcc92-b47f-4ea6-854a-f5ac2aea7842"
+              ],
+              "package_ndc": [
+                "78206-171-01",
+                "78206-170-01",
+                "78206-173-01",
+                "78206-172-01",
+                "78206-172-02"
+              ],
+              "unii": [
+                "U1O3J18SFL"
+              ]
+            }
+          },
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "XOLAIR",
+            "drugauthorizationnumb": "103976",
+            "drugstructuredosagenumb": "300",
+            "drugstructuredosageunit": "003",
+            "drugdosageform": "SOLUTION FOR INJECTION",
+            "drugadministrationroute": "058",
+            "drugindication": "ASTHMA",
+            "actiondrug": "5",
+            "activesubstance": {
+              "activesubstancename": "OMALIZUMAB"
+            },
+            "openfda": {
+              "application_number": [
+                "BLA103976"
+              ],
+              "brand_name": [
+                "XOLAIR"
+              ],
+              "generic_name": [
+                "OMALIZUMAB"
+              ],
+              "manufacturer_name": [
+                "Genentech, Inc."
+              ],
+              "product_ndc": [
+                "50242-040",
+                "50242-214",
+                "50242-215",
+                "50242-227"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "SUBCUTANEOUS"
+              ],
+              "substance_name": [
+                "OMALIZUMAB"
+              ],
+              "rxcui": [
+                "1657209",
+                "1657212",
+                "2058943",
+                "2058946",
+                "2058949",
+                "2058950",
+                "2663917",
+                "2663918",
+                "2663920",
+                "2663923",
+                "2673760",
+                "2673761",
+                "2673762",
+                "2673763"
+              ],
+              "spl_id": [
+                "114d9208-9ec3-4ba0-99aa-719ddd7a56fe"
+              ],
+              "spl_set_id": [
+                "7f6a2191-adfb-48b9-9bfa-0d9920479f0d"
+              ],
+              "package_ndc": [
+                "50242-040-62",
+                "50242-040-86",
+                "50242-214-03",
+                "50242-214-55",
+                "50242-214-99",
+                "50242-214-83",
+                "50242-215-03",
+                "50242-215-55",
+                "50242-215-99",
+                "50242-215-83",
+                "50242-227-01",
+                "50242-227-55",
+                "50242-227-99",
+                "50242-227-86"
+              ],
+              "nui": [
+                "N0000175794",
+                "N0000175793",
+                "N0000175792"
+              ],
+              "pharm_class_epc": [
+                "Anti-IgE [EPC]"
+              ],
+              "pharm_class_pe": [
+                "Decreased IgE Activity [PE]"
+              ],
+              "pharm_class_moa": [
+                "IgE-directed Antibody Interactions [MoA]"
+              ],
+              "unii": [
+                "2P471X1Z11"
+              ]
+            }
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "CREON",
+            "activesubstance": {
+              "activesubstancename": "PANCRELIPASE AMYLASE\\PANCRELIPASE LIPASE\\PANCRELIPASE PROTEASE"
+            },
+            "openfda": {
+              "application_number": [
+                "BLA020725"
+              ],
+              "brand_name": [
+                "CREON"
+              ],
+              "generic_name": [
+                "PANCRELIPASE"
+              ],
+              "manufacturer_name": [
+                "AbbVie Inc."
+              ],
+              "product_ndc": [
+                "0032-0045",
+                "0032-1203",
+                "0032-1206",
+                "0032-1212",
+                "0032-1224",
+                "0032-3016",
+                "0032-0046",
+                "0032-0047",
+                "0032-2636",
+                "0032-2637"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "ORAL"
+              ],
+              "substance_name": [
+                "PANCRELIPASE AMYLASE",
+                "PANCRELIPASE LIPASE",
+                "PANCRELIPASE PROTEASE"
+              ],
+              "rxcui": [
+                "855495",
+                "855499",
+                "855503",
+                "863829",
+                "863836",
+                "863841",
+                "1113042",
+                "1113046",
+                "1373325",
+                "1373327"
+              ],
+              "spl_id": [
+                "a43ddd93-7d01-4bb9-95e3-b0629fe8ac87"
+              ],
+              "spl_set_id": [
+                "073201aa-556d-4a70-918e-84e9616fd88d"
+              ],
+              "package_ndc": [
+                "0032-1203-70",
+                "0032-1203-64",
+                "0032-1206-07",
+                "0032-1206-01",
+                "0032-1206-56",
+                "0032-1212-07",
+                "0032-1212-01",
+                "0032-1212-46",
+                "0032-1212-13",
+                "0032-1224-07",
+                "0032-1224-01",
+                "0032-1224-46",
+                "0032-3016-28",
+                "0032-3016-13",
+                "0032-3016-50",
+                "0032-3016-12",
+                "0032-0045-70",
+                "0032-0045-30",
+                "0032-0046-30",
+                "0032-0046-70",
+                "0032-0047-30",
+                "0032-0047-70",
+                "0032-2636-70",
+                "0032-2636-01",
+                "0032-2636-30",
+                "0032-2637-70",
+                "0032-2637-01",
+                "0032-2637-30"
+              ],
+              "unii": [
+                "3560D81V50",
+                "8MYC33932O",
+                "YOJ58O116E"
+              ]
+            }
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "METHOTREXATE",
+            "drugstructuredosagenumb": "5",
+            "drugstructuredosageunit": "003",
+            "drugadministrationroute": "065",
+            "activesubstance": {
+              "activesubstancename": "METHOTREXATE"
+            },
+            "openfda": {
+              "application_number": [
+                "ANDA210454",
+                "NDA011719",
+                "NDA212479",
+                "ANDA040385",
+                "ANDA040263",
+                "ANDA220225",
+                "ANDA040632",
+                "ANDA201529",
+                "ANDA201749",
+                "ANDA081235",
+                "NDA205776",
+                "NDA208400",
+                "ANDA040266",
+                "ANDA040843",
+                "ANDA207812",
+                "ANDA081099",
+                "ANDA040716",
+                "ANDA089343",
+                "ANDA089342",
+                "ANDA089341",
+                "ANDA089340",
+                "ANDA213343",
+                "ANDA217552",
+                "NDA204824"
+              ],
+              "brand_name": [
+                "METHOTREXATE",
+                "JYLAMVO",
+                "TREXALL",
+                "RASUVO",
+                "XATMEP",
+                "OTREXUP"
+              ],
+              "generic_name": [
+                "METHOTREXATE",
+                "METHOTREXATE SODIUM"
+              ],
+              "manufacturer_name": [
+                "Chartwell RX, LLC",
+                "Hospira, Inc.",
+                "SHORLA ONCOLOGY INC.",
+                "Teva Women's Health LLC",
+                "Fresenius Kabi USA, LLC",
+                "Alembic Pharmaceuticals Inc.",
+                "Hikma Pharmaceuticals USA Inc.",
+                "Alembic Pharmaceuticals Limited",
+                "Eugia US LLC",
+                "Sun Pharmaceutical Industries, Inc.",
+                "Mylan Pharmaceuticals Inc.",
+                "Medexus Pharma Inc.",
+                "Aurobindo Pharma Limited",
+                "Azurity Pharmaceuticals, Inc.",
+                "Teva Parenteral Medicines, Inc.",
+                "Zydus Pharmaceuticals USA Inc.",
+                "Teva Pharmaceuticals USA, Inc.",
+                "Accord Healthcare, Inc.",
+                "Zydus Lifesciences Limited",
+                "Accord Healthcare Inc.",
+                "Antares Pharma, Inc."
+              ],
+              "product_ndc": [
+                "62135-772",
+                "61703-350",
+                "61703-408",
+                "81927-204",
+                "51285-366",
+                "51285-367",
+                "51285-368",
+                "51285-369",
+                "63323-123",
+                "62332-711",
+                "62332-712",
+                "0143-9830",
+                "46708-711",
+                "46708-712",
+                "55150-510",
+                "55150-511",
+                "55150-512",
+                "55150-513",
+                "47335-235",
+                "61703-124",
+                "61703-161",
+                "0378-0014",
+                "0143-9367",
+                "59137-505",
+                "59137-510",
+                "59137-515",
+                "59137-520",
+                "59137-525",
+                "59137-530",
+                "59137-535",
+                "59137-540",
+                "59137-545",
+                "59137-550",
+                "59651-182",
+                "52652-2001",
+                "63323-122",
+                "0703-3671",
+                "0703-3675",
+                "0703-3678",
+                "68382-775",
+                "0555-0572",
+                "16729-277",
+                "0143-9516",
+                "0143-9519",
+                "0143-9518",
+                "0143-9517",
+                "70771-1058",
+                "16729-486",
+                "62332-730",
+                "54436-010",
+                "54436-075",
+                "54436-012",
+                "54436-015",
+                "54436-017",
+                "54436-020",
+                "54436-022",
+                "54436-025",
+                "46708-730"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "ORAL",
+                "INTRAMUSCULAR",
+                "INTRAVENOUS",
+                "SUBCUTANEOUS",
+                "INTRATHECAL",
+                "INTRA-ARTERIAL"
+              ],
+              "substance_name": [
+                "METHOTREXATE SODIUM",
+                "METHOTREXATE"
+              ],
+              "rxcui": [
+                "105585",
+                "1655956",
+                "1946772",
+                "2671456",
+                "2671462",
+                "105586",
+                "283510",
+                "283511",
+                "283671",
+                "284592",
+                "284593",
+                "284594",
+                "284595",
+                "311625",
+                "1655959",
+                "1655960",
+                "1655967",
+                "1655968",
+                "1921592",
+                "1921598",
+                "1441402",
+                "1441407",
+                "1441411",
+                "1441413",
+                "1441416",
+                "1441418",
+                "1441422",
+                "1441424",
+                "1594757",
+                "1594759",
+                "1747179",
+                "1747181",
+                "1747185",
+                "1747187",
+                "1747192",
+                "1747194"
+              ],
+              "spl_id": [
+                "462a5023-e5a1-692a-e063-6294a90a7236",
+                "6d38984b-4deb-42c3-bf1d-4e0b0c8887e6",
+                "db79ea57-58c9-4bd4-86df-9a23f3294ac8",
+                "5f874f40-3b32-f9d2-e063-6394a90ad346",
+                "d1e7432e-253d-49f0-ab0a-bb859210ccd6",
+                "880c2caa-1b11-45ce-a54e-a3733da367f0",
+                "41f7d8e8-3ea9-4ef4-964f-082d49fc0f48",
+                "49eb25b2-c59c-4374-a216-076767fe1126",
+                "e98b2abd-8068-482e-9ce3-1ab262f0838e",
+                "b9d084a8-df09-43ee-9148-9cc71ee888ef",
+                "524f657e-d138-9c87-e063-6294a90a93ad",
+                "46b278e8-a016-4a68-b1c1-570d1bbdc10e",
+                "03de6b82-f3de-40e3-8482-e8bf73124f24",
+                "e051c8d1-9344-44e7-8813-1b884ccec20f",
+                "d93390b7-e61c-4b65-8f15-b1b4b430d14d",
+                "9fe03573-fff3-4051-8598-8542eee1273f",
+                "4e3b0925-2cdc-4743-91cf-860d98dd4661",
+                "3d21237a-ef53-4592-bf06-0c739696203d",
+                "e81074cc-12b4-4ac9-a5bb-749188989b2c",
+                "5d9b7269-19d4-4d2c-b252-f3ff759dffa5",
+                "9c7cf5a6-e720-4e83-bb08-f371e9bb9c9e",
+                "5aa89975-d1a1-19f1-e063-6294a90a4b3e",
+                "3046ff78-3565-46d1-a88b-283e5ff6e7c3",
+                "ae399908-cfb6-44dc-83da-8981f5dabbb8",
+                "52d366f6-f339-ff1a-e063-6294a90a1577",
+                "9dd138d6-6889-400e-a994-9931af68244a",
+                "2d07eb50-d314-a6a0-e063-6394a90ac970",
+                "ff55c573-dc84-4ff3-9d10-2b24c47dd679"
+              ],
+              "spl_set_id": [
+                "2609da8f-80dc-448e-8eba-35d11488ce7f",
+                "0d63ba29-b692-41b4-87e8-351265c8273f",
+                "0e30eaef-5a09-4104-8a11-c32933eadeab",
+                "96e931f5-51ae-4bdf-a441-bb0dd26d4c0e",
+                "e942f8db-510f-44d6-acb5-b822196f5e8c",
+                "b585f621-f6c9-4735-ab61-bd1b401f3df0",
+                "a63364d5-4dfa-49d7-8a5e-c8959ae1d37a",
+                "b080eb92-fc72-4ce6-a7ab-3f9ce2415526",
+                "e98b2abd-8068-482e-9ce3-1ab262f0838e",
+                "63bb6fbf-dd59-4edc-af8f-d0c397ca1262",
+                "8f1260de-b60c-4f0e-8af6-0e957b0a281b",
+                "bd287e89-32f9-4396-95fa-4b562869f476",
+                "70c09984-2b36-424f-8b27-3fd0cd4e833d",
+                "8593f7fc-eabe-44ae-bb05-b3d7d408e4f7",
+                "d0075461-0e7e-4967-9c9b-d6440e912c0e",
+                "09931d44-a3f8-49dc-a3f2-b527ee4214bf",
+                "aec9984e-34c5-481b-b6bf-9bb5caf1daf8",
+                "ec476b11-0b3c-4139-b1eb-a3daa76bc271",
+                "346ec9ce-dc98-4a55-b55e-d3af11f2d703",
+                "948e0bab-6524-4b87-9853-1799d4415558",
+                "9b34b1d8-d125-41a2-9f6f-3fab67b573bd",
+                "dd035a9f-cd40-4314-b9d8-2294b8a924e2",
+                "3989d30d-56e5-4e8d-9379-c30fecc894f2",
+                "59ea7b32-2b6d-4197-92c3-015936f04ebe",
+                "874c7f43-a3be-4236-89cc-24c44e3c5813",
+                "04a95db9-a124-4b97-bd71-1c37a6b3b0c8",
+                "9ab8ce16-f7de-41d4-a4c8-1c742621b6d5",
+                "ff55c573-dc84-4ff3-9d10-2b24c47dd679"
+              ],
+              "package_ndc": [
+                "62135-772-35",
+                "61703-350-37",
+                "61703-350-38",
+                "61703-408-41",
+                "61703-350-09",
+                "61703-350-10",
+                "61703-408-25",
+                "81927-204-01",
+                "51285-366-01",
+                "51285-367-01",
+                "51285-368-01",
+                "51285-369-01",
+                "63323-123-10",
+                "62332-711-01",
+                "62332-711-05",
+                "62332-712-01",
+                "0143-9830-01",
+                "46708-711-01",
+                "46708-711-05",
+                "46708-712-01",
+                "55150-510-01",
+                "55150-510-05",
+                "55150-511-01",
+                "55150-511-10",
+                "55150-512-01",
+                "55150-512-10",
+                "55150-513-01",
+                "47335-235-96",
+                "47335-235-83",
+                "61703-124-40",
+                "61703-161-02",
+                "61703-161-05",
+                "0378-0014-01",
+                "0143-9367-01",
+                "59137-505-00",
+                "59137-505-01",
+                "59137-505-04",
+                "59137-510-00",
+                "59137-510-01",
+                "59137-510-04",
+                "59137-515-00",
+                "59137-515-01",
+                "59137-515-04",
+                "59137-520-00",
+                "59137-520-01",
+                "59137-520-04",
+                "59137-525-00",
+                "59137-525-01",
+                "59137-525-04",
+                "59137-530-00",
+                "59137-530-01",
+                "59137-530-04",
+                "59137-535-00",
+                "59137-535-01",
+                "59137-535-04",
+                "59137-540-00",
+                "59137-540-01",
+                "59137-540-04",
+                "59137-545-00",
+                "59137-545-01",
+                "59137-545-04",
+                "59137-550-00",
+                "59137-550-01",
+                "59137-550-04",
+                "59651-182-36",
+                "59651-182-01",
+                "52652-2001-1",
+                "52652-2001-6",
+                "63323-122-50",
+                "0703-3671-01",
+                "0703-3675-01",
+                "0703-3678-01",
+                "68382-775-60",
+                "68382-775-16",
+                "68382-775-01",
+                "68382-775-05",
+                "68382-775-10",
+                "68382-775-77",
+                "0555-0572-35",
+                "0555-0572-02",
+                "16729-277-30",
+                "16729-277-03",
+                "16729-277-35",
+                "0143-9519-10",
+                "0143-9518-01",
+                "0143-9517-01",
+                "0143-9516-01",
+                "70771-1058-3",
+                "70771-1058-9",
+                "70771-1058-1",
+                "70771-1058-5",
+                "70771-1058-0",
+                "70771-1058-2",
+                "70771-1058-7",
+                "16729-486-36",
+                "16729-486-01",
+                "62332-730-36",
+                "62332-730-31",
+                "54436-075-01",
+                "54436-075-02",
+                "54436-075-04",
+                "54436-010-01",
+                "54436-010-03",
+                "54436-010-02",
+                "54436-010-04",
+                "54436-012-01",
+                "54436-012-03",
+                "54436-012-02",
+                "54436-012-04",
+                "54436-015-01",
+                "54436-015-03",
+                "54436-015-02",
+                "54436-015-04",
+                "54436-017-01",
+                "54436-017-03",
+                "54436-017-02",
+                "54436-017-04",
+                "54436-020-01",
+                "54436-020-03",
+                "54436-020-02",
+                "54436-020-04",
+                "54436-022-01",
+                "54436-022-03",
+                "54436-022-02",
+                "54436-022-04",
+                "54436-025-01",
+                "54436-025-03",
+                "54436-025-02",
+                "54436-025-04",
+                "46708-730-36",
+                "46708-730-31"
+              ],
+              "unii": [
+                "3IG1E710ZN",
+                "YL5FZ2Y5U1"
+              ],
+              "nui": [
+                "N0000175584",
+                "N0000000111"
+              ],
+              "pharm_class_epc": [
+                "Folate Analog Metabolic Inhibitor [EPC]"
+              ],
+              "pharm_class_moa": [
+                "Folic Acid Metabolism Inhibitors [MoA]"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

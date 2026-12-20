@@ -1,0 +1,2182 @@
+{
+  "Table": {
+    "Columns": {
+      "Column": [
+        "AID",
+        "Panel Member ID",
+        "SID",
+        "CID",
+        "Activity Outcome",
+        "Target Accession",
+        "Target GeneID",
+        "Activity Value [uM]",
+        "Activity Name",
+        "Assay Name",
+        "Assay Type",
+        "PubMed ID",
+        "RNAi"
+      ]
+    },
+    "Row": [
+      {
+        "Cell": [
+          "248",
+          "",
+          "426638",
+          "2441",
+          "Inactive",
+          "",
+          "",
+          "",
+          "",
+          "NCI In Vivo Anticancer Drug Screen. Data for tumor model  L1210 Leukemia (intraperitoneal) in B6D2F1 (BDF1) mice",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "248",
+          "",
+          "426638",
+          "2441",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "",
+          "NCI In Vivo Anticancer Drug Screen. Data for tumor model  L1210 Leukemia (intraperitoneal) in B6D2F1 (BDF1) mice",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "256",
+          "",
+          "426638",
+          "2441",
+          "Inactive",
+          "",
+          "",
+          "",
+          "",
+          "NCI In Vivo Anticancer Drug Screen. Data for tumor model  L1210 Leukemia (intraperitoneal) in CD2F1 (CDF1) mice",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "7783",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Unbound fraction (plasma)",
+          "Other",
+          "14971904",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "8002",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Observed volume of distribution",
+          "Other",
+          "14971904",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "19262",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Aqueous solubility",
+          "Other",
+          "10866370",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "19424",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Partition coefficient (logD7.4)",
+          "Other",
+          "11448232",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "26380",
+          "",
+          "103179428",
+          "2441",
+          "Inactive",
+          "",
+          "",
+          "",
+          "",
+          "Dissociation constant (pKa)",
+          "Other",
+          "14971904",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "27575",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "HPLC capacity factor (k)",
+          "Other",
+          "10956200",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "27580",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Partition coefficient (logP)",
+          "Other",
+          "10956200",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "28233",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Fraction ionized (pH 7.4)",
+          "Other",
+          "12061889",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "28235",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Unbound fraction (plasma)",
+          "Other",
+          "12061889",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "28236",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Unbound fraction (tissues)",
+          "Other",
+          "12061889",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "29344",
+          "",
+          "103179428",
+          "2441",
+          "Inactive",
+          "",
+          "",
+          "",
+          "",
+          "Ionisation constant (pKa)",
+          "Other",
+          "12061889",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "29421",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Partition coefficient (logP) (HPLC)",
+          "Other",
+          "10956200",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "29423",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "HPLC capacity factor (k')",
+          "Other",
+          "12061889",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "29925",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Volume of distribution in man (IV dose)",
+          "Other",
+          "12061889",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "227718",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Binding energy by using the equation deltaG obsd = -RT ln KD",
+          "Other",
+          "6094812",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "425652",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Total body clearance in human",
+          "Other",
+          "19445515",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "425653",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Renal clearance in human",
+          "Other",
+          "19445515",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "444050",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Fraction unbound in human plasma",
+          "Other",
+          "20070106",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "444051",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Total clearance in human",
+          "Other",
+          "20070106",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "444052",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Hepatic clearance in human",
+          "Other",
+          "20070106",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "444053",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Renal clearance in human",
+          "Other",
+          "20070106",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "444054",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Oral bioavailability in human",
+          "Other",
+          "20070106",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "444055",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Fraction absorbed in human",
+          "Other",
+          "20070106",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "444056",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Fraction escaping gut-wall elimination in human",
+          "Other",
+          "20070106",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "444057",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Fraction escaping hepatic elimination in human",
+          "Other",
+          "20070106",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "444058",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Volume of distribution at steady state in human",
+          "Other",
+          "20070106",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "476929",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Human intestinal absorption in po dosed human",
+          "Other",
+          "20022146",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "539464",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "334",
+          "Solubility",
+          "Solubility of the compound in 0.1 M phosphate buffer at 600 uM at pH 7.4 after 24 hrs by LC/MS/MS analysis",
+          "Confirmatory",
+          "21055935",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "540209",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Volume of distribution at steady state in human after iv administration",
+          "Other",
+          "18426954",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "540210",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Clearance in human after iv administration",
+          "Other",
+          "18426954",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "540211",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Fraction unbound in human after iv administration",
+          "Other",
+          "18426954",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "540212",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Mean residence time in human after iv administration",
+          "Other",
+          "18426954",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "540213",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Half life in human after iv administration",
+          "Other",
+          "18426954",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "625279",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug Induced Liver Injury Prediction System (DILIps) training set; hepatic side effect (HepSE) score for bilirubinemia",
+          "Other",
+          "22194678",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "625280",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug Induced Liver Injury Prediction System (DILIps) training set; hepatic side effect (HepSE) score for cholecystitis",
+          "Other",
+          "22194678",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "625281",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug Induced Liver Injury Prediction System (DILIps) training set; hepatic side effect (HepSE) score for cholelithiasis",
+          "Other",
+          "22194678",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "625282",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug Induced Liver Injury Prediction System (DILIps) training set; hepatic side effect (HepSE) score for cirrhosis",
+          "Other",
+          "22194678",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "625283",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug Induced Liver Injury Prediction System (DILIps) training set; hepatic side effect (HepSE) score for elevated liver function tests",
+          "Other",
+          "22194678",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "625284",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug Induced Liver Injury Prediction System (DILIps) training set; hepatic side effect (HepSE) score for hepatic failure",
+          "Other",
+          "22194678",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "625285",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug Induced Liver Injury Prediction System (DILIps) training set; hepatic side effect (HepSE) score for hepatic necrosis",
+          "Other",
+          "22194678",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "625286",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug Induced Liver Injury Prediction System (DILIps) training set; hepatic side effect (HepSE) score for hepatitis",
+          "Other",
+          "22194678",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "625287",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug Induced Liver Injury Prediction System (DILIps) training set; hepatic side effect (HepSE) score for hepatomegaly",
+          "Other",
+          "22194678",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "625288",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug Induced Liver Injury Prediction System (DILIps) training set; hepatic side effect (HepSE) score for jaundice",
+          "Other",
+          "22194678",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "625289",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug Induced Liver Injury Prediction System (DILIps) training set; hepatic side effect (HepSE) score for liver disease",
+          "Other",
+          "22194678",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "625290",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug Induced Liver Injury Prediction System (DILIps) training set; hepatic side effect (HepSE) score for liver fatty",
+          "Other",
+          "22194678",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "625291",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug Induced Liver Injury Prediction System (DILIps) training set; hepatic side effect (HepSE) score for liver function tests abnormal",
+          "Other",
+          "22194678",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "625292",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug Induced Liver Injury Prediction System (DILIps) training set; hepatic side effect (HepSE) combined score",
+          "Other",
+          "22194678",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1097336",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug level in Homo sapiens (human) whole blood assessed as retention time by UPLC-TOF-MS analysis",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1147962",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "CNS activity in po dosed mouse assessed as reduction in muscle relaxant activity by inclined screening method",
+          "Other",
+          "561846",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1147963",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "CNS activity in po dosed mouse assessed as reduction in fighting behaviour",
+          "Other",
+          "561846",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1147964",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Anticonvulsant activity in po dosed mouse assessed as protection against pentylenetetrazole-induced seizures",
+          "Other",
+          "561846",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1147965",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Anticonvulsant activity in po dosed mouse assessed as protection against maximal electroshock-induced seizures",
+          "Other",
+          "561846",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1147966",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "CNS activity in po dosed unanesthesized cat assessed as muscle relaxant activity",
+          "Other",
+          "561846",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1259251",
+          "",
+          "136949630",
+          "2441",
+          "Inactive",
+          "",
+          "",
+          "",
+          "",
+          "AlphaScreen-based biochemical high throughput primary assay to identify inhibitors of Unc-51 Like Autophagy Activating Kinase 1 (ULK1).",
+          "Screening",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1261691",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P02768",
+          "213",
+          "",
+          "",
+          "Protein binding to human serum albumin at 0.5 to 1.5 mg/ml by HPLC method",
+          "Other",
+          "26469301",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1660982",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Inhibition of Escherichia coli Stx2 in human HeLa cells assessed as stimulation of protein synthesis by measuring increase in [14C]-leucine incorporation at 30 uM incubated with cells for 4 hrs prior to Stx2 addition and further incubated for 20 hrs and subsequent [14C]-leucine addition measured after 6 hrs by microbeta liquid scintillation counting analysis",
+          "Other",
+          "32648758",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1671498",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "19.9526",
+          "IC50",
+          "Antiviral activity determined as inhibition of SARS-CoV-2 induced cytotoxicity of VERO-6 cells at 10 uM after 48 hours exposure to 0.01 MOI SARS CoV-2 virus by high content imaging",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1671498",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "",
+          "",
+          "20",
+          "IC50",
+          "Antiviral activity determined as inhibition of SARS-CoV-2 induced cytotoxicity of VERO-6 cells at 10 uM after 48 hours exposure to 0.01 MOI SARS CoV-2 virus by high content imaging",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961681",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P30542",
+          "134",
+          "10",
+          "AC50",
+          "Binding affinity towards human ADORA1 in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961683",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P29274",
+          "135",
+          "10",
+          "AC50",
+          "Binding affinity towards human ADORA2A in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961684",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P0DMS8",
+          "140",
+          "10",
+          "AC50",
+          "Binding affinity towards human ADORA3 in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961686",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P35348",
+          "148",
+          "10.9999",
+          "AC50",
+          "Agonist activity at human ADRA1A in an in vitro cell-based assay (NIBR assay) measured by fluorescent imaging plate reader",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961689",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P35348",
+          "148",
+          "10",
+          "AC50",
+          "Binding affinity towards human ADRA1A in an in vitro assay with cellular components (NIBR assay) measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961691",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P08913",
+          "150",
+          "10",
+          "AC50",
+          "Agonist activity at human ADRA2A in an in vitro cell-based assay measured by fluorescent imaging plate reader",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961692",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P08913",
+          "150",
+          "10",
+          "AC50",
+          "Antagonist activity at human ADRA2A in an in vitro cell-based assay measured by fluorescent imaging plate reader",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961694",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P18089",
+          "151",
+          "10",
+          "AC50",
+          "Binding affinity towards human ADRA2B in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961695",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P18825",
+          "152",
+          "10",
+          "AC50",
+          "Compound was evaluated for inhibition of human ADRA2C in an in vitro assay with cellular components measured by membrane filtration",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961697",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P08588",
+          "153",
+          "10",
+          "AC50",
+          "Compound was evaluated for inhibition of human ADRB1 in an in vitro assay measured by radioactivity method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961698",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P07550",
+          "154",
+          "30",
+          "AC50",
+          "Agonist activity at human ADRB2 in an in vitro cell-based assay measured by time-resolved fluorescence resonance energy transfer method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961699",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P07550",
+          "154",
+          "10",
+          "AC50",
+          "Binding affinity towards human ADRB2 in an in vitro assay with cellular components measured by radioactivity method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961701",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P30556",
+          "185",
+          "10",
+          "AC50",
+          "Binding affinity towards human AGTR1 in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961705",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P15207",
+          "24208",
+          "10",
+          "AC50",
+          "Binding affinity towards rat Ar in an in vitro cell free assay measured by fluorescence polarization method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961707",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P37288",
+          "552",
+          "10",
+          "AC50",
+          "Binding affinity towards human AVPR1A in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961708",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P30518",
+          "554",
+          "10",
+          "AC50",
+          "Binding affinity towards human AVPR2 in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961710",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P30411",
+          "624",
+          "10",
+          "AC50",
+          "Binding affinity towards human BDKRB2 in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961712",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P22002",
+          "24239",
+          "10",
+          "AC50",
+          "Compound was evaluated for inhibition of rat Cacna1c in an in vitro assay with cellular components measured by membrane filtration",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961714",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P32238",
+          "886",
+          "10",
+          "AC50",
+          "Binding affinity towards human CCKAR in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961720",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P11229",
+          "1128",
+          "10",
+          "AC50",
+          "Compound was evaluated for inhibition of human CHRM1 in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961721",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P08172",
+          "1129",
+          "10",
+          "AC50",
+          "Agonist activity at human CHRM2 in an in vitro cell-based assay measured by fluorescent imaging plate reader",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961722",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P08172",
+          "1129",
+          "10",
+          "AC50",
+          "Antagonist activity at human CHRM2 in an in vitro cell-based assay measured by fluorescent imaging plate reader",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961724",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P20309",
+          "1131",
+          "30",
+          "AC50",
+          "Binding affinity towards human CHRM3 in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961727",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P43681",
+          "1137",
+          "10",
+          "AC50",
+          "Binding affinity towards human CHRNA4 in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961728",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P21554",
+          "1268",
+          "30",
+          "AC50",
+          "Agonist activity at human CNR1 in an in vitro cell-based assay measured by fluorescent imaging plate reader",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961730",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P21554",
+          "1268",
+          "10",
+          "AC50",
+          "Binding affinity towards human CNR1 in an in vitro assay with cellular components measured by membrane filtration",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961734",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P21728",
+          "1812",
+          "10",
+          "AC50",
+          "Agonist activity at human DRD1 in an in vitro cell-based assay measured by time-resolved fluorescence resonance energy transfer method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961738",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P14416",
+          "1813",
+          "10",
+          "AC50",
+          "Binding affinity towards human DRD2 in an in vitro assay with cellular components measured by membrane filtration, scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961748",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P03372",
+          "2099",
+          "10",
+          "AC50",
+          "Binding affinity towards human ESR1 in an in vitro cell free assay (NIBR assay) measured by fluorescence polarization method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961755",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P62813",
+          "29705",
+          "10",
+          "AC50",
+          "Binding affinity towards rat Gabra1 in an in vitro assay with cellular components measured by membrane filtration",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961758",
+          "",
+          "103179428",
+          "2441",
+          "Active",
+          "P62813",
+          "29705",
+          "0.11",
+          "AC50",
+          "Compound was evaluated for inhibition of rat Gabra1 in an in vitro assay with cellular components measured by membrane filtration",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961760",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "Q92847",
+          "2693",
+          "10",
+          "AC50",
+          "Binding affinity towards human GHSR in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961762",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P35439",
+          "24408",
+          "10",
+          "AC50",
+          "Binding affinity towards rat Grin1 in an in vitro assay with cellular components measured by membrane filtration",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961766",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P35367",
+          "3269",
+          "10",
+          "AC50",
+          "Binding affinity towards human HRH1 in an in vitro assay measured by filtration",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961767",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P25021",
+          "3274",
+          "10",
+          "AC50",
+          "Agonist activity at human HRH2 in an in vitro cell-based assay measured by time-resolved fluorescence resonance energy transfer method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961770",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P08908",
+          "3350",
+          "10",
+          "AC50",
+          "Agonist activity at human HTR1A in an in vitro cell-based assay measured by fluorescent imaging plate reader",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961771",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P08908",
+          "3350",
+          "10",
+          "AC50",
+          "Antagonist activity at human HTR1A in an in vitro cell-based assay measured by fluorescent imaging plate reader",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961773",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P28223",
+          "3356",
+          "10",
+          "AC50",
+          "Agonist activity at human HTR2A in an in vitro cell-based assay measured by fluorescent imaging plate reader",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961774",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P28223",
+          "3356",
+          "10",
+          "AC50",
+          "Antagonist activity at human HTR2A in an in vitro cell-based assay measured by fluorescent imaging plate reader",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961776",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P41595",
+          "3357",
+          "10",
+          "AC50",
+          "Agonist activity at human HTR2B in an in vitro cell-based assay (NIBR assay) measured by fluorescent imaging plate reader",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961778",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P41595",
+          "3357",
+          "10",
+          "AC50",
+          "Antagonist activity at human HTR2B in an in vitro cell-based assay measured by fluorescent imaging plate reader",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961780",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P28335",
+          "3358",
+          "30",
+          "AC50",
+          "Binding affinity towards human HTR2C in an in vitro assay with cellular components measured by radioactivity method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961781",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P46098",
+          "3359",
+          "30",
+          "AC50",
+          "Compound was evaluated for inhibition of human HTR3A in an in vitro assay with cellular components measured by membrane filtration, radioactivity method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961785",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "Q12809",
+          "3757",
+          "30",
+          "AC50",
+          "Compound was evaluated for inhibition of human KCNH2 in an in vitro assay with cellular components measured by membrane filtration, radioactivity method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961788",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P41968",
+          "4159",
+          "10",
+          "AC50",
+          "Binding affinity towards human MC3R in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961789",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P32245",
+          "4160",
+          "10",
+          "AC50",
+          "Binding affinity towards human MC4R in an in vitro assay with cellular components measured by scintillation proximity assay in vitro assay with cellular components",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961790",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "O43193",
+          "2862",
+          "10",
+          "AC50",
+          "Binding affinity towards human MLNR in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961791",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P25929",
+          "4886",
+          "10",
+          "AC50",
+          "Binding affinity towards human NPY1R in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961803",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "O75469",
+          "8856",
+          "10",
+          "AC50",
+          "Binding affinity towards human NR1I2 in an in vitro cell free assay measured by time-resolved fluorescence resonance energy transfer method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961807",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P04150",
+          "2908",
+          "10",
+          "AC50",
+          "Binding affinity towards human NR3C1 in an in vitro cell free assay measured by filtration, radioactivity method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961809",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P41143",
+          "4985",
+          "30",
+          "AC50",
+          "Binding affinity towards human OPRD1 in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961810",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P41145",
+          "4986",
+          "10",
+          "AC50",
+          "Binding affinity towards human OPRK1 in an in vitro assay with cellular components measured by membrane filtration, scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961815",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "Q08499",
+          "5144",
+          "30",
+          "AC50",
+          "Compound was evaluated for inhibition of human PDE4D in an in vitro cell free assay measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961817",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P06401",
+          "5241",
+          "10",
+          "AC50",
+          "Agonist activity at human PGR in an in vitro cell free assay measured by time-resolved fluorescence resonance energy transfer method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961818",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P06401",
+          "5241",
+          "10",
+          "AC50",
+          "Antagonist activity at human PGR in an in vitro cell free assay measured by time-resolved fluorescence resonance energy transfer method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961825",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "Q63921",
+          "24693",
+          "10",
+          "AC50",
+          "Compound was evaluated for inhibition of rat Ptgs1 in an in vitro cell free assay measured by fluorescence spectroscopy",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961827",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P35354",
+          "5743",
+          "10",
+          "AC50",
+          "Compound was evaluated for inhibition of human PTGS2 in an in vitro cell free assay measured by fluorescence spectroscopy",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961837",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "Q99808",
+          "2030",
+          "10",
+          "AC50",
+          "Binding affinity towards human SLC29A1 in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961846",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P21731",
+          "6915",
+          "10",
+          "AC50",
+          "Binding affinity towards human TBXA2R in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961847",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "Q01959",
+          "6531",
+          "10",
+          "AC50",
+          "Binding affinity towards human SLC6A3 in an in vitro assay with cellular components measured by scintillation counting",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961848",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P23975",
+          "6530",
+          "10",
+          "AC50",
+          "Binding affinity towards human SLC6A2 in an in vitro assay with cellular components measured by scintillation counting",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961849",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P31645",
+          "6532",
+          "10",
+          "AC50",
+          "Binding affinity towards human SLC6A4 in an in vitro assay with cellular components measured by scintillation counting",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961851",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P35372",
+          "4988",
+          "30",
+          "AC50",
+          "Binding affinity towards human OPRM1 in an in vitro assay with cellular components measured by scintillation counting",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961852",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P21397",
+          "4128",
+          "10",
+          "AC50",
+          "Compound was evaluated for inhibition of human MAOA in an in vitro cell free assay measured by fluorescence spectroscopy",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961855",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "Q14432",
+          "5139",
+          "30",
+          "AC50",
+          "Compound was evaluated for inhibition of human PDE3A in an in vitro cell free assay measured by time-resolved fluorescence resonance energy transfer method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961856",
+          "",
+          "103179428",
+          "2441",
+          "Unspecified",
+          "P35462",
+          "1814",
+          "30",
+          "AC50",
+          "Binding affinity towards human DRD3 in an in vitro assay with cellular components measured by scintillation counting",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "Table": {
+    "Columns": {
+      "Column": [
+        "AID",
+        "Panel Member ID",
+        "SID",
+        "CID",
+        "Activity Outcome",
+        "Target Accession",
+        "Target GeneID",
+        "Activity Value [uM]",
+        "Activity Name",
+        "Assay Name",
+        "Assay Type",
+        "PubMed ID",
+        "RNAi"
+      ]
+    },
+    "Row": [
+      {
+        "Cell": [
+          "1135580",
+          "",
+          "160676845",
+          "3033860",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Antianxiety activity in po dosed CD-1 mouse assessed as inhibition of foot shock-induced aggression after 30 mins relative to control",
+          "Other",
+          "19630",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1135581",
+          "",
+          "160676845",
+          "3033860",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Anticonvulsant activity in po dosed CD-1 mouse assessed as protection against maximal electroshock-induced convulsion",
+          "Other",
+          "19630",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1135582",
+          "",
+          "160676845",
+          "3033860",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Anticonvulsant activity in po dosed CD-1 mouse assessed as protection against pentylenetetrazole-induced convulsion",
+          "Other",
+          "19630",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1135583",
+          "",
+          "160676845",
+          "3033860",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Anticonvulsant activity in po dosed CD-1 mouse assessed as protection against strychnine-induced convulsion after 30 mins",
+          "Other",
+          "19630",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1135584",
+          "",
+          "160676845",
+          "3033860",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Potentiation of hexobarbital-induced sedative effect in po dosed CD-1 mouse assessed as loss of righting reflex after 30 secs",
+          "Other",
+          "19630",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1135585",
+          "",
+          "160676845",
+          "3033860",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Potentiation of chlorprothixene-induced sedative effect in po dosed CD-1 mouse assessed as loss of righting reflex",
+          "Other",
+          "19630",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1135586",
+          "",
+          "160676845",
+          "3033860",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Induction of muscle relaxation in po dosed CD-1 mouse after 30 mins by rotary drum test",
+          "Other",
+          "19630",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1135587",
+          "",
+          "160676845",
+          "3033860",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Acute toxicity in po dosed CD-1 mouse assessed as mortality after 24 hrs",
+          "Other",
+          "19630",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1671498",
+          "",
+          "160676845",
+          "3033860",
+          "Unspecified",
+          "",
+          "",
+          "19.9526",
+          "IC50",
+          "Antiviral activity determined as inhibition of SARS-CoV-2 induced cytotoxicity of VERO-6 cells at 10 uM after 48 hours exposure to 0.01 MOI SARS CoV-2 virus by high content imaging",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1671498",
+          "",
+          "160676845",
+          "3033860",
+          "Unspecified",
+          "",
+          "",
+          "20",
+          "IC50",
+          "Antiviral activity determined as inhibition of SARS-CoV-2 induced cytotoxicity of VERO-6 cells at 10 uM after 48 hours exposure to 0.01 MOI SARS CoV-2 virus by high content imaging",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      }
+    ]
+  }
+}

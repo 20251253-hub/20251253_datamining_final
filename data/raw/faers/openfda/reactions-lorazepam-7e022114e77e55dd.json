@@ -1,0 +1,410 @@
+{
+  "meta": {
+    "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+    "terms": "https://open.fda.gov/terms/",
+    "license": "https://open.fda.gov/license/",
+    "last_updated": "2026-10-28"
+  },
+  "results": [
+    {
+      "term": "DRUG INEFFECTIVE",
+      "count": 166
+    },
+    {
+      "term": "SUICIDE ATTEMPT",
+      "count": 164
+    },
+    {
+      "term": "CONDITION AGGRAVATED",
+      "count": 160
+    },
+    {
+      "term": "SUICIDAL IDEATION",
+      "count": 145
+    },
+    {
+      "term": "OFF LABEL USE",
+      "count": 106
+    },
+    {
+      "term": "ADVERSE DRUG REACTION",
+      "count": 88
+    },
+    {
+      "term": "DRUG INTERACTION",
+      "count": 74
+    },
+    {
+      "term": "THERAPY NON-RESPONDER",
+      "count": 63
+    },
+    {
+      "term": "UNDERDOSE",
+      "count": 62
+    },
+    {
+      "term": "DEPRESSION",
+      "count": 57
+    },
+    {
+      "term": "ANXIETY",
+      "count": 46
+    },
+    {
+      "term": "MENTAL DISORDER",
+      "count": 46
+    },
+    {
+      "term": "CONSTIPATION",
+      "count": 39
+    },
+    {
+      "term": "FATIGUE",
+      "count": 39
+    },
+    {
+      "term": "SEDATION",
+      "count": 36
+    },
+    {
+      "term": "NAUSEA",
+      "count": 34
+    },
+    {
+      "term": "TOXICITY TO VARIOUS AGENTS",
+      "count": 33
+    },
+    {
+      "term": "CONFUSIONAL STATE",
+      "count": 31
+    },
+    {
+      "term": "SOMNOLENCE",
+      "count": 31
+    },
+    {
+      "term": "PRODUCT USE IN UNAPPROVED INDICATION",
+      "count": 29
+    },
+    {
+      "term": "TREATMENT NONCOMPLIANCE",
+      "count": 27
+    },
+    {
+      "term": "DRUG ABUSE",
+      "count": 26
+    },
+    {
+      "term": "ELECTROCARDIOGRAM QT PROLONGED",
+      "count": 26
+    },
+    {
+      "term": "INTENTIONAL SELF-INJURY",
+      "count": 24
+    },
+    {
+      "term": "TREMOR",
+      "count": 22
+    },
+    {
+      "term": "DRUG REACTION WITH EOSINOPHILIA AND SYSTEMIC SYMPTOMS",
+      "count": 21
+    },
+    {
+      "term": "DRUG LEVEL BELOW THERAPEUTIC",
+      "count": 20
+    },
+    {
+      "term": "HEADACHE",
+      "count": 20
+    },
+    {
+      "term": "MEMORY IMPAIRMENT",
+      "count": 19
+    },
+    {
+      "term": "DYSPHEMIA",
+      "count": 18
+    },
+    {
+      "term": "HYPOAESTHESIA",
+      "count": 18
+    },
+    {
+      "term": "THINKING ABNORMAL",
+      "count": 18
+    },
+    {
+      "term": "DRUG INEFFECTIVE FOR UNAPPROVED INDICATION",
+      "count": 17
+    },
+    {
+      "term": "DRUG LEVEL DECREASED",
+      "count": 17
+    },
+    {
+      "term": "DRUG WITHDRAWAL SYNDROME",
+      "count": 17
+    },
+    {
+      "term": "NEUROLEPTIC MALIGNANT SYNDROME",
+      "count": 16
+    },
+    {
+      "term": "OBSESSIVE-COMPULSIVE DISORDER",
+      "count": 16
+    },
+    {
+      "term": "WEIGHT DECREASED",
+      "count": 16
+    },
+    {
+      "term": "WITHDRAWAL SYNDROME",
+      "count": 16
+    },
+    {
+      "term": "CHEST PAIN",
+      "count": 15
+    },
+    {
+      "term": "SALIVARY HYPERSECRETION",
+      "count": 15
+    },
+    {
+      "term": "SYNCOPE",
+      "count": 15
+    },
+    {
+      "term": "WEIGHT INCREASED",
+      "count": 15
+    },
+    {
+      "term": "CONGESTIVE CARDIOMYOPATHY",
+      "count": 14
+    },
+    {
+      "term": "CRYING",
+      "count": 14
+    },
+    {
+      "term": "SCHIZOPHRENIA",
+      "count": 14
+    },
+    {
+      "term": "SOPOR",
+      "count": 14
+    },
+    {
+      "term": "ANGER",
+      "count": 13
+    },
+    {
+      "term": "BLOOD PROLACTIN INCREASED",
+      "count": 13
+    },
+    {
+      "term": "VOMITING",
+      "count": 13
+    },
+    {
+      "term": "ANORGASMIA",
+      "count": 12
+    },
+    {
+      "term": "DEPRESSED MOOD",
+      "count": 12
+    },
+    {
+      "term": "DIZZINESS",
+      "count": 12
+    },
+    {
+      "term": "DRUG HYPERSENSITIVITY",
+      "count": 12
+    },
+    {
+      "term": "INSOMNIA",
+      "count": 12
+    },
+    {
+      "term": "INTENTIONAL OVERDOSE",
+      "count": 12
+    },
+    {
+      "term": "PERIORBITAL OEDEMA",
+      "count": 12
+    },
+    {
+      "term": "PRURITUS",
+      "count": 12
+    },
+    {
+      "term": "PSYCHIATRIC SYMPTOM",
+      "count": 12
+    },
+    {
+      "term": "AGGRESSION",
+      "count": 11
+    },
+    {
+      "term": "DECREASED APPETITE",
+      "count": 11
+    },
+    {
+      "term": "DRUG RESISTANCE",
+      "count": 11
+    },
+    {
+      "term": "ERECTILE DYSFUNCTION",
+      "count": 11
+    },
+    {
+      "term": "EXTRAPYRAMIDAL DISORDER",
+      "count": 11
+    },
+    {
+      "term": "OVERDOSE",
+      "count": 11
+    },
+    {
+      "term": "BLOOD PRESSURE INCREASED",
+      "count": 10
+    },
+    {
+      "term": "CATATONIA",
+      "count": 10
+    },
+    {
+      "term": "DRUG LEVEL INCREASED",
+      "count": 10
+    },
+    {
+      "term": "ILEUS PARALYTIC",
+      "count": 10
+    },
+    {
+      "term": "MIGRAINE",
+      "count": 10
+    },
+    {
+      "term": "PERSONALITY DISORDER",
+      "count": 10
+    },
+    {
+      "term": "RASH",
+      "count": 10
+    },
+    {
+      "term": "SELF-INJURIOUS IDEATION",
+      "count": 10
+    },
+    {
+      "term": "SEXUAL DYSFUNCTION",
+      "count": 10
+    },
+    {
+      "term": "SLEEP DISORDER",
+      "count": 10
+    },
+    {
+      "term": "TACHYCARDIA",
+      "count": 10
+    },
+    {
+      "term": "AGITATION",
+      "count": 9
+    },
+    {
+      "term": "DIARRHOEA",
+      "count": 9
+    },
+    {
+      "term": "EMOTIONAL DISORDER",
+      "count": 9
+    },
+    {
+      "term": "GENITAL HYPOAESTHESIA",
+      "count": 9
+    },
+    {
+      "term": "HYPOTENSION",
+      "count": 9
+    },
+    {
+      "term": "IRRITABILITY",
+      "count": 9
+    },
+    {
+      "term": "LOSS OF LIBIDO",
+      "count": 9
+    },
+    {
+      "term": "MYDRIASIS",
+      "count": 9
+    },
+    {
+      "term": "ORGASMIC SENSATION DECREASED",
+      "count": 9
+    },
+    {
+      "term": "PREMATURE EJACULATION",
+      "count": 9
+    },
+    {
+      "term": "RESTLESS LEGS SYNDROME",
+      "count": 9
+    },
+    {
+      "term": "SEROTONIN SYNDROME",
+      "count": 9
+    },
+    {
+      "term": "SOCIAL AVOIDANT BEHAVIOUR",
+      "count": 9
+    },
+    {
+      "term": "TORSADE DE POINTES",
+      "count": 9
+    },
+    {
+      "term": "ABNORMAL BEHAVIOUR",
+      "count": 8
+    },
+    {
+      "term": "AGORAPHOBIA",
+      "count": 8
+    },
+    {
+      "term": "AMNESIA",
+      "count": 8
+    },
+    {
+      "term": "BRADYCARDIA",
+      "count": 8
+    },
+    {
+      "term": "BRAIN INJURY",
+      "count": 8
+    },
+    {
+      "term": "EATING DISORDER SYMPTOM",
+      "count": 8
+    },
+    {
+      "term": "GENITAL PAIN",
+      "count": 8
+    },
+    {
+      "term": "HEAT STROKE",
+      "count": 8
+    },
+    {
+      "term": "HOSPITALISATION",
+      "count": 8
+    },
+    {
+      "term": "HYPERTENSION",
+      "count": 8
+    }
+  ]
+}

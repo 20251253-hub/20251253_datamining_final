@@ -1,0 +1,49 @@
+pair,grouping,category,reports,share_of_pair_reports
+diazepam+fluvoxamine,age band,45-64,155,0.36385
+diazepam+fluvoxamine,age band,18-44,139,0.32629
+diazepam+fluvoxamine,age band,not reported,93,0.21831
+diazepam+fluvoxamine,age band,65-74,21,0.0493
+diazepam+fluvoxamine,age band,under 18,13,0.03052
+diazepam+fluvoxamine,age band,75 and over,5,0.01174
+diazepam+fluvoxamine,sex,female,235,0.55164
+diazepam+fluvoxamine,sex,male,157,0.36854
+diazepam+fluvoxamine,sex,not reported,34,0.07981
+diazepam+fluvoxamine,seriousness,serious,406,0.95305
+diazepam+fluvoxamine,seriousness,non-serious,20,0.04695
+diazepam+fluvoxamine,serious outcome,other serious condition,244,0.57277
+diazepam+fluvoxamine,serious outcome,hospitalisation,220,0.51643
+diazepam+fluvoxamine,serious outcome,death,100,0.23474
+diazepam+fluvoxamine,serious outcome,life-threatening,48,0.11268
+diazepam+fluvoxamine,serious outcome,disabling,5,0.01174
+lorazepam+fluvoxamine,age band,18-44,176,0.26269
+lorazepam+fluvoxamine,age band,not reported,160,0.23881
+lorazepam+fluvoxamine,age band,45-64,135,0.20149
+lorazepam+fluvoxamine,age band,65-74,126,0.18806
+lorazepam+fluvoxamine,age band,under 18,48,0.07164
+lorazepam+fluvoxamine,age band,75 and over,25,0.03731
+lorazepam+fluvoxamine,sex,female,324,0.48358
+lorazepam+fluvoxamine,sex,male,264,0.39403
+lorazepam+fluvoxamine,sex,not reported,82,0.12239
+lorazepam+fluvoxamine,seriousness,serious,617,0.9209
+lorazepam+fluvoxamine,seriousness,non-serious,53,0.0791
+lorazepam+fluvoxamine,serious outcome,other serious condition,445,0.66418
+lorazepam+fluvoxamine,serious outcome,hospitalisation,433,0.64627
+lorazepam+fluvoxamine,serious outcome,life-threatening,37,0.05522
+lorazepam+fluvoxamine,serious outcome,death,23,0.03433
+lorazepam+fluvoxamine,serious outcome,disabling,22,0.03284
+alprazolam+fluvoxamine,age band,45-64,122,0.33889
+alprazolam+fluvoxamine,age band,18-44,113,0.31389
+alprazolam+fluvoxamine,age band,not reported,77,0.21389
+alprazolam+fluvoxamine,age band,under 18,20,0.05556
+alprazolam+fluvoxamine,age band,65-74,15,0.04167
+alprazolam+fluvoxamine,age band,75 and over,13,0.03611
+alprazolam+fluvoxamine,sex,female,187,0.51944
+alprazolam+fluvoxamine,sex,male,144,0.4
+alprazolam+fluvoxamine,sex,not reported,29,0.08056
+alprazolam+fluvoxamine,seriousness,serious,294,0.81667
+alprazolam+fluvoxamine,seriousness,non-serious,66,0.18333
+alprazolam+fluvoxamine,serious outcome,other serious condition,176,0.48889
+alprazolam+fluvoxamine,serious outcome,hospitalisation,112,0.31111
+alprazolam+fluvoxamine,serious outcome,death,76,0.21111
+alprazolam+fluvoxamine,serious outcome,disabling,13,0.03611
+alprazolam+fluvoxamine,serious outcome,life-threatening,11,0.03056

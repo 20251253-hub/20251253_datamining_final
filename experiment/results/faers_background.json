@@ -1,0 +1,199 @@
+{
+  "status": "faers_background_complete",
+  "what_this_is": "Reports naming each drug but not the partner, used as the comparison the pair counts need. A term common to the pair may be just as common for the benzodiazepine by itself, and only the comparison separates the two.",
+  "comparison_basis": "The whole-population count endpoint needs an API key this project does not use, so the background is a sample. It is drawn year by year rather than from one end of the service's order, because reporting practice changes over time and the pair reports span the same period. Background shares are therefore sample shares and carry sampling error; the pair side is the complete retrieved set.",
+  "cohorts_sampled": {
+    "diazepam without partner": 5500,
+    "lorazepam without partner": 5500,
+    "alprazolam without partner": 5500,
+    "fluvoxamine without partner": 4106
+  },
+  "cohort_sample_by_year": {
+    "diazepam without partner": {
+      "2004": 250,
+      "2005": 250,
+      "2006": 250,
+      "2007": 250,
+      "2008": 250,
+      "2009": 250,
+      "2010": 250,
+      "2011": 250,
+      "2012": 250,
+      "2013": 250,
+      "2014": 250,
+      "2015": 250,
+      "2016": 250,
+      "2017": 250,
+      "2018": 250,
+      "2019": 250,
+      "2020": 250,
+      "2021": 250,
+      "2022": 250,
+      "2023": 250,
+      "2024": 250,
+      "2025": 250
+    },
+    "lorazepam without partner": {
+      "2004": 250,
+      "2005": 250,
+      "2006": 250,
+      "2007": 250,
+      "2008": 250,
+      "2009": 250,
+      "2010": 250,
+      "2011": 250,
+      "2012": 250,
+      "2013": 250,
+      "2014": 250,
+      "2015": 250,
+      "2016": 250,
+      "2017": 250,
+      "2018": 250,
+      "2019": 250,
+      "2020": 250,
+      "2021": 250,
+      "2022": 250,
+      "2023": 250,
+      "2024": 250,
+      "2025": 250
+    },
+    "alprazolam without partner": {
+      "2004": 250,
+      "2005": 250,
+      "2006": 250,
+      "2007": 250,
+      "2008": 250,
+      "2009": 250,
+      "2010": 250,
+      "2011": 250,
+      "2012": 250,
+      "2013": 250,
+      "2014": 250,
+      "2015": 250,
+      "2016": 250,
+      "2017": 250,
+      "2018": 250,
+      "2019": 250,
+      "2020": 250,
+      "2021": 250,
+      "2022": 250,
+      "2023": 250,
+      "2024": 250,
+      "2025": 250
+    },
+    "fluvoxamine without partner": {
+      "2004": 111,
+      "2005": 120,
+      "2006": 100,
+      "2007": 89,
+      "2008": 141,
+      "2009": 137,
+      "2010": 143,
+      "2011": 90,
+      "2012": 187,
+      "2013": 148,
+      "2014": 151,
+      "2015": 195,
+      "2016": 244,
+      "2017": 250,
+      "2018": 250,
+      "2019": 250,
+      "2020": 250,
+      "2021": 250,
+      "2022": 250,
+      "2023": 250,
+      "2024": 250,
+      "2025": 250
+    }
+  },
+  "cohorts_reported_total": {
+    "diazepam without partner": 93072,
+    "lorazepam without partner": 140491,
+    "alprazolam without partner": 120710,
+    "fluvoxamine without partner": 5239
+  },
+  "reaction_rows": 120814,
+  "terms_compared": 354,
+  "largest_differences": [
+    {
+      "pair": "lorazepam+fluvoxamine",
+      "reactionmeddrapt": "Suicide attempt",
+      "pair_share_percent": 24.48,
+      "background_share_percent": 0.78,
+      "share_difference_points": 23.7
+    },
+    {
+      "pair": "lorazepam+fluvoxamine",
+      "reactionmeddrapt": "Condition aggravated",
+      "pair_share_percent": 23.43,
+      "background_share_percent": 1.16,
+      "share_difference_points": 22.27
+    },
+    {
+      "pair": "diazepam+fluvoxamine",
+      "reactionmeddrapt": "Drug interaction",
+      "pair_share_percent": 23.24,
+      "background_share_percent": 1.84,
+      "share_difference_points": 21.4
+    },
+    {
+      "pair": "lorazepam+fluvoxamine",
+      "reactionmeddrapt": "Suicidal ideation",
+      "pair_share_percent": 21.64,
+      "background_share_percent": 0.62,
+      "share_difference_points": 21.02
+    },
+    {
+      "pair": "lorazepam+fluvoxamine",
+      "reactionmeddrapt": "Drug ineffective",
+      "pair_share_percent": 24.03,
+      "background_share_percent": 3.33,
+      "share_difference_points": 20.7
+    },
+    {
+      "pair": "diazepam+fluvoxamine",
+      "reactionmeddrapt": "Hypotension",
+      "pair_share_percent": 18.78,
+      "background_share_percent": 1.18,
+      "share_difference_points": 17.6
+    },
+    {
+      "pair": "diazepam+fluvoxamine",
+      "reactionmeddrapt": "Blood creatine phosphokinase increased",
+      "pair_share_percent": 16.67,
+      "background_share_percent": 0.07,
+      "share_difference_points": 16.59
+    },
+    {
+      "pair": "diazepam+fluvoxamine",
+      "reactionmeddrapt": "Alanine aminotransferase increased",
+      "pair_share_percent": 15.26,
+      "background_share_percent": 0.07,
+      "share_difference_points": 15.19
+    },
+    {
+      "pair": "diazepam+fluvoxamine",
+      "reactionmeddrapt": "Serotonin syndrome",
+      "pair_share_percent": 15.26,
+      "background_share_percent": 0.29,
+      "share_difference_points": 14.97
+    },
+    {
+      "pair": "diazepam+fluvoxamine",
+      "reactionmeddrapt": "Blood lactate dehydrogenase increased",
+      "pair_share_percent": 14.79,
+      "background_share_percent": 0.0,
+      "share_difference_points": 14.79
+    }
+  ],
+  "minimum_term_count": 5,
+  "sampling_years": "2004-2025",
+  "rows_written": {
+    "faers_background_reports.csv": 20606,
+    "faers_background_reactions.csv": 120814,
+    "faers_profile_comparison.csv": 354
+  },
+  "total_rows_written": 141774,
+  "requests_used_this_run": 0,
+  "interpretation_limit": "Both cohorts are spontaneous reports, so neither share is an incidence and the difference between them is not a risk difference. Reports are submitted for many reasons, a combination under suspicion is reported differently from a single drug, and the retrieved cohorts are bounded samples of the reported totals. The comparison says what is reported differently, not what happens more often. The background share is a sample estimate, so a small difference is not a finding."
+}

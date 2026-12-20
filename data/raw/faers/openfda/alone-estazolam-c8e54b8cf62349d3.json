@@ -1,0 +1,422 @@
+{
+  "meta": {
+    "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+    "terms": "https://open.fda.gov/terms/",
+    "license": "https://open.fda.gov/license/",
+    "last_updated": "2026-10-28",
+    "results": {
+      "skip": 0,
+      "limit": 1,
+      "total": 2153
+    }
+  },
+  "results": [
+    {
+      "safetyreportversion": "1",
+      "safetyreportid": "10014603",
+      "primarysourcecountry": "JP",
+      "occurcountry": "JP",
+      "transmissiondateformat": "102",
+      "transmissiondate": "20141002",
+      "reporttype": "1",
+      "serious": "1",
+      "seriousnesshospitalization": "1",
+      "seriousnessother": "1",
+      "receivedateformat": "102",
+      "receivedate": "20140317",
+      "receiptdateformat": "102",
+      "receiptdate": "20140317",
+      "fulfillexpeditecriteria": "1",
+      "companynumb": "JP-ELI_LILLY_AND_COMPANY-JP201403002002",
+      "duplicate": "1",
+      "reportduplicate": {
+        "duplicatesource": "ELI LILLY AND CO",
+        "duplicatenumb": "JP-ELI_LILLY_AND_COMPANY-JP201403002002"
+      },
+      "primarysource": {
+        "reportercountry": "JP",
+        "qualification": "5"
+      },
+      "sender": {
+        "sendertype": "2",
+        "senderorganization": "FDA-Public Use"
+      },
+      "receiver": {
+        "receivertype": "6",
+        "receiverorganization": "FDA"
+      },
+      "patient": {
+        "patientonsetage": "35",
+        "patientonsetageunit": "801",
+        "patientsex": "2",
+        "reaction": [
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Neuroleptic malignant syndrome",
+            "reactionoutcome": "6"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Pneumonia aspiration",
+            "reactionoutcome": "6"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Melaena",
+            "reactionoutcome": "6"
+          }
+        ],
+        "drug": [
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "ZYPREXA",
+            "drugauthorizationnumb": "020592",
+            "drugstructuredosagenumb": "5",
+            "drugstructuredosageunit": "003",
+            "drugdosagetext": "5 MG, UNKNOWN",
+            "drugadministrationroute": "048",
+            "drugindication": "PRODUCT USED FOR UNKNOWN INDICATION",
+            "actiondrug": "5",
+            "drugrecurreadministration": "3",
+            "openfda": {
+              "application_number": [
+                "NDA020592",
+                "NDA021253",
+                "NDA021086",
+                "NDA022173"
+              ],
+              "brand_name": [
+                "ZYPREXA",
+                "ZYPREXA INTRAMUSCULAR",
+                "ZYPREXA ZYDIS",
+                "ZYPREXA RELPREVV"
+              ],
+              "generic_name": [
+                "OLANZAPINE",
+                "OLANZAPINE PAMOATE"
+              ],
+              "manufacturer_name": [
+                "H2-Pharma LLC"
+              ],
+              "product_ndc": [
+                "61269-630",
+                "61269-631",
+                "61269-632",
+                "61269-633",
+                "61269-634",
+                "61269-635",
+                "61269-650",
+                "61269-651",
+                "61269-652",
+                "61269-653",
+                "61269-640",
+                "61269-660",
+                "61269-661",
+                "61269-662"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "ORAL",
+                "INTRAMUSCULAR"
+              ],
+              "substance_name": [
+                "OLANZAPINE"
+              ],
+              "rxcui": [
+                "153046",
+                "153047",
+                "153048",
+                "200034",
+                "212405",
+                "261337",
+                "283639",
+                "284514",
+                "312076",
+                "312077",
+                "312078",
+                "312079",
+                "314154",
+                "314155",
+                "351107",
+                "351108",
+                "485968",
+                "545353",
+                "754503",
+                "754504",
+                "754505",
+                "754506",
+                "1718925",
+                "1718928",
+                "1718930",
+                "1718932",
+                "1718934",
+                "1718936"
+              ],
+              "spl_id": [
+                "b23e8030-2d91-4970-b001-c13e5c94204b",
+                "9c56e9db-742e-4263-96b4-d92064f9baba"
+              ],
+              "spl_set_id": [
+                "b418946a-1ab4-4d89-a012-d94fc361a3c4",
+                "11544cba-64a9-49cb-8d74-da228053b252"
+              ],
+              "package_ndc": [
+                "61269-630-30",
+                "61269-631-30",
+                "61269-632-30",
+                "61269-633-30",
+                "61269-634-30",
+                "61269-635-30",
+                "61269-650-01",
+                "61269-650-35",
+                "61269-651-01",
+                "61269-651-35",
+                "61269-652-01",
+                "61269-652-35",
+                "61269-653-01",
+                "61269-653-35",
+                "61269-640-20",
+                "61269-660-20",
+                "61269-661-20",
+                "61269-662-20"
+              ],
+              "nui": [
+                "N0000175430"
+              ],
+              "pharm_class_epc": [
+                "Atypical Antipsychotic [EPC]"
+              ],
+              "unii": [
+                "N7U69T4SZR"
+              ]
+            }
+          },
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "ZYPREXA",
+            "drugauthorizationnumb": "020592",
+            "drugstructuredosagenumb": "10",
+            "drugstructuredosageunit": "003",
+            "drugdosagetext": "10 MG, UNKNOWN",
+            "drugadministrationroute": "048",
+            "actiondrug": "5",
+            "drugrecurreadministration": "3",
+            "openfda": {
+              "application_number": [
+                "NDA020592",
+                "NDA021253",
+                "NDA021086",
+                "NDA022173"
+              ],
+              "brand_name": [
+                "ZYPREXA",
+                "ZYPREXA INTRAMUSCULAR",
+                "ZYPREXA ZYDIS",
+                "ZYPREXA RELPREVV"
+              ],
+              "generic_name": [
+                "OLANZAPINE",
+                "OLANZAPINE PAMOATE"
+              ],
+              "manufacturer_name": [
+                "H2-Pharma LLC"
+              ],
+              "product_ndc": [
+                "61269-630",
+                "61269-631",
+                "61269-632",
+                "61269-633",
+                "61269-634",
+                "61269-635",
+                "61269-650",
+                "61269-651",
+                "61269-652",
+                "61269-653",
+                "61269-640",
+                "61269-660",
+                "61269-661",
+                "61269-662"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "ORAL",
+                "INTRAMUSCULAR"
+              ],
+              "substance_name": [
+                "OLANZAPINE"
+              ],
+              "rxcui": [
+                "153046",
+                "153047",
+                "153048",
+                "200034",
+                "212405",
+                "261337",
+                "283639",
+                "284514",
+                "312076",
+                "312077",
+                "312078",
+                "312079",
+                "314154",
+                "314155",
+                "351107",
+                "351108",
+                "485968",
+                "545353",
+                "754503",
+                "754504",
+                "754505",
+                "754506",
+                "1718925",
+                "1718928",
+                "1718930",
+                "1718932",
+                "1718934",
+                "1718936"
+              ],
+              "spl_id": [
+                "b23e8030-2d91-4970-b001-c13e5c94204b",
+                "9c56e9db-742e-4263-96b4-d92064f9baba"
+              ],
+              "spl_set_id": [
+                "b418946a-1ab4-4d89-a012-d94fc361a3c4",
+                "11544cba-64a9-49cb-8d74-da228053b252"
+              ],
+              "package_ndc": [
+                "61269-630-30",
+                "61269-631-30",
+                "61269-632-30",
+                "61269-633-30",
+                "61269-634-30",
+                "61269-635-30",
+                "61269-650-01",
+                "61269-650-35",
+                "61269-651-01",
+                "61269-651-35",
+                "61269-652-01",
+                "61269-652-35",
+                "61269-653-01",
+                "61269-653-35",
+                "61269-640-20",
+                "61269-660-20",
+                "61269-661-20",
+                "61269-662-20"
+              ],
+              "nui": [
+                "N0000175430"
+              ],
+              "pharm_class_epc": [
+                "Atypical Antipsychotic [EPC]"
+              ],
+              "unii": [
+                "N7U69T4SZR"
+              ]
+            }
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "ETIZOLAM",
+            "drugstructuredosagenumb": "1",
+            "drugstructuredosageunit": "003",
+            "drugdosagetext": "1 MG, UNKNOWN",
+            "drugadministrationroute": "065",
+            "drugindication": "PRODUCT USED FOR UNKNOWN INDICATION"
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "BROTIZOLAM",
+            "drugstructuredosagenumb": ".25",
+            "drugstructuredosageunit": "003",
+            "drugdosagetext": ".25 MG, UNKNOWN",
+            "drugadministrationroute": "065",
+            "drugindication": "PRODUCT USED FOR UNKNOWN INDICATION"
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "ESTAZOLAM",
+            "drugstructuredosagenumb": "4",
+            "drugstructuredosageunit": "003",
+            "drugdosagetext": "4 MG, UNKNOWN",
+            "drugadministrationroute": "065",
+            "drugindication": "PRODUCT USED FOR UNKNOWN INDICATION",
+            "openfda": {
+              "application_number": [
+                "ANDA074818",
+                "ANDA074826",
+                "ANDA074921"
+              ],
+              "brand_name": [
+                "ESTAZOLAM"
+              ],
+              "generic_name": [
+                "ESTAZOLAM"
+              ],
+              "manufacturer_name": [
+                "Actavis Pharma, Inc.",
+                "Novitium Pharma LLC",
+                "Dr. Reddy's Labratories Inc."
+              ],
+              "product_ndc": [
+                "0591-0744",
+                "0591-0745",
+                "70954-480",
+                "70954-481",
+                "75907-028",
+                "75907-029"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "ORAL"
+              ],
+              "substance_name": [
+                "ESTAZOLAM"
+              ],
+              "rxcui": [
+                "197653",
+                "197654"
+              ],
+              "spl_id": [
+                "5189e5a6-f58a-4eab-ac95-9d8011d6f3db",
+                "2a612458-8b9a-4125-a783-44327a8166d9",
+                "72da6d6d-2d81-d7a4-6454-2b8967981fea"
+              ],
+              "spl_set_id": [
+                "a1e3b4bf-22e9-430a-a768-4d86ae886c9e",
+                "e1c77eb1-9cba-4e89-a03f-9fb797add4f0",
+                "2f349a44-6d04-01d1-c8b7-12254aead77d"
+              ],
+              "package_ndc": [
+                "0591-0744-01",
+                "0591-0745-01",
+                "70954-480-10",
+                "70954-481-10",
+                "75907-028-01",
+                "75907-029-01"
+              ],
+              "nui": [
+                "N0000175694",
+                "M0002356"
+              ],
+              "pharm_class_epc": [
+                "Benzodiazepine [EPC]"
+              ],
+              "pharm_class_cs": [
+                "Benzodiazepines [CS]"
+              ],
+              "unii": [
+                "36S3EQV54C"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

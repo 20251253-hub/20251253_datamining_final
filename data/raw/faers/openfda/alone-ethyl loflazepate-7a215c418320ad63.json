@@ -1,0 +1,227 @@
+{
+  "meta": {
+    "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+    "terms": "https://open.fda.gov/terms/",
+    "license": "https://open.fda.gov/license/",
+    "last_updated": "2026-10-28",
+    "results": {
+      "skip": 0,
+      "limit": 1,
+      "total": 824
+    }
+  },
+  "results": [
+    {
+      "safetyreportversion": "2",
+      "safetyreportid": "10020653",
+      "primarysourcecountry": "JP",
+      "transmissiondateformat": "102",
+      "transmissiondate": "20150326",
+      "reporttype": "1",
+      "serious": "1",
+      "seriousnessdisabling": "1",
+      "seriousnessother": "1",
+      "receivedateformat": "102",
+      "receivedate": "20131122",
+      "receiptdateformat": "102",
+      "receiptdate": "20140710",
+      "fulfillexpeditecriteria": "1",
+      "companynumb": "SYM-2013-12235",
+      "duplicate": "1",
+      "reportduplicate": {
+        "duplicatesource": "VALEANT",
+        "duplicatenumb": "SYM-2013-12235"
+      },
+      "primarysource": {
+        "reportercountry": "JP",
+        "qualification": "1"
+      },
+      "sender": {
+        "sendertype": "2",
+        "senderorganization": "FDA-Public Use"
+      },
+      "receiver": {
+        "receivertype": "6",
+        "receiverorganization": "FDA"
+      },
+      "patient": {
+        "patientonsetage": "50",
+        "patientonsetageunit": "801",
+        "patientsex": "2",
+        "reaction": [
+          {
+            "reactionmeddraversionpt": "17.1",
+            "reactionmeddrapt": "Altered state of consciousness"
+          },
+          {
+            "reactionmeddraversionpt": "17.1",
+            "reactionmeddrapt": "Hypotension"
+          },
+          {
+            "reactionmeddraversionpt": "17.1",
+            "reactionmeddrapt": "Hypoxic-ischaemic encephalopathy"
+          },
+          {
+            "reactionmeddraversionpt": "17.1",
+            "reactionmeddrapt": "Asphyxia"
+          },
+          {
+            "reactionmeddraversionpt": "17.1",
+            "reactionmeddrapt": "Aspiration"
+          }
+        ],
+        "drug": [
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "FAMOTIDINE D (FAMOTIDINE) (FAMOTIDINE)"
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "ROZEREM (RAMELTEON) (RAMELTEON)"
+          },
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "CHOREAZINE",
+            "drugauthorizationnumb": "021894",
+            "drugstructuredosagenumb": "25",
+            "drugstructuredosageunit": "003",
+            "drugseparatedosagenumb": "1",
+            "drugintervaldosageunitnumb": "1",
+            "drugintervaldosagedefinition": "804",
+            "drugadministrationroute": "048",
+            "drugindication": "HUNTINGTON^S DISEASE",
+            "drugstartdateformat": "102",
+            "drugstartdate": "20130605",
+            "drugenddateformat": "102",
+            "drugenddate": "20130831",
+            "activesubstance": {
+              "activesubstancename": "TETRABENAZINE"
+            }
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "MEMARY (MEMANTINE HYDROCHLORIDE) (MEMANTINE HYDRCHLORIDE)"
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "MEILAX (ETHYL LOFLAZEPATE) (ETHYL LOFLAZEPATE)"
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "MYSLEE (ZOLPIDEM TARTRATE) (ZOLPIDEM TARTRATE)"
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "RISPERDAL",
+            "activesubstance": {
+              "activesubstancename": "RISPERIDONE"
+            },
+            "openfda": {
+              "application_number": [
+                "NDA020272",
+                "NDA020588"
+              ],
+              "brand_name": [
+                "RISPERDAL"
+              ],
+              "generic_name": [
+                "RISPERIDONE"
+              ],
+              "manufacturer_name": [
+                "Janssen Pharmaceuticals, Inc."
+              ],
+              "product_ndc": [
+                "50458-300",
+                "50458-302",
+                "50458-320",
+                "50458-330",
+                "50458-350",
+                "50458-395",
+                "50458-315",
+                "50458-325",
+                "50458-335",
+                "50458-355",
+                "50458-305"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "ORAL"
+              ],
+              "substance_name": [
+                "RISPERIDONE"
+              ],
+              "rxcui": [
+                "104781",
+                "104782",
+                "104783",
+                "104784",
+                "199387",
+                "211489",
+                "262222",
+                "312829",
+                "312830",
+                "312831",
+                "312832",
+                "314211",
+                "401953",
+                "401954",
+                "403825",
+                "616698",
+                "616705",
+                "630890",
+                "630974",
+                "806297",
+                "806298",
+                "806299"
+              ],
+              "spl_id": [
+                "2b8296c3-23ad-470f-a59d-62ad548d12d7"
+              ],
+              "spl_set_id": [
+                "7e117c7e-02fc-4343-92a1-230061dfc5e0"
+              ],
+              "package_ndc": [
+                "50458-302-06",
+                "50458-302-50",
+                "50458-302-01",
+                "50458-300-06",
+                "50458-300-50",
+                "50458-300-01",
+                "50458-320-06",
+                "50458-320-50",
+                "50458-320-01",
+                "50458-330-06",
+                "50458-330-50",
+                "50458-330-01",
+                "50458-350-06",
+                "50458-350-01",
+                "50458-395-28",
+                "50458-395-30",
+                "50458-315-28",
+                "50458-315-30",
+                "50458-325-28",
+                "50458-335-28",
+                "50458-355-28",
+                "50458-305-03"
+              ],
+              "nui": [
+                "N0000175430"
+              ],
+              "pharm_class_epc": [
+                "Atypical Antipsychotic [EPC]"
+              ],
+              "unii": [
+                "L6UH7ZF8HC"
+              ]
+            }
+          }
+        ],
+        "summary": {
+          "narrativeincludeclinical": "CASE EVENT DATE: 20130831"
+        }
+      }
+    }
+  ]
+}

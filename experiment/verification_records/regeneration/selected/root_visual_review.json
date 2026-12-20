@@ -1,0 +1,50 @@
+{
+  "run": "incb_fresh_solar_makr642v",
+  "pdf_sha256": "6dc981501f60c2ae368635946bb3b8765a7614e6a429e72a4d110dcb053b87f7",
+  "all_pages_visually_inspected_by_root": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "review_method": "Root inspected all eleven rendered PNG pages on 2026-12-04 before user-requested drive removal. On resumption, original output hashes were checked against saved validation and source review before binding this record.",
+  "clipping_or_overlap_observed": false,
+  "figures_and_full_captions_same_page": true,
+  "figure_pages": [
+    4,
+    5,
+    7,
+    8,
+    9
+  ],
+  "table_pages": [
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      6
+    ]
+  ],
+  "reference_pages": [
+    10,
+    11
+  ],
+  "minor_layout_observations": [
+    "Table 1 spans pages 1-2 with repeated header.",
+    "Table 2 spans pages 2-3 with repeated header.",
+    "References 24 and 25 occupy a short last page.",
+    "All five plots and full captions are legible and kept together."
+  ]
+}

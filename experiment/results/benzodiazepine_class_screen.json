@@ -1,0 +1,238 @@
+{
+  "status": "class_screen_complete",
+  "scope": "INCB Green and Yellow List benzodiazepine-class substances, human targets only",
+  "incb_class_entries": 39,
+  "resolved_to_chembl": 32,
+  "unresolved_names": [
+    "bromazolam",
+    "CLORAZEPATE",
+    "clonazolam",
+    "diclazepam, chlorodiazepam",
+    "flualprazolam",
+    "flubromazolam",
+    "phenazepam, fenazepam"
+  ],
+  "screened_molecules_including_partner": 33,
+  "activity_records": 3564,
+  "chembl_reported_total": 3564,
+  "distinct_targets": 236,
+  "distinct_documents": 158,
+  "class_members_with_activity_data": 23,
+  "class_members_without_activity_data": [
+    "CLOTIAZEPAM",
+    "ETHYL LOFLAZEPATE",
+    "FLUDIAZEPAM",
+    "HALOXAZOLAM",
+    "KETAZOLAM",
+    "LOPRAZOLAM",
+    "OXAZOLAM",
+    "PINAZEPAM",
+    "TETRAZEPAM"
+  ],
+  "target_family_counts": {
+    "serotonin receptor or transporter": 10,
+    "GABA-A receptor subunit": 58,
+    "cytochrome P450": 9,
+    "UDP-glucuronosyltransferase": 6
+  },
+  "class_versus_partner": {
+    "class_members_compared": 23,
+    "class_target_union": 218,
+    "partner_targets": 101,
+    "shared_targets": 83,
+    "jaccard": 0.352,
+    "class_only_families": {
+      "GABA-A receptor subunit": 58,
+      "cytochrome P450": 3,
+      "serotonin receptor or transporter": 4,
+      "UDP-glucuronosyltransferase": 6
+    },
+    "shared_families": {
+      "cytochrome P450": 5,
+      "serotonin receptor or transporter": 6
+    },
+    "partner_only_families": {
+      "cytochrome P450": 1
+    },
+    "gaba_a_targets_in_class": 18,
+    "gaba_a_targets_shared_with_partner": 0,
+    "class_members_with_gaba_a_target": 11,
+    "reading": "Shared targets are counted from retrieved ChEMBL coverage. A shared target means both were measured against it, not that they bind it comparably. A target family absent from the partner's retrieved set is not evidence that the partner lacks that activity."
+  },
+  "per_molecule_coverage": [
+    {
+      "molecule_chembl_id": "CHEMBL12",
+      "name": "DIAZEPAM",
+      "activity_records": 471,
+      "distinct_targets": 161,
+      "distinct_documents": 84
+    },
+    {
+      "molecule_chembl_id": "CHEMBL661",
+      "name": "ALPRAZOLAM",
+      "activity_records": 323,
+      "distinct_targets": 133,
+      "distinct_documents": 16
+    },
+    {
+      "molecule_chembl_id": "CHEMBL580",
+      "name": "LORAZEPAM",
+      "activity_records": 303,
+      "distinct_targets": 128,
+      "distinct_documents": 13
+    },
+    {
+      "molecule_chembl_id": "CHEMBL452",
+      "name": "CLONAZEPAM",
+      "activity_records": 293,
+      "distinct_targets": 121,
+      "distinct_documents": 15
+    },
+    {
+      "molecule_chembl_id": "CHEMBL13209",
+      "name": "NITRAZEPAM",
+      "activity_records": 269,
+      "distinct_targets": 120,
+      "distinct_documents": 14
+    },
+    {
+      "molecule_chembl_id": "CHEMBL911",
+      "name": "ZOLPIDEM",
+      "activity_records": 213,
+      "distinct_targets": 115,
+      "distinct_documents": 33
+    },
+    {
+      "molecule_chembl_id": "CHEMBL655",
+      "name": "MIDAZOLAM",
+      "activity_records": 212,
+      "distinct_targets": 86,
+      "distinct_documents": 48
+    },
+    {
+      "molecule_chembl_id": "CHEMBL13341",
+      "name": "NIMETAZEPAM",
+      "activity_records": 183,
+      "distinct_targets": 93,
+      "distinct_documents": 2
+    },
+    {
+      "molecule_chembl_id": "CHEMBL814",
+      "name": "fluvoxamine",
+      "activity_records": 180,
+      "distinct_targets": 101,
+      "distinct_documents": 22
+    },
+    {
+      "molecule_chembl_id": "CHEMBL568",
+      "name": "OXAZEPAM",
+      "activity_records": 143,
+      "distinct_targets": 90,
+      "distinct_documents": 23
+    },
+    {
+      "molecule_chembl_id": "CHEMBL646",
+      "name": "TRIAZOLAM",
+      "activity_records": 118,
+      "distinct_targets": 75,
+      "distinct_documents": 15
+    },
+    {
+      "molecule_chembl_id": "CHEMBL523",
+      "name": "NORDAZEPAM",
+      "activity_records": 117,
+      "distinct_targets": 89,
+      "distinct_documents": 14
+    },
+    {
+      "molecule_chembl_id": "CHEMBL13280",
+      "name": "FLUNITRAZEPAM",
+      "activity_records": 111,
+      "distinct_targets": 81,
+      "distinct_documents": 12
+    },
+    {
+      "molecule_chembl_id": "CHEMBL967",
+      "name": "TEMAZEPAM",
+      "activity_records": 95,
+      "distinct_targets": 77,
+      "distinct_documents": 7
+    },
+    {
+      "molecule_chembl_id": "CHEMBL1095282",
+      "name": "CAMAZEPAM",
+      "activity_records": 94,
+      "distinct_targets": 75,
+      "distinct_documents": 2
+    },
+    {
+      "molecule_chembl_id": "CHEMBL285674",
+      "name": "ESTAZOLAM",
+      "activity_records": 77,
+      "distinct_targets": 63,
+      "distinct_documents": 4
+    },
+    {
+      "molecule_chembl_id": "CHEMBL277062",
+      "name": "BROMAZEPAM",
+      "activity_records": 73,
+      "distinct_targets": 54,
+      "distinct_documents": 6
+    },
+    {
+      "molecule_chembl_id": "CHEMBL968",
+      "name": "FLURAZEPAM",
+      "activity_records": 73,
+      "distinct_targets": 57,
+      "distinct_documents": 6
+    },
+    {
+      "molecule_chembl_id": "CHEMBL22097",
+      "name": "LORMETAZEPAM",
+      "activity_records": 72,
+      "distinct_targets": 55,
+      "distinct_documents": 5
+    },
+    {
+      "molecule_chembl_id": "CHEMBL970",
+      "name": "HALAZEPAM",
+      "activity_records": 70,
+      "distinct_targets": 56,
+      "distinct_documents": 4
+    },
+    {
+      "molecule_chembl_id": "CHEMBL28333",
+      "name": "MEDAZEPAM",
+      "activity_records": 64,
+      "distinct_targets": 53,
+      "distinct_documents": 3
+    },
+    {
+      "molecule_chembl_id": "CHEMBL969",
+      "name": "PRAZEPAM",
+      "activity_records": 4,
+      "distinct_targets": 3,
+      "distinct_documents": 2
+    },
+    {
+      "molecule_chembl_id": "CHEMBL268254",
+      "name": "DELORAZEPAM",
+      "activity_records": 3,
+      "distinct_targets": 2,
+      "distinct_documents": 3
+    },
+    {
+      "molecule_chembl_id": "CHEMBL2107254",
+      "name": "CLOXAZOLAM",
+      "activity_records": 3,
+      "distinct_targets": 3,
+      "distinct_documents": 1
+    }
+  ],
+  "requests_used_this_run": 0,
+  "limits": {
+    "page_size": 1000,
+    "request_budget": 65
+  },
+  "interpretation_limit": "Record and target counts describe retrieved ChEMBL coverage for each substance. They are not potency, selectivity or toxicity measures, and a substance with no retrieved record is not thereby inactive."
+}

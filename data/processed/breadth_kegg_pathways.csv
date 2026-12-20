@@ -1,0 +1,41 @@
+gene_symbol,kegg_gene_id,kegg_label,raw_path
+CYP1A2,hsa:1544,"CYP1A2, CP12, CYPIA2, P3-450, P450(PA); cytochrome P450 1A2",data/raw/breadth/kegg/find-genes-CYP1A2-f96f249625bab922.json
+CYP2A6,hsa:1548,"CYP2A6, CPA6, CYP2A, CYP2A3, CYPIIA6, P450C2A, P450PB; cytochrome P450 2A6",data/raw/breadth/kegg/find-genes-CYP2A6-db5f83732305679e.json
+CYP2C19,hsa:1557,"CYP2C19, CPCJ, CYP2C, CYPIIC17, CYPIIC19, P450C2C, P450IIC19; cytochrome P450 2C19",data/raw/breadth/kegg/find-genes-CYP2C19-4488c99b6d4e0bae.json
+CYP2C9,hsa:1559,"CYP2C9, CPC9, CYP2C, CYP2C10, CYPIIC9, P450-2C9, P450IIC9; cytochrome P450 2C9",data/raw/breadth/kegg/find-genes-CYP2C9-a23927454e602676.json
+CYP2D6,hsa:1565,"CYP2D6, CPD6, CYP2D, CYP2D7AP, CYP2D7BP, CYP2D7P2, CYP2D8P2, CYP2DL1, CYPIID6, P450-DB1, P450C2D, P450DB1; cytochrome P450 2D6 isoform 1",data/raw/breadth/kegg/find-genes-CYP2D6-25973bffcbfcdf7f.json
+CYP2D6,hsa:1564,"CYP2D7, CYP2D, CYP2D6, CYP2D7AP, CYP2D7P, CYP2D7P1, CYP2D@, P450C2D, P450DB1, RNA40057; cytochrome P450 family 2 subfamily D member 7 (gene/pseudogene)",data/raw/breadth/kegg/find-genes-CYP2D6-25973bffcbfcdf7f.json
+CYP2E1,hsa:1571,"CYP2E1, CPE1, CYP2E, P450-J, P450C2E; cytochrome P450 2E1",data/raw/breadth/kegg/find-genes-CYP2E1-43265dab41c66d31.json
+CYP2J2,hsa:1573,"CYP2J2, CPJ2, CYPIIJ2; cytochrome P450 2J2",data/raw/breadth/kegg/find-genes-CYP2J2-5e0ec3a35c39ea89.json
+CYP3A4,hsa:1576,"CYP3A4, CP33, CP34, CYP3A, CYP3A3, CYPIIIA3, CYPIIIA4, HLP, NF-25, P450C3, P450PCN1, VDDR3; cytochrome P450 3A4 isoform 1",data/raw/breadth/kegg/find-genes-CYP3A4-4fb0a9061481cf33.json
+CYP3A4,hsa:64816,CYP3A43; cytochrome P450 3A43 isoform 2,data/raw/breadth/kegg/find-genes-CYP3A4-4fb0a9061481cf33.json
+CYP3A5,hsa:1577,"CYP3A5, CP35, CYPIIIA5, P450PCN3, PCN3; cytochrome P450 3A5 isoform 1",data/raw/breadth/kegg/find-genes-CYP3A5-6b4fb265f22d42fa.json
+CYP3A5,hsa:100861540,"CYP3A7-CYP3A51P, CYP3A7, CYP3A7-3AP1, CYP3A7-CYP3AP1, CYP3A7.1L, CYPIIIA7; CYP3A7-CYP3A51P protein",data/raw/breadth/kegg/find-genes-CYP3A5-6b4fb265f22d42fa.json
+GABRA1,hsa:2554,"GABRA1, DEE19, ECA4, EIEE19, EJM, EJM5; gamma-aminobutyric acid receptor subunit alpha-1 precursor",data/raw/breadth/kegg/find-genes-GABRA1-82dd4d97ecee070e.json
+GABRA2,hsa:2555,"GABRA2, DEE78, EIEE78; gamma-aminobutyric acid receptor subunit alpha-2 isoform a precursor",data/raw/breadth/kegg/find-genes-GABRA2-b89d83cbe8f028ea.json
+GABRA3,hsa:2556,"GABRA3, EPILX2; gamma-aminobutyric acid receptor subunit alpha-3 precursor",data/raw/breadth/kegg/find-genes-GABRA3-1472b9b57c226c73.json
+GABRA4,hsa:2557,GABRA4; gamma-aminobutyric acid receptor subunit alpha-4 isoform 1 precursor,data/raw/breadth/kegg/find-genes-GABRA4-7adcf37b438ac83a.json
+GABRA5,hsa:2558,"GABRA5, DEE79, EIEE79; gamma-aminobutyric acid receptor subunit alpha-5 precursor",data/raw/breadth/kegg/find-genes-GABRA5-4ec8a62a3820b43e.json
+GABRA6,hsa:2559,GABRA6; gamma-aminobutyric acid receptor subunit alpha-6 precursor,data/raw/breadth/kegg/find-genes-GABRA6-4f3ffa78b02a4df7.json
+GABRB1,hsa:2560,"GABRB1, DEE45, EIEE45; gamma-aminobutyric acid receptor subunit beta-1 precursor",data/raw/breadth/kegg/find-genes-GABRB1-62daec26f28c1c28.json
+GABRB2,hsa:2561,"GABRB2, DEE92, ICEE2; gamma-aminobutyric acid receptor subunit beta-2 isoform 1 precursor",data/raw/breadth/kegg/find-genes-GABRB2-39ad3564a40e738e.json
+GABRB3,hsa:2562,"GABRB3, DEE43, ECA5, EIEE43; gamma-aminobutyric acid receptor subunit beta-3 isoform 1 precursor",data/raw/breadth/kegg/find-genes-GABRB3-970561733e19cfc7.json
+GABRD,hsa:2563,"GABRD, EIG10, EJM7, GABAARdelta, GEFSP5; gamma-aminobutyric acid receptor subunit delta precursor",data/raw/breadth/kegg/find-genes-GABRD-3bce557329cd2ec3.json
+GABRE,hsa:2564,GABRE; gamma-aminobutyric acid receptor subunit epsilon precursor,data/raw/breadth/kegg/find-genes-GABRE-ff9d689f0b64a2ac.json
+GABRG1,hsa:2565,GABRG1; gamma-aminobutyric acid receptor subunit gamma-1 precursor,data/raw/breadth/kegg/find-genes-GABRG1-fc164ab0145a6384.json
+GABRG2,hsa:2566,"GABRG2, CAE2, DEE74, ECA2, EIEE74, FEB8, GEFSP3; gamma-aminobutyric acid receptor subunit gamma-2 isoform 1 precursor",data/raw/breadth/kegg/find-genes-GABRG2-baf5b0ad1eff6622.json
+GABRG3,hsa:2567,GABRG3; gamma-aminobutyric acid receptor subunit gamma-3 isoform 1 precursor,data/raw/breadth/kegg/find-genes-GABRG3-660e98cd03cb7d97.json
+GABRP,hsa:2568,GABRP; gamma-aminobutyric acid receptor subunit pi isoform 1 precursor,data/raw/breadth/kegg/find-genes-GABRP-d5ec9f8d4c47d6c3.json
+GABRQ,hsa:55879,"GABRQ, THETA; gamma-aminobutyric acid receptor subunit theta precursor",data/raw/breadth/kegg/find-genes-GABRQ-50b48245a1a2feed.json
+SLC6A4,hsa:6532,"SLC6A4, 5-HTT, 5-HTTLPR, 5HTT, HTT, OCD1, SERT, SERT1, hSERT; sodium-dependent serotonin transporter",data/raw/breadth/kegg/find-genes-SLC6A4-4edc5649d8bf0471.json
+UGT1A1,hsa:54576,"UGT1A8, GNT1, UDPGT, UDPGT 1-1, UDPGT 1-8, UGT-1A, UGT-1H, UGT1, UGT1-01, UGT1-08, UGT1.1, UGT1.8, UGT1A, UGT1A1, UGT1A8S, UGT1H, hUG-BR1; UDP-glucuronosyltransferase 1A8 precursor",data/raw/breadth/kegg/find-genes-UGT1A1-4c64331611bb3d2d.json
+UGT1A1,hsa:54575,"UGT1A10, GNT1, UDPGT, UGT-1A, UGT-1J, UGT1, UGT1-01, UGT1-10, UGT1.1, UGT1.10, UGT1A, UGT1A1, UGT1J, hUG-BR1; UDP-glucuronosyltransferase 1A10 precursor",data/raw/breadth/kegg/find-genes-UGT1A1-4c64331611bb3d2d.json
+UGT1A1,hsa:54577,"UGT1A7, GNT1, UDPGT, UDPGT 1-7, UGT-1A, UGT-1G, UGT1, UGT1-01, UGT1-07, UGT1.1, UGT1.7, UGT1A, UGT1A1, UGT1G, hUG-BR1; UDP-glucuronosyltransferase 1A7 precursor",data/raw/breadth/kegg/find-genes-UGT1A1-4c64331611bb3d2d.json
+UGT1A1,hsa:54578,"UGT1A6, GNT1, HLUGP, HLUGP1, UDPGT, UDPGT 1-6, UGT-1A, UGT-1C, UGT-1E, UGT-1F, UGT1, UGT1-01, UGT1-03, UGT1-05, UGT1-06, UGT1.1, UGT1.3, UGT1.5, UGT1.6, UGT1A, UGT1A1, UGT1A3, UGT1A5, UGT1A6S, UGT1C, UGT1E, UGT1F, hUG-BR1; UDP-glucuronosyltransferase 1A6 isoform 1 precursor",data/raw/breadth/kegg/find-genes-UGT1A1-4c64331611bb3d2d.json
+UGT1A1,hsa:54657,"UGT1A4, GNT1, HUG-BR2, UDPGT, UDPGT 1-4, UGT-1A, UGT-1D, UGT1, UGT1-01, UGT1-04, UGT1.1, UGT1.4, UGT1A, UGT1A1, UGT1A4S, UGT1D, hUG-BR1; UDP-glucuronosyltransferase 1A4 precursor",data/raw/breadth/kegg/find-genes-UGT1A1-4c64331611bb3d2d.json
+UGT1A1,hsa:54658,"UGT1A1, BILIQTL1, GNT1, HUG-BR1, UDPGT, UDPGT 1-1, UGT1, UGT1A; UDP-glucuronosyltransferase 1A1 precursor",data/raw/breadth/kegg/find-genes-UGT1A1-4c64331611bb3d2d.json
+UGT1A6,hsa:54578,"UGT1A6, GNT1, HLUGP, HLUGP1, UDPGT, UDPGT 1-6, UGT-1A, UGT-1C, UGT-1E, UGT-1F, UGT1, UGT1-01, UGT1-03, UGT1-05, UGT1-06, UGT1.1, UGT1.3, UGT1.5, UGT1.6, UGT1A, UGT1A1, UGT1A3, UGT1A5, UGT1A6S, UGT1C, UGT1E, UGT1F, hUG-BR1; UDP-glucuronosyltransferase 1A6 isoform 1 precursor",data/raw/breadth/kegg/find-genes-UGT1A6-44af690da296e427.json
+UGT1A9,hsa:54600,"UGT1A9, HLUGP4, LUGP4, UDPGT, UDPGT 1-9, UGT-1I, UGT1-09, UGT1-9, UGT1.9, UGT1A9S, UGT1AI, UGT1I; UDP-glucuronosyltransferase 1A9 precursor",data/raw/breadth/kegg/find-genes-UGT1A9-89b92710bb830e06.json
+UGT2B10,hsa:7365,"UGT2B10, UDPGT2B10; UDP-glucuronosyltransferase 2B10 isoform 1 precursor",data/raw/breadth/kegg/find-genes-UGT2B10-85dd56693487ae26.json
+UGT2B4,hsa:7363,"UGT2B4, HLUG25, UDPGT2B4, UDPGTH1, UDPGTh-1, UGT2B11; UDP-glucuronosyltransferase 2B4 isoform 1 precursor",data/raw/breadth/kegg/find-genes-UGT2B4-c0da64df9979219b.json
+UGT2B7,hsa:7364,"UGT2B7, UDPGT 2B7, UDPGT 2B9, UDPGT2B7, UDPGTH2, UDPGTh-2, UGT2B9; UDP-glucuronosyltransferase 2B7 isoform 1 precursor",data/raw/breadth/kegg/find-genes-UGT2B7-009885fbc779fe60.json

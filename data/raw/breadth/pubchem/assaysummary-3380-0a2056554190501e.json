@@ -1,0 +1,6160 @@
+{
+  "Table": {
+    "Columns": {
+      "Column": [
+        "AID",
+        "Panel Member ID",
+        "SID",
+        "CID",
+        "Activity Outcome",
+        "Target Accession",
+        "Target GeneID",
+        "Activity Value [uM]",
+        "Activity Name",
+        "Assay Name",
+        "Assay Type",
+        "PubMed ID",
+        "RNAi"
+      ]
+    },
+    "Row": [
+      {
+        "Cell": [
+          "1195",
+          "",
+          "48416024",
+          "3380",
+          "Active",
+          "",
+          "",
+          "",
+          "",
+          "DSSTox (FDAMDD) FDA Maximum (Recommended) Daily Dose Database",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1580",
+          "",
+          "8150136",
+          "3380",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "",
+          "Screen for compounds that inhibit mitochondrial permeability transition (MitoPT)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1581",
+          "",
+          "8150136",
+          "3380",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "",
+          "Screen of Compounds to Block PAR4 - aPKC Interaction for Treatment of Neurodegeneration (Par4_PKC)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1582",
+          "",
+          "8150136",
+          "3380",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "",
+          "Yeast cell-based screen for Novel HDAC inhibitors using a PHO84-LacZ reporter gene (PHO84)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1583",
+          "",
+          "8150136",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Assay to identify inhibitors of polyglutamine-induced caspase-3 activation (CASP3)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1584",
+          "",
+          "8150136",
+          "3380",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "",
+          "Screen for compounds that inhibit in vitro mutant huntingtin aggregation (QA1)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1585",
+          "",
+          "8150136",
+          "3380",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "",
+          "Screen for compounds that inhibit the ability of solid phase synthetic polyglutamine aggregates to elongate by incorporating solution-phase biotin-tagged, monomeric polyglutamine (QA3)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1586",
+          "",
+          "8150136",
+          "3380",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "",
+          "A 2-Hybrid Test for Interactions Between Polyglutamine-Containing Proteins in the Yeast Nucleus  (Qn2Hy)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1587",
+          "",
+          "8150136",
+          "3380",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "",
+          "Screen for compounds that increase the expression of EAAT-2 in rat spinal cord organotypic slice cultures (X4_EAAT2)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1588",
+          "",
+          "8150136",
+          "3380",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "",
+          "Screen for compounds that reduce polyglutamine aggregation as measured by turbidity (QTHIO)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1589",
+          "",
+          "8150136",
+          "3380",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "",
+          "Screen for compounds that reduce polyglutamine (polyQ) inclusions in nerve growth factor (NGF)-treated PC12 cells (SDS)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1590",
+          "",
+          "8150136",
+          "3380",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "",
+          "Cellular toxicity caused by inducible expressing of N-terminal huntingtin with expanded ployglutamine repeat (Htt-N63-148Q) in PC12 cells (ROSShtt)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1593",
+          "",
+          "8150136",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Yeast cell-based screen for compounds that suppress polyglutamine aggregation in vivo (75Q-TubU)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1594",
+          "",
+          "8150136",
+          "3380",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "",
+          "Screen for compounds that decrease glutamate induced motor neuron death measured by TUNEL staining for DNA degradation (MNGlu)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1595",
+          "",
+          "8150136",
+          "3380",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "",
+          "Suppression of Polyglutamine Toxicity in Whole Organism Drosophila Model of SCA1 (SCA1FLYe)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1596",
+          "",
+          "8150136",
+          "3380",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "",
+          "Protection from expanded polyglutamine huntingtin toxicity in PC12 cells (LDH100)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1597",
+          "",
+          "8150136",
+          "3380",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "",
+          "Suppression of Polyglutamine Toxicity in Whole Organism Drosophila Model of SCA1 (SCA1FLYp)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1598",
+          "",
+          "8150136",
+          "3380",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "",
+          "Screen for compounds that selectively increase SMN2 splicing relative to SMN1 splicing (SMNLUC)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1599",
+          "",
+          "8150136",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Screen for compounds that correct neuronal dysfunction without cell death as induced by the expression of polyglutamine-expanded, N-terminal huntingtin in C. elegans mechanosensory neurons (HDELENEU)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1600",
+          "",
+          "8150136",
+          "3380",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "",
+          "Yeast Assay for Parkinson's Disease (YAPD)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1601",
+          "",
+          "8150136",
+          "3380",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "",
+          "Screen for compounds that suppress mutant SOD1-mediated cell death (mSODtox)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1602",
+          "",
+          "8150136",
+          "3380",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "",
+          "Screen for compounds that attenuate mutant SOD1 toxicity (mSOD1)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1603",
+          "",
+          "8150136",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Screen for compounds that selectively inhibit cytochrome c release from purified mitochondria (CytoCRel)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1604",
+          "",
+          "8150136",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Screen for compounds that inhibit polyglutamine induced protein aggregation (AGREG)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1605",
+          "",
+          "8150136",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Screening of compounds showing protective effect against cell death induced by familial amyotrophic lateral sclerosis (FALS)-linked mutantsuperoxide dismutase 1 (SOD1) (ALSOD1)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1606",
+          "",
+          "8150136",
+          "3380",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "",
+          "Protection from expanded polyglutamine huntingtin toxicity in PC12 cells (LDH20)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1607",
+          "",
+          "8150136",
+          "3380",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "",
+          "Screen for compounds that promote the turnover of an expanded polyglutamine androgen receptor (AR112GFP)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1608",
+          "",
+          "8150136",
+          "3380",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "",
+          "Protection from expanded polyglutamine huntingtin toxicity in PC12 cells (LDH016)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1609",
+          "",
+          "8150136",
+          "3380",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "",
+          "Protection from expanded polyglutamine huntingtin toxicity in PC12 cells (LDH08)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1610",
+          "",
+          "8150136",
+          "3380",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "",
+          "Protection from expanded polyglutamine huntingtin toxicity in PC12 cells",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1612",
+          "",
+          "8150136",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Screen for compounds that increase glutamate transport activity in MN-1 cell line (GluUPTAKE)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1613",
+          "",
+          "8150136",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Screen for compounds that inhibit protein aggregation formed by mutant SOD1 (GFPSOD1)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1614",
+          "",
+          "8150136",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Screen for compounds that reduce polyglutamine (polyQ) inclusions in nerve growth factor (NGF)-treated PC12 cells (GFPQ80)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1616",
+          "",
+          "8150136",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Yeast cell-based screen for compounds that suppress polyglutamine aggregation in vivo (75Q-TubH)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "13304",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "-Log C was determined by performing the electroshock minimum test",
+          "Other",
+          "7381845",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "13305",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "-Log C was determined by performing the foot shock test",
+          "Other",
+          "7381845",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "13306",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "-Log C was determined by performing the incl screen test",
+          "Other",
+          "7381845",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "13307",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "-Log C was determined by performing the maximum electroshock test",
+          "Other",
+          "7381845",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "13308",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "-Log C was determined by performing the pentylenetetrazole test",
+          "Other",
+          "7381845",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "22293",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Delta logD (logD6.5 - logD7.4)",
+          "Other",
+          "10891117",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "26304",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Partition coefficient (logD6.5)",
+          "Other",
+          "10891117",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "29360",
+          "",
+          "103174540",
+          "3380",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "",
+          "Ionization constant (pKa)",
+          "Other",
+          "10891117",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "29811",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Oral bioavailability in human",
+          "Other",
+          "10891117",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40817",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "O09028",
+          "81658",
+          "0.0017",
+          "IC50",
+          "Displacement of [3H]diazepam from rat brain GABA-A benzodiazepine receptor",
+          "Confirmatory",
+          "2885419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40817",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P15431",
+          "25450",
+          "0.0017",
+          "IC50",
+          "Displacement of [3H]diazepam from rat brain GABA-A benzodiazepine receptor",
+          "Confirmatory",
+          "2885419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40817",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P18506",
+          "29689",
+          "0.0017",
+          "IC50",
+          "Displacement of [3H]diazepam from rat brain GABA-A benzodiazepine receptor",
+          "Confirmatory",
+          "2885419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40817",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P18508",
+          "29709",
+          "0.0017",
+          "IC50",
+          "Displacement of [3H]diazepam from rat brain GABA-A benzodiazepine receptor",
+          "Confirmatory",
+          "2885419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40817",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P19969",
+          "29707",
+          "0.0017",
+          "IC50",
+          "Displacement of [3H]diazepam from rat brain GABA-A benzodiazepine receptor",
+          "Confirmatory",
+          "2885419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40817",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P20236",
+          "24947",
+          "0.0017",
+          "IC50",
+          "Displacement of [3H]diazepam from rat brain GABA-A benzodiazepine receptor",
+          "Confirmatory",
+          "2885419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40817",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P23574",
+          "140674",
+          "0.0017",
+          "IC50",
+          "Displacement of [3H]diazepam from rat brain GABA-A benzodiazepine receptor",
+          "Confirmatory",
+          "2885419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40817",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P23576",
+          "289606",
+          "0.0017",
+          "IC50",
+          "Displacement of [3H]diazepam from rat brain GABA-A benzodiazepine receptor",
+          "Confirmatory",
+          "2885419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40817",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P28471",
+          "140675",
+          "0.0017",
+          "IC50",
+          "Displacement of [3H]diazepam from rat brain GABA-A benzodiazepine receptor",
+          "Confirmatory",
+          "2885419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40817",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P28473",
+          "79211",
+          "0.0017",
+          "IC50",
+          "Displacement of [3H]diazepam from rat brain GABA-A benzodiazepine receptor",
+          "Confirmatory",
+          "2885419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40817",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P30191",
+          "29708",
+          "0.0017",
+          "IC50",
+          "Displacement of [3H]diazepam from rat brain GABA-A benzodiazepine receptor",
+          "Confirmatory",
+          "2885419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40817",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P62813",
+          "29705",
+          "0.0017",
+          "IC50",
+          "Displacement of [3H]diazepam from rat brain GABA-A benzodiazepine receptor",
+          "Confirmatory",
+          "2885419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40817",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P63079",
+          "24922",
+          "0.0017",
+          "IC50",
+          "Displacement of [3H]diazepam from rat brain GABA-A benzodiazepine receptor",
+          "Confirmatory",
+          "2885419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40817",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P63138",
+          "25451",
+          "0.0017",
+          "IC50",
+          "Displacement of [3H]diazepam from rat brain GABA-A benzodiazepine receptor",
+          "Confirmatory",
+          "2885419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40817",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "Q91ZM7",
+          "",
+          "0.0017",
+          "IC50",
+          "Displacement of [3H]diazepam from rat brain GABA-A benzodiazepine receptor",
+          "Confirmatory",
+          "2885419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40817",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "Q9ES14",
+          "65191",
+          "0.0017",
+          "IC50",
+          "Displacement of [3H]diazepam from rat brain GABA-A benzodiazepine receptor",
+          "Confirmatory",
+          "2885419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40826",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "O09028",
+          "81658",
+          "0.0017",
+          "IC50",
+          "Inhibition of [3H]diazepam binding to GABA-A benzodiazepine receptor of rat brain",
+          "Confirmatory",
+          "2848124",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40826",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P15431",
+          "25450",
+          "0.0017",
+          "IC50",
+          "Inhibition of [3H]diazepam binding to GABA-A benzodiazepine receptor of rat brain",
+          "Confirmatory",
+          "2848124",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40826",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P18506",
+          "29689",
+          "0.0017",
+          "IC50",
+          "Inhibition of [3H]diazepam binding to GABA-A benzodiazepine receptor of rat brain",
+          "Confirmatory",
+          "2848124",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40826",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P18508",
+          "29709",
+          "0.0017",
+          "IC50",
+          "Inhibition of [3H]diazepam binding to GABA-A benzodiazepine receptor of rat brain",
+          "Confirmatory",
+          "2848124",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40826",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P19969",
+          "29707",
+          "0.0017",
+          "IC50",
+          "Inhibition of [3H]diazepam binding to GABA-A benzodiazepine receptor of rat brain",
+          "Confirmatory",
+          "2848124",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40826",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P20236",
+          "24947",
+          "0.0017",
+          "IC50",
+          "Inhibition of [3H]diazepam binding to GABA-A benzodiazepine receptor of rat brain",
+          "Confirmatory",
+          "2848124",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40826",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P23574",
+          "140674",
+          "0.0017",
+          "IC50",
+          "Inhibition of [3H]diazepam binding to GABA-A benzodiazepine receptor of rat brain",
+          "Confirmatory",
+          "2848124",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40826",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P23576",
+          "289606",
+          "0.0017",
+          "IC50",
+          "Inhibition of [3H]diazepam binding to GABA-A benzodiazepine receptor of rat brain",
+          "Confirmatory",
+          "2848124",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40826",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P28471",
+          "140675",
+          "0.0017",
+          "IC50",
+          "Inhibition of [3H]diazepam binding to GABA-A benzodiazepine receptor of rat brain",
+          "Confirmatory",
+          "2848124",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40826",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P28473",
+          "79211",
+          "0.0017",
+          "IC50",
+          "Inhibition of [3H]diazepam binding to GABA-A benzodiazepine receptor of rat brain",
+          "Confirmatory",
+          "2848124",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40826",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P30191",
+          "29708",
+          "0.0017",
+          "IC50",
+          "Inhibition of [3H]diazepam binding to GABA-A benzodiazepine receptor of rat brain",
+          "Confirmatory",
+          "2848124",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40826",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P62813",
+          "29705",
+          "0.0017",
+          "IC50",
+          "Inhibition of [3H]diazepam binding to GABA-A benzodiazepine receptor of rat brain",
+          "Confirmatory",
+          "2848124",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40826",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P63079",
+          "24922",
+          "0.0017",
+          "IC50",
+          "Inhibition of [3H]diazepam binding to GABA-A benzodiazepine receptor of rat brain",
+          "Confirmatory",
+          "2848124",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40826",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P63138",
+          "25451",
+          "0.0017",
+          "IC50",
+          "Inhibition of [3H]diazepam binding to GABA-A benzodiazepine receptor of rat brain",
+          "Confirmatory",
+          "2848124",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40826",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "Q91ZM7",
+          "",
+          "0.0017",
+          "IC50",
+          "Inhibition of [3H]diazepam binding to GABA-A benzodiazepine receptor of rat brain",
+          "Confirmatory",
+          "2848124",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40826",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "Q9ES14",
+          "65191",
+          "0.0017",
+          "IC50",
+          "Inhibition of [3H]diazepam binding to GABA-A benzodiazepine receptor of rat brain",
+          "Confirmatory",
+          "2848124",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40827",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "O09028",
+          "81658",
+          "0.008",
+          "IC50",
+          "Displacement of [3H]beta-CCE from GABA-A benzodiazepine receptor of rat cerebral cortex membranes",
+          "Confirmatory",
+          "3037081",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40827",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P15431",
+          "25450",
+          "0.008",
+          "IC50",
+          "Displacement of [3H]beta-CCE from GABA-A benzodiazepine receptor of rat cerebral cortex membranes",
+          "Confirmatory",
+          "3037081",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40827",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P18506",
+          "29689",
+          "0.008",
+          "IC50",
+          "Displacement of [3H]beta-CCE from GABA-A benzodiazepine receptor of rat cerebral cortex membranes",
+          "Confirmatory",
+          "3037081",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40827",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P18508",
+          "29709",
+          "0.008",
+          "IC50",
+          "Displacement of [3H]beta-CCE from GABA-A benzodiazepine receptor of rat cerebral cortex membranes",
+          "Confirmatory",
+          "3037081",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40827",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P19969",
+          "29707",
+          "0.008",
+          "IC50",
+          "Displacement of [3H]beta-CCE from GABA-A benzodiazepine receptor of rat cerebral cortex membranes",
+          "Confirmatory",
+          "3037081",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40827",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P20236",
+          "24947",
+          "0.008",
+          "IC50",
+          "Displacement of [3H]beta-CCE from GABA-A benzodiazepine receptor of rat cerebral cortex membranes",
+          "Confirmatory",
+          "3037081",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40827",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P23574",
+          "140674",
+          "0.008",
+          "IC50",
+          "Displacement of [3H]beta-CCE from GABA-A benzodiazepine receptor of rat cerebral cortex membranes",
+          "Confirmatory",
+          "3037081",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40827",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P23576",
+          "289606",
+          "0.008",
+          "IC50",
+          "Displacement of [3H]beta-CCE from GABA-A benzodiazepine receptor of rat cerebral cortex membranes",
+          "Confirmatory",
+          "3037081",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40827",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P28471",
+          "140675",
+          "0.008",
+          "IC50",
+          "Displacement of [3H]beta-CCE from GABA-A benzodiazepine receptor of rat cerebral cortex membranes",
+          "Confirmatory",
+          "3037081",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40827",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P28473",
+          "79211",
+          "0.008",
+          "IC50",
+          "Displacement of [3H]beta-CCE from GABA-A benzodiazepine receptor of rat cerebral cortex membranes",
+          "Confirmatory",
+          "3037081",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40827",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P30191",
+          "29708",
+          "0.008",
+          "IC50",
+          "Displacement of [3H]beta-CCE from GABA-A benzodiazepine receptor of rat cerebral cortex membranes",
+          "Confirmatory",
+          "3037081",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40827",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P62813",
+          "29705",
+          "0.008",
+          "IC50",
+          "Displacement of [3H]beta-CCE from GABA-A benzodiazepine receptor of rat cerebral cortex membranes",
+          "Confirmatory",
+          "3037081",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40827",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P63079",
+          "24922",
+          "0.008",
+          "IC50",
+          "Displacement of [3H]beta-CCE from GABA-A benzodiazepine receptor of rat cerebral cortex membranes",
+          "Confirmatory",
+          "3037081",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40827",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P63138",
+          "25451",
+          "0.008",
+          "IC50",
+          "Displacement of [3H]beta-CCE from GABA-A benzodiazepine receptor of rat cerebral cortex membranes",
+          "Confirmatory",
+          "3037081",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40827",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "Q91ZM7",
+          "",
+          "0.008",
+          "IC50",
+          "Displacement of [3H]beta-CCE from GABA-A benzodiazepine receptor of rat cerebral cortex membranes",
+          "Confirmatory",
+          "3037081",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40827",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "Q9ES14",
+          "65191",
+          "0.008",
+          "IC50",
+          "Displacement of [3H]beta-CCE from GABA-A benzodiazepine receptor of rat cerebral cortex membranes",
+          "Confirmatory",
+          "3037081",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40987",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P30536",
+          "706",
+          "263027",
+          "IC50",
+          "Binding affinity of compound towards Benzodiazepine receptor in a competition assay",
+          "Confirmatory",
+          "8978853",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40995",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "O00591",
+          "2568",
+          "263027",
+          "IC50",
+          "Binding affinity towards benzodiazepine/GABA A receptor.",
+          "Confirmatory",
+          "7861419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40995",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "O14764",
+          "2563",
+          "263027",
+          "IC50",
+          "Binding affinity towards benzodiazepine/GABA A receptor.",
+          "Confirmatory",
+          "7861419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40995",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P14867",
+          "2554",
+          "263027",
+          "IC50",
+          "Binding affinity towards benzodiazepine/GABA A receptor.",
+          "Confirmatory",
+          "7861419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40995",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P18505",
+          "2560",
+          "263027",
+          "IC50",
+          "Binding affinity towards benzodiazepine/GABA A receptor.",
+          "Confirmatory",
+          "7861419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40995",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P18507",
+          "2566",
+          "263027",
+          "IC50",
+          "Binding affinity towards benzodiazepine/GABA A receptor.",
+          "Confirmatory",
+          "7861419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40995",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P28472",
+          "2562",
+          "263027",
+          "IC50",
+          "Binding affinity towards benzodiazepine/GABA A receptor.",
+          "Confirmatory",
+          "7861419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40995",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P31644",
+          "2558",
+          "263027",
+          "IC50",
+          "Binding affinity towards benzodiazepine/GABA A receptor.",
+          "Confirmatory",
+          "7861419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40995",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P34903",
+          "2556",
+          "263027",
+          "IC50",
+          "Binding affinity towards benzodiazepine/GABA A receptor.",
+          "Confirmatory",
+          "7861419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40995",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P47869",
+          "2555",
+          "263027",
+          "IC50",
+          "Binding affinity towards benzodiazepine/GABA A receptor.",
+          "Confirmatory",
+          "7861419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40995",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P47870",
+          "2561",
+          "263027",
+          "IC50",
+          "Binding affinity towards benzodiazepine/GABA A receptor.",
+          "Confirmatory",
+          "7861419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40995",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P48169",
+          "2557",
+          "263027",
+          "IC50",
+          "Binding affinity towards benzodiazepine/GABA A receptor.",
+          "Confirmatory",
+          "7861419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40995",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P78334",
+          "2564",
+          "263027",
+          "IC50",
+          "Binding affinity towards benzodiazepine/GABA A receptor.",
+          "Confirmatory",
+          "7861419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40995",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "Q16445",
+          "2559",
+          "263027",
+          "IC50",
+          "Binding affinity towards benzodiazepine/GABA A receptor.",
+          "Confirmatory",
+          "7861419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40995",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "Q8N1C3",
+          "2565",
+          "263027",
+          "IC50",
+          "Binding affinity towards benzodiazepine/GABA A receptor.",
+          "Confirmatory",
+          "7861419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40995",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "Q99928",
+          "2567",
+          "263027",
+          "IC50",
+          "Binding affinity towards benzodiazepine/GABA A receptor.",
+          "Confirmatory",
+          "7861419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40995",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "Q9UN88",
+          "55879",
+          "263027",
+          "IC50",
+          "Binding affinity towards benzodiazepine/GABA A receptor.",
+          "Confirmatory",
+          "7861419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "42335",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "O09028",
+          "81658",
+          "0.0015",
+          "IC50",
+          "Displacement of [3H]diazepam from GABA-A Benzodiazepine receptor of rat forebrain",
+          "Confirmatory",
+          "1846920",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "42335",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P15431",
+          "25450",
+          "0.0015",
+          "IC50",
+          "Displacement of [3H]diazepam from GABA-A Benzodiazepine receptor of rat forebrain",
+          "Confirmatory",
+          "1846920",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "42335",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P18506",
+          "29689",
+          "0.0015",
+          "IC50",
+          "Displacement of [3H]diazepam from GABA-A Benzodiazepine receptor of rat forebrain",
+          "Confirmatory",
+          "1846920",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "42335",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P18508",
+          "29709",
+          "0.0015",
+          "IC50",
+          "Displacement of [3H]diazepam from GABA-A Benzodiazepine receptor of rat forebrain",
+          "Confirmatory",
+          "1846920",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "42335",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P19969",
+          "29707",
+          "0.0015",
+          "IC50",
+          "Displacement of [3H]diazepam from GABA-A Benzodiazepine receptor of rat forebrain",
+          "Confirmatory",
+          "1846920",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "42335",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P20236",
+          "24947",
+          "0.0015",
+          "IC50",
+          "Displacement of [3H]diazepam from GABA-A Benzodiazepine receptor of rat forebrain",
+          "Confirmatory",
+          "1846920",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "42335",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P23574",
+          "140674",
+          "0.0015",
+          "IC50",
+          "Displacement of [3H]diazepam from GABA-A Benzodiazepine receptor of rat forebrain",
+          "Confirmatory",
+          "1846920",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "42335",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P23576",
+          "289606",
+          "0.0015",
+          "IC50",
+          "Displacement of [3H]diazepam from GABA-A Benzodiazepine receptor of rat forebrain",
+          "Confirmatory",
+          "1846920",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "42335",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P28471",
+          "140675",
+          "0.0015",
+          "IC50",
+          "Displacement of [3H]diazepam from GABA-A Benzodiazepine receptor of rat forebrain",
+          "Confirmatory",
+          "1846920",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "42335",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P28473",
+          "79211",
+          "0.0015",
+          "IC50",
+          "Displacement of [3H]diazepam from GABA-A Benzodiazepine receptor of rat forebrain",
+          "Confirmatory",
+          "1846920",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "42335",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P30191",
+          "29708",
+          "0.0015",
+          "IC50",
+          "Displacement of [3H]diazepam from GABA-A Benzodiazepine receptor of rat forebrain",
+          "Confirmatory",
+          "1846920",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "42335",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P62813",
+          "29705",
+          "0.0015",
+          "IC50",
+          "Displacement of [3H]diazepam from GABA-A Benzodiazepine receptor of rat forebrain",
+          "Confirmatory",
+          "1846920",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "42335",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P63079",
+          "24922",
+          "0.0015",
+          "IC50",
+          "Displacement of [3H]diazepam from GABA-A Benzodiazepine receptor of rat forebrain",
+          "Confirmatory",
+          "1846920",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "42335",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P63138",
+          "25451",
+          "0.0015",
+          "IC50",
+          "Displacement of [3H]diazepam from GABA-A Benzodiazepine receptor of rat forebrain",
+          "Confirmatory",
+          "1846920",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "42335",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "Q91ZM7",
+          "",
+          "0.0015",
+          "IC50",
+          "Displacement of [3H]diazepam from GABA-A Benzodiazepine receptor of rat forebrain",
+          "Confirmatory",
+          "1846920",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "42335",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "Q9ES14",
+          "65191",
+          "0.0015",
+          "IC50",
+          "Displacement of [3H]diazepam from GABA-A Benzodiazepine receptor of rat forebrain",
+          "Confirmatory",
+          "1846920",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "52275",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "Q63931",
+          "100719593",
+          "100",
+          "IC50",
+          "Half-maximal inhibition of [125I]CCK-33 binding to guinea pig brain(cortex) cholecystokinin receptor",
+          "Confirmatory",
+          "2885419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "52280",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P32238",
+          "886",
+          "100",
+          "IC50",
+          "Half-maximal inhibition of [125I]-CCK-8(+) binding to cholecystokinin receptor from guinea pig brain tissue",
+          "Confirmatory",
+          "2848124",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "52280",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P32239",
+          "887",
+          "100",
+          "IC50",
+          "Half-maximal inhibition of [125I]-CCK-8(+) binding to cholecystokinin receptor from guinea pig brain tissue",
+          "Confirmatory",
+          "2848124",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "52410",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P30551",
+          "24889",
+          "100",
+          "IC50",
+          "Half-maximal inhibition of [125I]-CCK-33 binding to rat pancreas cholecystokinin receptor",
+          "Confirmatory",
+          "2885419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "52410",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P30553",
+          "25706",
+          "100",
+          "IC50",
+          "Half-maximal inhibition of [125I]-CCK-33 binding to rat pancreas cholecystokinin receptor",
+          "Confirmatory",
+          "2885419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "52413",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P30551",
+          "24889",
+          "100",
+          "IC50",
+          "Half-maximal inhibition of [125I]CCK-33 binding to cholecystokinin A receptor from rat pancreatic tissue",
+          "Confirmatory",
+          "2848124",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "71266",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P18507",
+          "",
+          "2",
+          "Ki",
+          "Binding affinity for human recombinant gamma-aminobutyric-acid (GABA) A receptor alpha-6-beta-3-gamma-2",
+          "Confirmatory",
+          "10633039",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "71266",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P28472",
+          "",
+          "2",
+          "Ki",
+          "Binding affinity for human recombinant gamma-aminobutyric-acid (GABA) A receptor alpha-6-beta-3-gamma-2",
+          "Confirmatory",
+          "10633039",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "71266",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "Q16445",
+          "",
+          "2",
+          "Ki",
+          "Binding affinity for human recombinant gamma-aminobutyric-acid (GABA) A receptor alpha-6-beta-3-gamma-2",
+          "Confirmatory",
+          "10633039",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "71267",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P18507",
+          "",
+          "2",
+          "Ki",
+          "Binding affinity measured using LtK- cell membranes expressing Gamma-aminobutyric acid A receptor alpha-6-beta-3-gamma-2",
+          "Confirmatory",
+          "9651158",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "71267",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P28472",
+          "",
+          "2",
+          "Ki",
+          "Binding affinity measured using LtK- cell membranes expressing Gamma-aminobutyric acid A receptor alpha-6-beta-3-gamma-2",
+          "Confirmatory",
+          "9651158",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "71267",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "Q16445",
+          "",
+          "2",
+          "Ki",
+          "Binding affinity measured using LtK- cell membranes expressing Gamma-aminobutyric acid A receptor alpha-6-beta-3-gamma-2",
+          "Confirmatory",
+          "9651158",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "72448",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P14867",
+          "2554",
+          "",
+          "",
+          "Ability to affect GABA-induced chloride current in Xenopus oocytes transiently expressing human GABA-A alpha-1-beta-2-gamma-2 receptors using two-electrode voltage-clamp electrophysiology at test concentration of 1 uM",
+          "Other",
+          "10890169",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "72448",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P18507",
+          "2566",
+          "",
+          "",
+          "Ability to affect GABA-induced chloride current in Xenopus oocytes transiently expressing human GABA-A alpha-1-beta-2-gamma-2 receptors using two-electrode voltage-clamp electrophysiology at test concentration of 1 uM",
+          "Other",
+          "10890169",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "72448",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P47870",
+          "2561",
+          "",
+          "",
+          "Ability to affect GABA-induced chloride current in Xenopus oocytes transiently expressing human GABA-A alpha-1-beta-2-gamma-2 receptors using two-electrode voltage-clamp electrophysiology at test concentration of 1 uM",
+          "Other",
+          "10890169",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "72640",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P14867",
+          "2554",
+          "0.0039",
+          "Ki",
+          "Binding affinity evaluated by ability to displace [3H]Ro-151788 from recombinant human Gamma-aminobutyric acid A receptor alpha-1-beta-2-gamma-2 expressed in L(tk-)cells",
+          "Confirmatory",
+          "10890169",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "72640",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P18507",
+          "2566",
+          "0.0039",
+          "Ki",
+          "Binding affinity evaluated by ability to displace [3H]Ro-151788 from recombinant human Gamma-aminobutyric acid A receptor alpha-1-beta-2-gamma-2 expressed in L(tk-)cells",
+          "Confirmatory",
+          "10890169",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "72640",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P47870",
+          "2561",
+          "0.0039",
+          "Ki",
+          "Binding affinity evaluated by ability to displace [3H]Ro-151788 from recombinant human Gamma-aminobutyric acid A receptor alpha-1-beta-2-gamma-2 expressed in L(tk-)cells",
+          "Confirmatory",
+          "10890169",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "72927",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P14867",
+          "",
+          "0.0022",
+          "Ki",
+          "Binding affinity for human recombinant gamma-aminobutyric-acid (GABA) A receptor alpha-1-beta-3-gamma-2",
+          "Confirmatory",
+          "10633039",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "72927",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P18507",
+          "",
+          "0.0022",
+          "Ki",
+          "Binding affinity for human recombinant gamma-aminobutyric-acid (GABA) A receptor alpha-1-beta-3-gamma-2",
+          "Confirmatory",
+          "10633039",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "72927",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P28472",
+          "",
+          "0.0022",
+          "Ki",
+          "Binding affinity for human recombinant gamma-aminobutyric-acid (GABA) A receptor alpha-1-beta-3-gamma-2",
+          "Confirmatory",
+          "10633039",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "73077",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P18507",
+          "2566",
+          "0.0011",
+          "Ki",
+          "Binding affinity evaluated by ability to displace [3H]-Ro-15-1788 from recombinant human Gamma-aminobutyric acid A receptor alpha-2-beta-3-gamma-2 expressed in L(tk-)cells",
+          "Confirmatory",
+          "10890169",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "73077",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P28472",
+          "2562",
+          "0.0011",
+          "Ki",
+          "Binding affinity evaluated by ability to displace [3H]-Ro-15-1788 from recombinant human Gamma-aminobutyric acid A receptor alpha-2-beta-3-gamma-2 expressed in L(tk-)cells",
+          "Confirmatory",
+          "10890169",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "73077",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P47869",
+          "2555",
+          "0.0011",
+          "Ki",
+          "Binding affinity evaluated by ability to displace [3H]-Ro-15-1788 from recombinant human Gamma-aminobutyric acid A receptor alpha-2-beta-3-gamma-2 expressed in L(tk-)cells",
+          "Confirmatory",
+          "10890169",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "73089",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P18507",
+          "",
+          "0.0025",
+          "Ki",
+          "Binding affinity to human recombinant gamma-aminobutyric-acid (GABA) A receptor alpha-2-beta-3-gamma-2",
+          "Confirmatory",
+          "10633039",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "73089",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P28472",
+          "",
+          "0.0025",
+          "Ki",
+          "Binding affinity to human recombinant gamma-aminobutyric-acid (GABA) A receptor alpha-2-beta-3-gamma-2",
+          "Confirmatory",
+          "10633039",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "73089",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P47869",
+          "",
+          "0.0025",
+          "Ki",
+          "Binding affinity to human recombinant gamma-aminobutyric-acid (GABA) A receptor alpha-2-beta-3-gamma-2",
+          "Confirmatory",
+          "10633039",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "73232",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P18507",
+          "2566",
+          "0.0059",
+          "Ki",
+          "Binding affinity evaluated by ability to displace [3H]Ro-151788 from recombinant human Gamma-aminobutyric acid A receptor alpha-3-beta-3-gamma-2 expressed in L(tk-)cells",
+          "Confirmatory",
+          "10890169",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "73232",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P28472",
+          "2562",
+          "0.0059",
+          "Ki",
+          "Binding affinity evaluated by ability to displace [3H]Ro-151788 from recombinant human Gamma-aminobutyric acid A receptor alpha-3-beta-3-gamma-2 expressed in L(tk-)cells",
+          "Confirmatory",
+          "10890169",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "73232",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P34903",
+          "2556",
+          "0.0059",
+          "Ki",
+          "Binding affinity evaluated by ability to displace [3H]Ro-151788 from recombinant human Gamma-aminobutyric acid A receptor alpha-3-beta-3-gamma-2 expressed in L(tk-)cells",
+          "Confirmatory",
+          "10890169",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "73244",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P18507",
+          "",
+          "0.0045",
+          "Ki",
+          "Binding affinity for human recombinant gamma-aminobutyric-acid (GABA) A receptor alpha-3-beta-3-gamma-2",
+          "Confirmatory",
+          "10633039",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "73244",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P28472",
+          "",
+          "0.0045",
+          "Ki",
+          "Binding affinity for human recombinant gamma-aminobutyric-acid (GABA) A receptor alpha-3-beta-3-gamma-2",
+          "Confirmatory",
+          "10633039",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "73244",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P34903",
+          "",
+          "0.0045",
+          "Ki",
+          "Binding affinity for human recombinant gamma-aminobutyric-acid (GABA) A receptor alpha-3-beta-3-gamma-2",
+          "Confirmatory",
+          "10633039",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "73523",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P18507",
+          "",
+          "0.0021",
+          "Ki",
+          "Binding affinity for human recombinant gamma-aminobutyric-acid (GABA) A receptor alpha-5-beta-3-gamma-2",
+          "Confirmatory",
+          "10633039",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "73523",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P28472",
+          "",
+          "0.0021",
+          "Ki",
+          "Binding affinity for human recombinant gamma-aminobutyric-acid (GABA) A receptor alpha-5-beta-3-gamma-2",
+          "Confirmatory",
+          "10633039",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "73523",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P31644",
+          "",
+          "0.0021",
+          "Ki",
+          "Binding affinity for human recombinant gamma-aminobutyric-acid (GABA) A receptor alpha-5-beta-3-gamma-2",
+          "Confirmatory",
+          "10633039",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "73529",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P18507",
+          "",
+          "0.0021",
+          "Ki",
+          "Binding affinity measured using LtK- cell membranes expressing Gamma-aminobutyric acid A receptor alpha-5-beta-3-gamma-2",
+          "Confirmatory",
+          "9651158",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "73529",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P28472",
+          "",
+          "0.0021",
+          "Ki",
+          "Binding affinity measured using LtK- cell membranes expressing Gamma-aminobutyric acid A receptor alpha-5-beta-3-gamma-2",
+          "Confirmatory",
+          "9651158",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "73529",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P31644",
+          "",
+          "0.0021",
+          "Ki",
+          "Binding affinity measured using LtK- cell membranes expressing Gamma-aminobutyric acid A receptor alpha-5-beta-3-gamma-2",
+          "Confirmatory",
+          "9651158",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "139100",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Logarithm of effective dose evaluated using the foot-shock test in mice",
+          "Other",
+          "6876077",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "219791",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P14867",
+          "",
+          "0.0022",
+          "Ki",
+          "Binding affinity measured using LtK- cell membranes expressing GABA alpha-1-beta-3-gamma-2 receptor",
+          "Confirmatory",
+          "9651158",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "219791",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P18507",
+          "",
+          "0.0022",
+          "Ki",
+          "Binding affinity measured using LtK- cell membranes expressing GABA alpha-1-beta-3-gamma-2 receptor",
+          "Confirmatory",
+          "9651158",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "219791",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P28472",
+          "",
+          "0.0022",
+          "Ki",
+          "Binding affinity measured using LtK- cell membranes expressing GABA alpha-1-beta-3-gamma-2 receptor",
+          "Confirmatory",
+          "9651158",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "219938",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P18507",
+          "",
+          "0.0025",
+          "Ki",
+          "Binding affinity measured using LtK- cell membranes expressing GABA alpha-2-beta-3-gamma-2 receptor",
+          "Confirmatory",
+          "9651158",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "219938",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P28472",
+          "",
+          "0.0025",
+          "Ki",
+          "Binding affinity measured using LtK- cell membranes expressing GABA alpha-2-beta-3-gamma-2 receptor",
+          "Confirmatory",
+          "9651158",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "219938",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P47869",
+          "",
+          "0.0025",
+          "Ki",
+          "Binding affinity measured using LtK- cell membranes expressing GABA alpha-2-beta-3-gamma-2 receptor",
+          "Confirmatory",
+          "9651158",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "219953",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P18507",
+          "",
+          "0.0045",
+          "Ki",
+          "Binding affinity measured using LtK- cell membranes expressing GABA alpha-3-beta-3-gamma-2 receptor",
+          "Confirmatory",
+          "9651158",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "219953",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P28472",
+          "",
+          "0.0045",
+          "Ki",
+          "Binding affinity measured using LtK- cell membranes expressing GABA alpha-3-beta-3-gamma-2 receptor",
+          "Confirmatory",
+          "9651158",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "219953",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P34903",
+          "",
+          "0.0045",
+          "Ki",
+          "Binding affinity measured using LtK- cell membranes expressing GABA alpha-3-beta-3-gamma-2 receptor",
+          "Confirmatory",
+          "9651158",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "226385",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "O09028",
+          "81658",
+          "0.003",
+          "IC50",
+          "Displacement of [3H]flunitrazepam from GABA-A benzodiazepine receptor of rat cerebral cortex membrane",
+          "Confirmatory",
+          "3037081",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "226385",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P15431",
+          "25450",
+          "0.003",
+          "IC50",
+          "Displacement of [3H]flunitrazepam from GABA-A benzodiazepine receptor of rat cerebral cortex membrane",
+          "Confirmatory",
+          "3037081",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "226385",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P18506",
+          "29689",
+          "0.003",
+          "IC50",
+          "Displacement of [3H]flunitrazepam from GABA-A benzodiazepine receptor of rat cerebral cortex membrane",
+          "Confirmatory",
+          "3037081",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "226385",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P18508",
+          "29709",
+          "0.003",
+          "IC50",
+          "Displacement of [3H]flunitrazepam from GABA-A benzodiazepine receptor of rat cerebral cortex membrane",
+          "Confirmatory",
+          "3037081",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "226385",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P19969",
+          "29707",
+          "0.003",
+          "IC50",
+          "Displacement of [3H]flunitrazepam from GABA-A benzodiazepine receptor of rat cerebral cortex membrane",
+          "Confirmatory",
+          "3037081",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "226385",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P20236",
+          "24947",
+          "0.003",
+          "IC50",
+          "Displacement of [3H]flunitrazepam from GABA-A benzodiazepine receptor of rat cerebral cortex membrane",
+          "Confirmatory",
+          "3037081",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "226385",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P23574",
+          "140674",
+          "0.003",
+          "IC50",
+          "Displacement of [3H]flunitrazepam from GABA-A benzodiazepine receptor of rat cerebral cortex membrane",
+          "Confirmatory",
+          "3037081",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "226385",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P23576",
+          "289606",
+          "0.003",
+          "IC50",
+          "Displacement of [3H]flunitrazepam from GABA-A benzodiazepine receptor of rat cerebral cortex membrane",
+          "Confirmatory",
+          "3037081",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "226385",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P28471",
+          "140675",
+          "0.003",
+          "IC50",
+          "Displacement of [3H]flunitrazepam from GABA-A benzodiazepine receptor of rat cerebral cortex membrane",
+          "Confirmatory",
+          "3037081",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "226385",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P28473",
+          "79211",
+          "0.003",
+          "IC50",
+          "Displacement of [3H]flunitrazepam from GABA-A benzodiazepine receptor of rat cerebral cortex membrane",
+          "Confirmatory",
+          "3037081",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "226385",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P30191",
+          "29708",
+          "0.003",
+          "IC50",
+          "Displacement of [3H]flunitrazepam from GABA-A benzodiazepine receptor of rat cerebral cortex membrane",
+          "Confirmatory",
+          "3037081",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "226385",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P62813",
+          "29705",
+          "0.003",
+          "IC50",
+          "Displacement of [3H]flunitrazepam from GABA-A benzodiazepine receptor of rat cerebral cortex membrane",
+          "Confirmatory",
+          "3037081",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "226385",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P63079",
+          "24922",
+          "0.003",
+          "IC50",
+          "Displacement of [3H]flunitrazepam from GABA-A benzodiazepine receptor of rat cerebral cortex membrane",
+          "Confirmatory",
+          "3037081",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "226385",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P63138",
+          "25451",
+          "0.003",
+          "IC50",
+          "Displacement of [3H]flunitrazepam from GABA-A benzodiazepine receptor of rat cerebral cortex membrane",
+          "Confirmatory",
+          "3037081",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "226385",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "Q91ZM7",
+          "",
+          "0.003",
+          "IC50",
+          "Displacement of [3H]flunitrazepam from GABA-A benzodiazepine receptor of rat cerebral cortex membrane",
+          "Confirmatory",
+          "3037081",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "226385",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "Q9ES14",
+          "65191",
+          "0.003",
+          "IC50",
+          "Displacement of [3H]flunitrazepam from GABA-A benzodiazepine receptor of rat cerebral cortex membrane",
+          "Confirmatory",
+          "3037081",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "227697",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Compound was evaluated for the Anti-fighting behavior.",
+          "Other",
+          "2202830",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "227698",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Evaluation for the Anti-pentylenetetrazole effect.",
+          "Other",
+          "2202830",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "228469",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Evaluation of inclined screen test.",
+          "Other",
+          "2202830",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "229422",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Selectivity of binding to pancreatic CCK and brain benzodiazepine receptors, ratio of IC50",
+          "Other",
+          "2885419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "232605",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Ratio of IC50 CCK(pancreas)/ IC50BZD (brain)",
+          "Other",
+          "2848124",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "232720",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Selectivity ratio of alpha1 beta-3 gamma2 GABA A / BzR and alpha5 beta-3 gamma2 GABA A / BzR",
+          "Other",
+          "10633039",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "243422",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P08684",
+          "",
+          "",
+          "",
+          "log (1/Km) value for human liver microsome cytochrome P450 3A4",
+          "Other",
+          "15990295",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "343089",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P14867",
+          "2554",
+          "0.0045",
+          "Kd",
+          "Binding affinity to GABAA alpha-1-beta-2-gamma-2 receptor",
+          "Confirmatory",
+          "18537233",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "343090",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P31644",
+          "2558",
+          "0.003",
+          "Kd",
+          "Binding affinity to GABAA alpha-5-beta-2-gamma-2 receptor",
+          "Confirmatory",
+          "18537233",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "365608",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "",
+          "",
+          "0.00517",
+          "Ki",
+          "Displacement of [3H]flumazenil from CBR in bovine cortical membrane",
+          "Confirmatory",
+          "18637672",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "365609",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "",
+          "",
+          "0.0065",
+          "Ki",
+          "Displacement of [3H]flumazenil from CBR in human cortical membrane",
+          "Confirmatory",
+          "18637672",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "365610",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Ratio of Ki for bovine CBR in absence of GABA to Ki for bovine CBR in presence of 50 uM GABA",
+          "Other",
+          "18637672",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "365611",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Ratio of Ki for human CBR in absence of GABA to Ki for human CBR in presence of 50 uM GABA",
+          "Other",
+          "18637672",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "385592",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P14867",
+          "2554",
+          "",
+          "",
+          "Activity at human GABAA alpha-1-beta-2-gamma-2L receptor in HEK293 cells expressing as-PKCepsilon assessed as evoked current response by whole cell patch clamp method",
+          "Other",
+          "17875639",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "385593",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Activity at human GABAA alpha1beta2 S410A-gamma-2-LS327A,S343A receptor in HEK293 cells expressing as-PKCepsilon assessed as evoked current response by whole cell patch clamp method",
+          "Other",
+          "17875639",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "385594",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P14867",
+          "2554",
+          "",
+          "",
+          "Activity at human GABAA alpha-1-beta-2-gamma-2 LS327A,S343A receptor in HEK293 cells expressing as-PKCepsilon assessed as evoked current response by whole cell patch clamp method",
+          "Other",
+          "17875639",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "385594",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P18507",
+          "2566",
+          "",
+          "",
+          "Activity at human GABAA alpha-1-beta-2-gamma-2 LS327A,S343A receptor in HEK293 cells expressing as-PKCepsilon assessed as evoked current response by whole cell patch clamp method",
+          "Other",
+          "17875639",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "385594",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P47870",
+          "2561",
+          "",
+          "",
+          "Activity at human GABAA alpha-1-beta-2-gamma-2 LS327A,S343A receptor in HEK293 cells expressing as-PKCepsilon assessed as evoked current response by whole cell patch clamp method",
+          "Other",
+          "17875639",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "385595",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P14867",
+          "2554",
+          "",
+          "",
+          "Activity at human GABAA alpha-1-beta-2-gamma-2 LS327A receptor in HEK293 cells expressing as-PKCepsilon assessed as evoked current response by whole cell patch clamp method",
+          "Other",
+          "17875639",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "385595",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P18507",
+          "2566",
+          "",
+          "",
+          "Activity at human GABAA alpha-1-beta-2-gamma-2 LS327A receptor in HEK293 cells expressing as-PKCepsilon assessed as evoked current response by whole cell patch clamp method",
+          "Other",
+          "17875639",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "385595",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P47870",
+          "2561",
+          "",
+          "",
+          "Activity at human GABAA alpha-1-beta-2-gamma-2 LS327A receptor in HEK293 cells expressing as-PKCepsilon assessed as evoked current response by whole cell patch clamp method",
+          "Other",
+          "17875639",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "385596",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Activity at human GABAA alpha-1-beta-2-S410A-gamma-2L receptor in HEK293 cells expressing as-PKCepsilon assessed as evoked current response by whole cell patch clamp method",
+          "Other",
+          "17875639",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "385600",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P14867",
+          "2554",
+          "",
+          "",
+          "Activity of human GABA alpha-1-beta-2-gamma-2L receptor in HEK293 cells assessed as activation of current at 300 nM",
+          "Other",
+          "17875639",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "385601",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Activity of human GABA alpha-1-beta-2-gamma-2 LS327A mutant in HEK293 cells assessed as activation of current at 300 nM",
+          "Other",
+          "17875639",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "385602",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P14867",
+          "2554",
+          "",
+          "",
+          "Activity of human GABA alpha-1-beta-2-gamma-2Lreceptor in HEK293 cells assessed as inactivation of current at 300 nM",
+          "Other",
+          "17875639",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "385603",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Activity of human GABA alpha-1-beta-2-gamma-2 LS327A mutant in HEK293 cells assessed as inactivation of current at 300 nM",
+          "Other",
+          "17875639",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "385604",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P14867",
+          "2554",
+          "0.0014",
+          "EC50",
+          "Activity at human GABAA alpha-1-beta-2-gamma-2S327 receptor in HEK293 cells expressing as-PKCepsilon cells assessed as evoked current response by whole cell patch clamp method",
+          "Confirmatory",
+          "17875639",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "385604",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P18507",
+          "2566",
+          "0.0014",
+          "EC50",
+          "Activity at human GABAA alpha-1-beta-2-gamma-2S327 receptor in HEK293 cells expressing as-PKCepsilon cells assessed as evoked current response by whole cell patch clamp method",
+          "Confirmatory",
+          "17875639",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "385604",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P47870",
+          "2561",
+          "0.0014",
+          "EC50",
+          "Activity at human GABAA alpha-1-beta-2-gamma-2S327 receptor in HEK293 cells expressing as-PKCepsilon cells assessed as evoked current response by whole cell patch clamp method",
+          "Confirmatory",
+          "17875639",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "492967",
+          "",
+          "99302069",
+          "3380",
+          "Inactive",
+          "YP_016573",
+          "",
+          "",
+          "",
+          "A screen for compounds that inhibit the CapD enzyme of Bacillus anthracis",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "493162",
+          "",
+          "99302069",
+          "3380",
+          "Inactive",
+          "AAB59829",
+          "",
+          "",
+          "",
+          "A screen for compounds that inhibit processive DNA synthesis of vaccinia virus",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "539464",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "54",
+          "Solubility",
+          "Solubility of the compound in 0.1 M phosphate buffer at 600 uM at pH 7.4 after 24 hrs by LC/MS/MS analysis",
+          "Confirmatory",
+          "21055935",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "540209",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Volume of distribution at steady state in human after iv administration",
+          "Other",
+          "18426954",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "540210",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Clearance in human after iv administration",
+          "Other",
+          "18426954",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "540211",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Fraction unbound in human after iv administration",
+          "Other",
+          "18426954",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "540212",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Mean residence time in human after iv administration",
+          "Other",
+          "18426954",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "540213",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Half life in human after iv administration",
+          "Other",
+          "18426954",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "588211",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Literature-mined compound from Fourches et al multi-species drug-induced liver injury (DILI) dataset, effect in humans",
+          "Other",
+          "20014752",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "588212",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Literature-mined compound from Fourches et al multi-species drug-induced liver injury (DILI) dataset, effect in rodents",
+          "Other",
+          "20014752",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "588213",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Literature-mined compound from Fourches et al multi-species drug-induced liver injury (DILI) dataset, effect in non-rodents",
+          "Other",
+          "20014752",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "624647",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "190",
+          "Ki",
+          "Inhibition of AZT glucuronidation by human UGT enzymes from liver microsomes",
+          "Confirmatory",
+          "15781124",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "672795",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Displacement of [3H]flumazenil from central benzodiazepine receptor in rat cerebral cortex membranes at 10 uM after 90 mins by competitive binding assay",
+          "Other",
+          "22489952",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "701021",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "",
+          "",
+          "0.00517",
+          "Ki",
+          "Displacement of [3H]flumazenil from central benzodiazepine receptor in bovine cortical membrane after 90 mins by beta liquid scintillation counting",
+          "Confirmatory",
+          "21751815",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "701022",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "",
+          "",
+          "0.0065",
+          "Ki",
+          "Displacement of [3H]flumazenil from central benzodiazepine receptor in human cortical membrane after 90 mins by beta liquid scintillation counting",
+          "Confirmatory",
+          "21751815",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "701023",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Ratio of Ki for central benzodiazepine receptor in bovine cortical membrane to Ki for central benzodiazepine receptor in bovine cortical membrane in presence of 50 uM GABA",
+          "Other",
+          "21751815",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "701024",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Ratio of Ki for central benzodiazepine receptor in human cortical membrane to Ki for central benzodiazepine receptor in human cortical membrane in presence of 50 uM GABA",
+          "Other",
+          "21751815",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "701026",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Agonist activity at central benzodiazepine receptor in Sprague-Dawley rat cerebrocortical synaptoneurosomes assessed as increase in GABA-induced [36]chloride ion flow after 10 seconds by beta liquid scintillation counting",
+          "Other",
+          "21751815",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1097336",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug level in Homo sapiens (human) whole blood assessed as retention time by UPLC-TOF-MS analysis",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1150161",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Sedative activity in mouse",
+          "Other",
+          "926122",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1150162",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Muscle relaxant activity in mouse",
+          "Other",
+          "926122",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1150163",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Taming activity in mouse assessed as suppression of electrical current-induced aggressive behavior by foot-shock test",
+          "Other",
+          "926122",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1150164",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Anticonvulsion activity in mouse assessed as protection against pentylenetetrazole-induced convulsion",
+          "Other",
+          "926122",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1150165",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Muscle relaxant activity in cat suspended by scruff of neck assessed as relaxation of body and hind legs",
+          "Other",
+          "926122",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1159387",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "ASTRAZENECA: Octan-1-ol/water (pH7.4) distribution coefficent measured  by a shake flask method described in J. Biomol. Screen. 2011, 16, 348-355. Experimental range -1.5 to 4.5",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1159396",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "ASTRAZENECA: Intrinsic clearance measured in human hepatocytes following incubation at 37C. Experimental range <3 to >150 microL/min/1E6 cells. Rapid Commun. Mass Spectrom. 2010, 24, 1730-1736.",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1259251",
+          "",
+          "136949637",
+          "3380",
+          "Inactive",
+          "",
+          "",
+          "",
+          "",
+          "AlphaScreen-based biochemical high throughput primary assay to identify inhibitors of Unc-51 Like Autophagy Activating Kinase 1 (ULK1).",
+          "Screening",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1259407",
+          "",
+          "363903237",
+          "3380",
+          "Active",
+          "",
+          "",
+          "",
+          "",
+          "CCRIS mutagenicity studies",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1301529",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "",
+          "",
+          "0.0052",
+          "Ki",
+          "Displacement of [3H]-flumazenil from central-type benzodiazepine receptor in bovine cortical membrane after 90 mins by liquid-phase scintillation beta-counting method",
+          "Confirmatory",
+          "26982523",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1301531",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Selectivity ratio, ratio of Ki for central-type benzodiazepine receptor in bovine cortical membrane to Ki for central-type benzodiazepine receptor in bovine cortical membrane in presence of 50 uM of GABA",
+          "Other",
+          "26982523",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1301534",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "",
+          "",
+          "0.0064",
+          "Ki",
+          "Displacement of [3H]-flumazenil from central-type benzodiazepine receptor in human cortical membrane after 90 mins by liquid-phase scintillation beta-counting method",
+          "Confirmatory",
+          "26982523",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1301535",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Selectivity ratio, ratio of Ki for central-type benzodiazepine receptor in human cortical membrane to Ki for central-type benzodiazepine receptor in human cortical membrane in presence of 50 uM of GABA",
+          "Other",
+          "26982523",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1301538",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Partial inverse agonist activity at central-type benzodiazepine receptor in Sprague-Dawley rat cerebrocortical synaptoneurosomes assessed as decrease in 36Cl- flow after 10 secs by liquid-phase scintillation beta-counting method",
+          "Other",
+          "26982523",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1346496",
+          "",
+          "178101010",
+          "3380",
+          "Active",
+          "NP_000799",
+          "2556",
+          "",
+          "",
+          "Human GABAA receptor alpha3 subunit (GABAA receptors)",
+          "Other",
+          "8632757",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1346496",
+          "",
+          "178101176",
+          "3380",
+          "Active",
+          "NP_000799",
+          "2556",
+          "",
+          "",
+          "Human GABAA receptor alpha3 subunit (GABAA receptors)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1346504",
+          "",
+          "178101010",
+          "3380",
+          "Active",
+          "NP_001107647",
+          "2555",
+          "",
+          "",
+          "Human GABAA receptor alpha2 subunit (GABAA receptors)",
+          "Other",
+          "8632757",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1346504",
+          "",
+          "178101176",
+          "3380",
+          "Active",
+          "NP_001107647",
+          "2555",
+          "",
+          "",
+          "Human GABAA receptor alpha2 subunit (GABAA receptors)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1346513",
+          "",
+          "178101010",
+          "3380",
+          "Active",
+          "NP_001158509",
+          "2558",
+          "",
+          "",
+          "Human GABAA receptor alpha5 subunit (GABAA receptors)",
+          "Other",
+          "8632757",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1346513",
+          "",
+          "178101176",
+          "3380",
+          "Active",
+          "NP_001158509",
+          "2558",
+          "",
+          "",
+          "Human GABAA receptor alpha5 subunit (GABAA receptors)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1346520",
+          "",
+          "178101010",
+          "3380",
+          "Active",
+          "NP_001121120",
+          "",
+          "",
+          "",
+          "Human GABAA receptor alpha1 subunit (GABAA receptors)",
+          "Other",
+          "8632757",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1346520",
+          "",
+          "178101176",
+          "3380",
+          "Active",
+          "NP_001121120",
+          "",
+          "",
+          "",
+          "Human GABAA receptor alpha1 subunit (GABAA receptors)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1671498",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "19.9526",
+          "IC50",
+          "Antiviral activity determined as inhibition of SARS-CoV-2 induced cytotoxicity of VERO-6 cells at 10 uM after 48 hours exposure to 0.01 MOI SARS CoV-2 virus by high content imaging",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1671498",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "",
+          "",
+          "20",
+          "IC50",
+          "Antiviral activity determined as inhibition of SARS-CoV-2 induced cytotoxicity of VERO-6 cells at 10 uM after 48 hours exposure to 0.01 MOI SARS CoV-2 virus by high content imaging",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1849525",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "",
+          "",
+          "0.00511",
+          "Ki",
+          "Binding affinity to CBR (unknown origin)",
+          "Confirmatory",
+          "33081988",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1889906",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P14867",
+          "2554",
+          "0.0022",
+          "Ki",
+          "Displacement of [3H]flunitrazepam from human recombinant alpha1beta2gamma2 GABAA receptor expressed in HEK cell membrane by competitive radioligand binding assay",
+          "Confirmatory",
+          "35218882",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1889906",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P18507",
+          "2566",
+          "0.0022",
+          "Ki",
+          "Displacement of [3H]flunitrazepam from human recombinant alpha1beta2gamma2 GABAA receptor expressed in HEK cell membrane by competitive radioligand binding assay",
+          "Confirmatory",
+          "35218882",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1889906",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P47870",
+          "2561",
+          "0.0022",
+          "Ki",
+          "Displacement of [3H]flunitrazepam from human recombinant alpha1beta2gamma2 GABAA receptor expressed in HEK cell membrane by competitive radioligand binding assay",
+          "Confirmatory",
+          "35218882",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1889907",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P18507",
+          "2566",
+          "0.0025",
+          "Ki",
+          "Displacement of [3H]flunitrazepam from human recombinant alpha2beta2gamma2 GABAA receptor expressed in HEK cell membrane by competitive radioligand binding assay",
+          "Confirmatory",
+          "35218882",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1889907",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P47869",
+          "2555",
+          "0.0025",
+          "Ki",
+          "Displacement of [3H]flunitrazepam from human recombinant alpha2beta2gamma2 GABAA receptor expressed in HEK cell membrane by competitive radioligand binding assay",
+          "Confirmatory",
+          "35218882",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1889907",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P47870",
+          "2561",
+          "0.0025",
+          "Ki",
+          "Displacement of [3H]flunitrazepam from human recombinant alpha2beta2gamma2 GABAA receptor expressed in HEK cell membrane by competitive radioligand binding assay",
+          "Confirmatory",
+          "35218882",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1889908",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P18507",
+          "2566",
+          "0.0045",
+          "Ki",
+          "Displacement of [3H]flunitrazepam from human recombinant alpha3beta2gamma2 GABAA receptor expressed in HEK cell membrane by competitive radioligand binding assay",
+          "Confirmatory",
+          "35218882",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1889908",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P34903",
+          "2556",
+          "0.0045",
+          "Ki",
+          "Displacement of [3H]flunitrazepam from human recombinant alpha3beta2gamma2 GABAA receptor expressed in HEK cell membrane by competitive radioligand binding assay",
+          "Confirmatory",
+          "35218882",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1889908",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P47870",
+          "2561",
+          "0.0045",
+          "Ki",
+          "Displacement of [3H]flunitrazepam from human recombinant alpha3beta2gamma2 GABAA receptor expressed in HEK cell membrane by competitive radioligand binding assay",
+          "Confirmatory",
+          "35218882",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1889909",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P18507",
+          "2566",
+          "0.0021",
+          "Ki",
+          "Displacement of [3H]flunitrazepam from human recombinant alpha5beta2gamma2 GABAA receptor expressed in HEK cell membrane by competitive radioligand binding assay",
+          "Confirmatory",
+          "35218882",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1889909",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P31644",
+          "2558",
+          "0.0021",
+          "Ki",
+          "Displacement of [3H]flunitrazepam from human recombinant alpha5beta2gamma2 GABAA receptor expressed in HEK cell membrane by competitive radioligand binding assay",
+          "Confirmatory",
+          "35218882",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1889909",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P47870",
+          "2561",
+          "0.0021",
+          "Ki",
+          "Displacement of [3H]flunitrazepam from human recombinant alpha5beta2gamma2 GABAA receptor expressed in HEK cell membrane by competitive radioligand binding assay",
+          "Confirmatory",
+          "35218882",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961681",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P30542",
+          "134",
+          "30",
+          "AC50",
+          "Binding affinity towards human ADORA1 in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961683",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P29274",
+          "135",
+          "30",
+          "AC50",
+          "Binding affinity towards human ADORA2A in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961684",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P0DMS8",
+          "140",
+          "30",
+          "AC50",
+          "Binding affinity towards human ADORA3 in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961686",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P35348",
+          "148",
+          "30",
+          "AC50",
+          "Agonist activity at human ADRA1A in an in vitro cell-based assay (NIBR assay) measured by fluorescent imaging plate reader",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961689",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P35348",
+          "148",
+          "10",
+          "AC50",
+          "Binding affinity towards human ADRA1A in an in vitro assay with cellular components (NIBR assay) measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961691",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P08913",
+          "150",
+          "10",
+          "AC50",
+          "Agonist activity at human ADRA2A in an in vitro cell-based assay measured by fluorescent imaging plate reader",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961692",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P08913",
+          "150",
+          "10",
+          "AC50",
+          "Antagonist activity at human ADRA2A in an in vitro cell-based assay measured by fluorescent imaging plate reader",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961694",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P18089",
+          "151",
+          "10",
+          "AC50",
+          "Binding affinity towards human ADRA2B in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961695",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P18825",
+          "152",
+          "10",
+          "AC50",
+          "Compound was evaluated for inhibition of human ADRA2C in an in vitro assay with cellular components measured by membrane filtration",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961697",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P08588",
+          "153",
+          "10",
+          "AC50",
+          "Compound was evaluated for inhibition of human ADRB1 in an in vitro assay measured by radioactivity method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961699",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P07550",
+          "154",
+          "10",
+          "AC50",
+          "Binding affinity towards human ADRB2 in an in vitro assay with cellular components measured by radioactivity method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961700",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P13945",
+          "155",
+          "30",
+          "AC50",
+          "Binding affinity towards human ADRB3 in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961701",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P30556",
+          "185",
+          "30",
+          "AC50",
+          "Binding affinity towards human AGTR1 in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961705",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P15207",
+          "24208",
+          "30",
+          "AC50",
+          "Binding affinity towards rat Ar in an in vitro cell free assay measured by fluorescence polarization method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961707",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P37288",
+          "552",
+          "10",
+          "AC50",
+          "Binding affinity towards human AVPR1A in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961708",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P30518",
+          "554",
+          "30",
+          "AC50",
+          "Binding affinity towards human AVPR2 in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961709",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P46663",
+          "623",
+          "30",
+          "AC50",
+          "Binding affinity towards human BDKRB1 in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961710",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P30411",
+          "624",
+          "30",
+          "AC50",
+          "Binding affinity towards human BDKRB2 in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961711",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "Q02294",
+          "257648",
+          "10",
+          "AC50",
+          "Compound was evaluated for inhibition of rat Cacna1b in an in vitro assay with cellular components measured by membrane filtration",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961712",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P22002",
+          "24239",
+          "10",
+          "AC50",
+          "Compound was evaluated for inhibition of rat Cacna1c in an in vitro assay with cellular components measured by membrane filtration",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961714",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P32238",
+          "886",
+          "30",
+          "AC50",
+          "Binding affinity towards human CCKAR in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961715",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P32239",
+          "887",
+          "51.6999",
+          "AC50",
+          "Binding affinity towards human CCKBR in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961720",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P11229",
+          "1128",
+          "10",
+          "AC50",
+          "Compound was evaluated for inhibition of human CHRM1 in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961721",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P08172",
+          "1129",
+          "10",
+          "AC50",
+          "Agonist activity at human CHRM2 in an in vitro cell-based assay measured by fluorescent imaging plate reader",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961722",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P08172",
+          "1129",
+          "10",
+          "AC50",
+          "Antagonist activity at human CHRM2 in an in vitro cell-based assay measured by fluorescent imaging plate reader",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961724",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P20309",
+          "1131",
+          "30",
+          "AC50",
+          "Binding affinity towards human CHRM3 in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961727",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P43681",
+          "1137",
+          "10",
+          "AC50",
+          "Binding affinity towards human CHRNA4 in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961728",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P21554",
+          "1268",
+          "30",
+          "AC50",
+          "Agonist activity at human CNR1 in an in vitro cell-based assay measured by fluorescent imaging plate reader",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961729",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P21554",
+          "1268",
+          "30",
+          "AC50",
+          "Antagonist activity at human CNR1 in an in vitro cell-based assay measured by fluorescent imaging plate reader",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961730",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P21554",
+          "1268",
+          "10",
+          "AC50",
+          "Binding affinity towards human CNR1 in an in vitro assay with cellular components measured by membrane filtration",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961732",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P34998",
+          "1394",
+          "30",
+          "AC50",
+          "Binding affinity towards human CRHR1 in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961733",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "Q13324",
+          "1395",
+          "30",
+          "AC50",
+          "Binding affinity towards human CRHR2 in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961734",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P21728",
+          "1812",
+          "10",
+          "AC50",
+          "Agonist activity at human DRD1 in an in vitro cell-based assay measured by time-resolved fluorescence resonance energy transfer method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961738",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P14416",
+          "1813",
+          "10",
+          "AC50",
+          "Binding affinity towards human DRD2 in an in vitro assay with cellular components measured by membrane filtration, scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961740",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P21917",
+          "1815",
+          "10",
+          "AC50",
+          "Binding affinity towards human DRD4 in an in vitro assay with cellular components measured by membrane filtration",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961742",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P25101",
+          "1909",
+          "30",
+          "AC50",
+          "Binding affinity towards human EDNRA in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961743",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P24530",
+          "1910",
+          "30",
+          "AC50",
+          "Binding affinity towards human EDNRB in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961748",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P03372",
+          "2099",
+          "30",
+          "AC50",
+          "Binding affinity towards human ESR1 in an in vitro cell free assay (NIBR assay) measured by fluorescence polarization method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961750",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "Q92731",
+          "2100",
+          "30",
+          "AC50",
+          "Binding affinity towards human ESR2 in an in vitro cell free assay measured by fluorescence polarization method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961755",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P62813",
+          "29705",
+          "10",
+          "AC50",
+          "Binding affinity towards rat Gabra1 in an in vitro assay with cellular components measured by membrane filtration",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961758",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P62813",
+          "29705",
+          "0.0055",
+          "AC50",
+          "Compound was evaluated for inhibition of rat Gabra1 in an in vitro assay with cellular components measured by membrane filtration",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961759",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P47871",
+          "2642",
+          "30",
+          "AC50",
+          "Binding affinity towards human GCGR in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961760",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "Q92847",
+          "2693",
+          "29.0998",
+          "AC50",
+          "Binding affinity towards human GHSR in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961761",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P48546",
+          "2696",
+          "30",
+          "AC50",
+          "Binding affinity towards human GIPR in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961762",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P35439",
+          "24408",
+          "10",
+          "AC50",
+          "Binding affinity towards rat Grin1 in an in vitro assay with cellular components measured by membrane filtration",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961766",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P35367",
+          "3269",
+          "10",
+          "AC50",
+          "Binding affinity towards human HRH1 in an in vitro assay measured by filtration",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961767",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P25021",
+          "3274",
+          "10",
+          "AC50",
+          "Agonist activity at human HRH2 in an in vitro cell-based assay measured by time-resolved fluorescence resonance energy transfer method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961768",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P25021",
+          "3274",
+          "10",
+          "AC50",
+          "Binding affinity towards human HRH2 in an in vitro assay with cellular components measured by membrane filtration",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961770",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P08908",
+          "3350",
+          "10",
+          "AC50",
+          "Agonist activity at human HTR1A in an in vitro cell-based assay measured by fluorescent imaging plate reader",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961771",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P08908",
+          "3350",
+          "10",
+          "AC50",
+          "Antagonist activity at human HTR1A in an in vitro cell-based assay measured by fluorescent imaging plate reader",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961775",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P28223",
+          "3356",
+          "10",
+          "AC50",
+          "Binding affinity towards human HTR2A in an in vitro assay with cellular components measured by membrane filtration",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961776",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P41595",
+          "3357",
+          "10",
+          "AC50",
+          "Agonist activity at human HTR2B in an in vitro cell-based assay (NIBR assay) measured by fluorescent imaging plate reader",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961778",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P41595",
+          "3357",
+          "10",
+          "AC50",
+          "Antagonist activity at human HTR2B in an in vitro cell-based assay measured by fluorescent imaging plate reader",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961779",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P41595",
+          "3357",
+          "10",
+          "AC50",
+          "Binding affinity towards human HTR2B in an in vitro assay with cellular components measured by membrane filtration",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961780",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P28335",
+          "3358",
+          "30",
+          "AC50",
+          "Binding affinity towards human HTR2C in an in vitro assay with cellular components measured by radioactivity method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961781",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P46098",
+          "3359",
+          "10",
+          "AC50",
+          "Compound was evaluated for inhibition of human HTR3A in an in vitro assay with cellular components measured by membrane filtration, radioactivity method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961785",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "Q12809",
+          "3757",
+          "30",
+          "AC50",
+          "Compound was evaluated for inhibition of human KCNH2 in an in vitro assay with cellular components measured by membrane filtration, radioactivity method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961788",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P41968",
+          "4159",
+          "18.5999",
+          "AC50",
+          "Binding affinity towards human MC3R in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961789",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P32245",
+          "4160",
+          "30",
+          "AC50",
+          "Binding affinity towards human MC4R in an in vitro assay with cellular components measured by scintillation proximity assay in vitro assay with cellular components",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961790",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "O43193",
+          "2862",
+          "10",
+          "AC50",
+          "Binding affinity towards human MLNR in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961791",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P25929",
+          "4886",
+          "30",
+          "AC50",
+          "Binding affinity towards human NPY1R in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961792",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P49146",
+          "4887",
+          "30",
+          "AC50",
+          "Binding affinity towards human NPY2R in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961807",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P04150",
+          "2908",
+          "30",
+          "AC50",
+          "Binding affinity towards human NR3C1 in an in vitro cell free assay measured by filtration, radioactivity method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961808",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P30989",
+          "4923",
+          "30",
+          "AC50",
+          "Binding affinity towards human NTSR1 in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961809",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P41143",
+          "4985",
+          "10",
+          "AC50",
+          "Binding affinity towards human OPRD1 in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961810",
+          "",
+          "103174540",
+          "3380",
+          "Active",
+          "P41145",
+          "4986",
+          "6.387",
+          "AC50",
+          "Binding affinity towards human OPRK1 in an in vitro assay with cellular components measured by membrane filtration, scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961815",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "Q08499",
+          "5144",
+          "30",
+          "AC50",
+          "Compound was evaluated for inhibition of human PDE4D in an in vitro cell free assay measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961819",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P06401",
+          "5241",
+          "10",
+          "AC50",
+          "Binding affinity towards human PGR in an in vitro cell free assay measured by fluorescence polarization method in vitro cell free assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961825",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "Q63921",
+          "24693",
+          "30",
+          "AC50",
+          "Compound was evaluated for inhibition of rat Ptgs1 in an in vitro cell free assay measured by fluorescence spectroscopy",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961827",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P35354",
+          "5743",
+          "30",
+          "AC50",
+          "Compound was evaluated for inhibition of human PTGS2 in an in vitro cell free assay measured by fluorescence spectroscopy",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961837",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "Q99808",
+          "2030",
+          "30",
+          "AC50",
+          "Binding affinity towards human SLC29A1 in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961841",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P25103",
+          "6869",
+          "10",
+          "AC50",
+          "Binding affinity towards human TACR1 in an in vitro assay with cellular components measured by membrane filtration",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961846",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P21731",
+          "6915",
+          "30",
+          "AC50",
+          "Binding affinity towards human TBXA2R in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961847",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "Q01959",
+          "6531",
+          "10",
+          "AC50",
+          "Binding affinity towards human SLC6A3 in an in vitro assay with cellular components measured by scintillation counting",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961848",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P23975",
+          "6530",
+          "10",
+          "AC50",
+          "Binding affinity towards human SLC6A2 in an in vitro assay with cellular components measured by scintillation counting",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961849",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P31645",
+          "6532",
+          "10",
+          "AC50",
+          "Binding affinity towards human SLC6A4 in an in vitro assay with cellular components measured by scintillation counting",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961850",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P08913",
+          "150",
+          "10",
+          "AC50",
+          "Binding affinity towards human ADRA2A in an in vitro assay with cellular components measured by scintillation counting",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961851",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P35372",
+          "4988",
+          "10",
+          "AC50",
+          "Binding affinity towards human OPRM1 in an in vitro assay with cellular components measured by scintillation counting",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961852",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P21397",
+          "4128",
+          "10",
+          "AC50",
+          "Compound was evaluated for inhibition of human MAOA in an in vitro cell free assay measured by fluorescence spectroscopy",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961853",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P08908",
+          "3350",
+          "10",
+          "AC50",
+          "Binding affinity towards human HTR1A in an in vitro assay with cellular components measured by scintillation counting",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961855",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "Q14432",
+          "5139",
+          "30",
+          "AC50",
+          "Compound was evaluated for inhibition of human PDE3A in an in vitro cell free assay measured by time-resolved fluorescence resonance energy transfer method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961856",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P35462",
+          "1814",
+          "30",
+          "AC50",
+          "Binding affinity towards human DRD3 in an in vitro assay with cellular components measured by scintillation counting",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961857",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P08172",
+          "1129",
+          "10",
+          "AC50",
+          "Binding affinity towards human CHRM2 in an in vitro assay with cellular components measured by scintillation counting",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961858",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P35348",
+          "148",
+          "30",
+          "AC50",
+          "Antagonist activity at human ADRA1A in an in vitro cell-based assay measured by fluorescence spectroscopy",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961859",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P21728",
+          "1812",
+          "10",
+          "AC50",
+          "Binding affinity towards human DRD1 in an in vitro assay with cellular components (NIBR assay) measured by scintillation counting",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961868",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "P35348",
+          "148",
+          "10",
+          "AC50",
+          "Binding affinity towards human ADRA1A in an in vitro assay with cellular components (NIBR assay) measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961878",
+          "",
+          "103174540",
+          "3380",
+          "Unspecified",
+          "Q9Y5N1",
+          "11255",
+          "10",
+          "AC50",
+          "Binding affinity towards human HRH3 in an in vitro assay with cellular components measured by scintillation counting",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      }
+    ]
+  }
+}

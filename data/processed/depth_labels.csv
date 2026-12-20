@@ -1,0 +1,100 @@
+compound,set_id,effective_time,brand_name,generic_name,manufacturer_name,route,has_drug_interactions_section,has_boxed_warning,raw_path
+alprazolam,02840ea6-e4a0-96a0-e063-6394a90a19ae,20250103,Alprazolam,ALPRAZOLAM,"NuCare Pharmaceuticals,Inc.",ORAL,True,True,data/raw/depth/openfda/label-alprazolam-41dccc6299c8604e.json
+alprazolam,0cf8b567-201b-44fa-8fd3-c74023aff44f,20260728,Alprazolam,ALPRAZOLAM,"Clinical Solutions Wholesale, LLC",ORAL,True,True,data/raw/depth/openfda/label-alprazolam-41dccc6299c8604e.json
+alprazolam,0dce8232-0b0e-4f81-af95-36e6febdb550,20260519,Alprazolam,ALPRAZOLAM,Bryant Ranch Prepack,ORAL,True,True,data/raw/depth/openfda/label-alprazolam-41dccc6299c8604e.json
+alprazolam,0e2644fa-8334-4209-a63d-2466b5ab55b4,20260413,Alprazolam,ALPRAZOLAM,Bryant Ranch Prepack,ORAL,True,True,data/raw/depth/openfda/label-alprazolam-41dccc6299c8604e.json
+alprazolam,0ffcdbab-17e4-4395-8155-5b6ad00be6c2,20261110,Alprazolam,ALPRAZOLAM,"PD-Rx Pharmaceuticals, Inc.",ORAL,True,True,data/raw/depth/openfda/label-alprazolam-41dccc6299c8604e.json
+alprazolam,10de2b3b-3b3f-4a5a-a9e7-a8401f53b8cc,20230804,Alprazolam,ALPRAZOLAM,Proficient Rx LP,ORAL,True,True,data/raw/depth/openfda/label-alprazolam-41dccc6299c8604e.json
+alprazolam,1338d1c9-7c75-42ed-95f3-9eb1b6fc51d3,20250211,Alprazolam XR,ALPRAZOLAM,Mylan Pharmaceuticals Inc.,ORAL,True,True,data/raw/depth/openfda/label-alprazolam-41dccc6299c8604e.json
+alprazolam,13930c94-d83a-414f-be35-b1fef35f738d,20250115,Alprazolam,ALPRAZOLAM,Mylan Pharmaceuticals Inc.,ORAL,True,True,data/raw/depth/openfda/label-alprazolam-41dccc6299c8604e.json
+alprazolam,14960c0c-555f-acc1-e063-6394a90a232a,20240326,Alprazolam,ALPRAZOLAM,Medsource Pharmaceuticals,ORAL,True,True,data/raw/depth/openfda/label-alprazolam-41dccc6299c8604e.json
+alprazolam,25174ee5-a86e-ab97-e063-6394a90acd87,20251226,Alprazolam,ALPRAZOLAM,"Northwind Health Company, LLC",ORAL,True,True,data/raw/depth/openfda/label-alprazolam-41dccc6299c8604e.json
+clonazepam,00f323c0-e007-40df-ae7f-e6b3c7ba0aa8,20260316,Clonazepam,CLONAZEPAM,REMEDYREPACK INC.,ORAL,True,True,data/raw/depth/openfda/label-clonazepam-b3b04076e1cf982c.json
+clonazepam,017534e6-49ff-45f3-b88f-2f34cf0cf8fd,20260102,Clonazepam,CLONAZEPAM,Northstar Rx LLC,ORAL,True,True,data/raw/depth/openfda/label-clonazepam-b3b04076e1cf982c.json
+clonazepam,04db0fbe-7fa3-28af-e063-6294a90abbe6,20240607,Clonazepam,CLONAZEPAM,"Advanced Rx Pharmacy of Tennessee, LLC",ORAL,True,True,data/raw/depth/openfda/label-clonazepam-b3b04076e1cf982c.json
+clonazepam,04db8e8c-38f9-0c4a-e063-6394a90a93f0,20241231,Clonazepam,CLONAZEPAM,"Advanced Rx of Tennessee, LLC",ORAL,True,True,data/raw/depth/openfda/label-clonazepam-b3b04076e1cf982c.json
+clonazepam,08d0a109-3307-47b5-8ff2-c0ad83e66f08,20261027,Clonazepam,CLONAZEPAM,"PD-Rx Pharmaceuticals, Inc.",ORAL,True,True,data/raw/depth/openfda/label-clonazepam-b3b04076e1cf982c.json
+clonazepam,095a80b0-09f9-4bd1-b377-5212d7c966ba,20260203,Clonazepam,CLONAZEPAM,REMEDYREPACK INC.,ORAL,True,True,data/raw/depth/openfda/label-clonazepam-b3b04076e1cf982c.json
+clonazepam,154806ed-91af-fc7f-e063-6294a90ae0f4,20240404,Clonazepam,CLONAZEPAM,"Aphena Pharma Solutions - Tennessee, LLC",ORAL,True,True,data/raw/depth/openfda/label-clonazepam-b3b04076e1cf982c.json
+clonazepam,19475112-60da-4d53-b330-70afe28ebaf3,20260716,Clonazepam,CLONAZEPAM,Bryant Ranch Prepack,ORAL,True,True,data/raw/depth/openfda/label-clonazepam-b3b04076e1cf982c.json
+clonazepam,19b1fe7b-8f7b-03b7-e063-6394a90a9ba5,20240530,Clonazepam,CLONAZEPAM,"NuCare Pharmaceuticals,Inc.",ORAL,True,True,data/raw/depth/openfda/label-clonazepam-b3b04076e1cf982c.json
+clonazepam,19fc756c-72fe-4504-beaa-4fa2235af18c,20260527,clonazepam,CLONAZEPAM,Advagen Pharma Ltd,ORAL,False,True,data/raw/depth/openfda/label-clonazepam-b3b04076e1cf982c.json
+diazepam,01f04ee4-fff9-499a-8213-984e16368084,20251027,Diazepam,DIAZEPAM,A-S Medication Solutions,ORAL,True,True,data/raw/depth/openfda/label-diazepam-b23d9fa73fd4297c.json
+diazepam,04cc10ad-7d5c-434e-9b29-85b14071492b,20240404,Diazepam,DIAZEPAM,Bryant Ranch Prepack,ORAL,False,True,data/raw/depth/openfda/label-diazepam-b23d9fa73fd4297c.json
+diazepam,078bbb41-7e3a-48db-87f0-ec6a6ec0194e,20240403,Diazepam,DIAZEPAM,Bryant Ranch Prepack,ORAL,False,True,data/raw/depth/openfda/label-diazepam-b23d9fa73fd4297c.json
+diazepam,1632f040-3b2c-43da-a42f-f2baf5ec778a,20240429,Diazepam,DIAZEPAM,Alembic Pharmaceuticals Limited,INTRAMUSCULAR|INTRAVENOUS,True,True,data/raw/depth/openfda/label-diazepam-b23d9fa73fd4297c.json
+diazepam,167ee280-be68-4a28-a7d8-de41df14bc48,20251110,Diazepam,DIAZEPAM ORAL,"Chartwell Governmental & Specialty RX, LLC.",ORAL,False,True,data/raw/depth/openfda/label-diazepam-b23d9fa73fd4297c.json
+diazepam,181cc7ac-5129-2200-e063-6394a90afd3a,20260120,Diazepam,DIAZEPAM,Direct_Rx,ORAL,False,True,data/raw/depth/openfda/label-diazepam-b23d9fa73fd4297c.json
+diazepam,19d0e3e5-f081-4574-9f0a-e7e97a88c7a9,20250908,Diazepam,DIAZEPAM,Natco Pharma USA LLC,INTRAMUSCULAR|INTRAVENOUS,True,True,data/raw/depth/openfda/label-diazepam-b23d9fa73fd4297c.json
+diazepam,1a8bcc90-68fa-474d-832c-0df01e825f39,20260603,Valtoco,DIAZEPAM,"Neurelis, Inc",NASAL,True,True,data/raw/depth/openfda/label-diazepam-b23d9fa73fd4297c.json
+diazepam,1aaf9375-ae3d-4fed-9cd1-24102e00be1a,20261001,Diazepam Intensol,DIAZEPAM INTENSOL,Hikma Pharmaceuticals USA Inc.,ORAL,True,True,data/raw/depth/openfda/label-diazepam-b23d9fa73fd4297c.json
+diazepam,1ad84940-40f7-457a-8ffa-53e1a7bfee16,20261112,Diazepam,DIAZEPAM,"PD-Rx Pharmaceuticals, Inc.",ORAL,False,True,data/raw/depth/openfda/label-diazepam-b23d9fa73fd4297c.json
+estazolam,2f349a44-6d04-01d1-c8b7-12254aead77d,20240205,Estazolam,ESTAZOLAM,Dr. Reddy's Labratories Inc.,ORAL,True,True,data/raw/depth/openfda/label-estazolam-1a14c97df27ec1ed.json
+estazolam,a1e3b4bf-22e9-430a-a768-4d86ae886c9e,20240630,Estazolam,ESTAZOLAM,"Actavis Pharma, Inc.",ORAL,False,True,data/raw/depth/openfda/label-estazolam-1a14c97df27ec1ed.json
+estazolam,e1c77eb1-9cba-4e89-a03f-9fb797add4f0,20221111,Estazolam,ESTAZOLAM,Novitium Pharma LLC,ORAL,True,True,data/raw/depth/openfda/label-estazolam-1a14c97df27ec1ed.json
+flurazepam,8f476891-1346-4e8c-ac1b-f8cbdc64f5a1,20241028,Flurazepam Hydrochloride,FLURAZEPAM HYDROCHLORIDE,"Chartwell RX, LLC",ORAL,True,True,data/raw/depth/openfda/label-flurazepam-7a10747da48d7ab2.json
+fluvoxamine,0a6836ab-bd0e-410b-82af-07720e386532,20251104,Fluvoxamine Maleate,FLUVOXAMINE MALEATE,Ajanta Pharma USA Inc.,ORAL,True,True,data/raw/depth/openfda/label-fluvoxamine-2f13233d93737f51.json
+fluvoxamine,0b107225-ed5a-4461-9184-f3f2bad1892f,20260619,Fluvoxamine Maleate,FLUVOXAMINE MALEATE,American Health Packaging,ORAL,True,True,data/raw/depth/openfda/label-fluvoxamine-2f13233d93737f51.json
+fluvoxamine,191912e6-b3c8-be1a-e063-6394a90a8dd4,20250305,Fluvoxamine maleate,FLUVOXAMINE MALEATE,Bionpharma Inc.,ORAL,True,True,data/raw/depth/openfda/label-fluvoxamine-2f13233d93737f51.json
+fluvoxamine,1f172569-9110-44df-acc5-0367e37ed784,20260722,Fluvoxamine maleate extended-release,FLUVOXAMINE MALEATE EXTENDED-RELEASE,Zydus Lifesciences Limited,ORAL,False,False,data/raw/depth/openfda/label-fluvoxamine-2f13233d93737f51.json
+fluvoxamine,2df4f9cf-5803-d8ea-e063-6394a90ad855,20250212,Fluvoxamine maleate,FLUVOXAMINE MALEATE,Bionpharma Inc.,ORAL,True,True,data/raw/depth/openfda/label-fluvoxamine-2f13233d93737f51.json
+fluvoxamine,35b377d9-5b7a-4d8e-b6c1-4291d02f5dae,20251021,Fluvoxamine maleate,FLUVOXAMINE MALEATE,A-S Medication Solutions,ORAL,True,True,data/raw/depth/openfda/label-fluvoxamine-2f13233d93737f51.json
+fluvoxamine,4239fc32-e5cb-4393-b90c-742db42b5d07,20261215,Fluvoxamine Maleate,FLUVOXAMINE MALEATE,Bryant Ranch Prepack,ORAL,True,True,data/raw/depth/openfda/label-fluvoxamine-2f13233d93737f51.json
+fluvoxamine,4527a684-51c0-1858-e063-6394a90a2631,20251204,Fluvoxamine Maleate,FLUVOXAMINE MALEATE,AvKARE,ORAL,True,True,data/raw/depth/openfda/label-fluvoxamine-2f13233d93737f51.json
+fluvoxamine,47daea9e-545d-4a67-b2b2-d12c3c98734b,20261215,Fluvoxamine Maleate,FLUVOXAMINE MALEATE,Bryant Ranch Prepack,ORAL,True,True,data/raw/depth/openfda/label-fluvoxamine-2f13233d93737f51.json
+fluvoxamine,49601858-df61-4522-ac99-0d2892f92e11,20260511,Fluvoxamine Maleate,FLUVOXAMINE MALEATE,"Upsher-Smith Laboratories, LLC",ORAL,True,True,data/raw/depth/openfda/label-fluvoxamine-2f13233d93737f51.json
+lorazepam,00960fbd-a5da-408b-9867-62982f20906f,20261123,Lorazepam,LORAZEPAM,"Preferred Pharmaceuticals, Inc.",ORAL,True,True,data/raw/depth/openfda/label-lorazepam-6a5a022a96b154fb.json
+lorazepam,0418ad09-3069-4381-9a8f-e41b234fdac6,20260226,LORAZEPAM,LORAZEPAM,"PD-Rx Pharmaceuticals, Inc.",ORAL,True,True,data/raw/depth/openfda/label-lorazepam-6a5a022a96b154fb.json
+lorazepam,0681c8db-ff09-4258-a5e0-76a26b0ea0af,20261016,Lorazepam,LORAZEPAM,"PD-Rx Pharmaceuticals, Inc.",ORAL,True,True,data/raw/depth/openfda/label-lorazepam-6a5a022a96b154fb.json
+lorazepam,08a30230-fc95-9025-e063-6394a90ae21b,20261030,Lorazepam,LORAZEPAM,"PD-Rx Pharmaceuticals, Inc.",ORAL,True,True,data/raw/depth/openfda/label-lorazepam-6a5a022a96b154fb.json
+lorazepam,08bd30b0-a1c1-4ec3-bb9c-b1d55ac59f75,20181105,Lorazepam,LORAZEPAM,"Aphena Pharma Solutions - Tennessee, LLC",ORAL,False,True,data/raw/depth/openfda/label-lorazepam-6a5a022a96b154fb.json
+lorazepam,0c1caa9c-9ef1-459c-86c3-adb939130a9f,20261029,Lorazepam,LORAZEPAM,SUN PHARMACEUTICAL INDUSTRIES INC,ORAL,True,True,data/raw/depth/openfda/label-lorazepam-6a5a022a96b154fb.json
+lorazepam,0cd02e52-ead5-4b2a-9708-c7c4be7b7995,20260624,Lorazepam,LORAZEPAM,REMEDYREPACK INC.,ORAL,True,True,data/raw/depth/openfda/label-lorazepam-6a5a022a96b154fb.json
+lorazepam,0ce02d7d-d855-c73f-e063-6294a90abe93,20231219,Lorazepam,LORAZEPAM,"Aphena Pharma Solutions - Tennessee, LLC",ORAL,True,True,data/raw/depth/openfda/label-lorazepam-6a5a022a96b154fb.json
+lorazepam,1009c870-fd98-4e3b-81c8-4184036fb8c2,20260930,Lorazepam,LORAZEPAM,REMEDYREPACK INC.,ORAL,True,True,data/raw/depth/openfda/label-lorazepam-6a5a022a96b154fb.json
+lorazepam,11372b3d-52c0-4694-8c88-4b72d3fda9d0,20260514,Lorazepam,LORAZEPAM,Bryant Ranch Prepack,ORAL,True,True,data/raw/depth/openfda/label-lorazepam-6a5a022a96b154fb.json
+midazolam,06e4f754-72df-4eb4-aaed-b538524f5277,20231205,Midazolam,MIDAZOLAM HYDROCHLORIDE,"SOMERSET THERAPEUTICS, LLC",INTRAMUSCULAR|INTRAVENOUS,True,True,data/raw/depth/openfda/label-midazolam-2f01091b9dcfce60.json
+midazolam,0be63f63-6a93-4782-8f9c-d13ca5ae44bd,20221206,Midazolam Hydrochloride,MIDAZOLAM HYDROCHLORIDE,Padagis US LLC,ORAL,True,True,data/raw/depth/openfda/label-midazolam-2f01091b9dcfce60.json
+midazolam,1a701d59-3a30-4a4b-a5dd-51f01ba9c5cc,20231025,Midazolam Hydrochloride,MIDAZOLAM HYDROCHLORIDE,Bryant Ranch Prepack,ORAL,True,True,data/raw/depth/openfda/label-midazolam-2f01091b9dcfce60.json
+midazolam,1abda8b8-48a8-4995-af86-39220d1aa240,20260812,Midazolam,MIDAZOLAM HYDROCHLORIDE,"Hospira, Inc.",INTRAMUSCULAR|INTRAVENOUS,True,True,data/raw/depth/openfda/label-midazolam-2f01091b9dcfce60.json
+midazolam,1cc9ba6e-fa1b-405e-9de8-720c567b2a73,20240101,Midazolam,MIDAZOLAM HYDROCHLORIDE,"Fresenius Kabi USA, LLC",INTRAMUSCULAR|INTRAVENOUS,True,True,data/raw/depth/openfda/label-midazolam-2f01091b9dcfce60.json
+midazolam,23f4df96-1151-4815-8f01-4d79e5aa2145,20221111,Midazolam hydrochloride,MIDAZOLAM HYDROCHLORIDE,Gland Pharma Limited,INTRAMUSCULAR|INTRAVENOUS,True,True,data/raw/depth/openfda/label-midazolam-2f01091b9dcfce60.json
+midazolam,2b29422e-54d5-4a49-8522-e9cf752368c3,20261016,Nayzilam,MIDAZOLAM,"UCB, Inc.",NASAL,True,True,data/raw/depth/openfda/label-midazolam-2f01091b9dcfce60.json
+midazolam,3c2fd6ee-4ede-4ee4-8c05-34c93598f381,20261105,Midazolam,MIDAZOLAM,"Henry Schein, Inc.",INTRAMUSCULAR|INTRAVENOUS,False,True,data/raw/depth/openfda/label-midazolam-2f01091b9dcfce60.json
+midazolam,4155a60a-b023-4f4a-acae-7bb8fe9dc0c1,20230207,Midazolam in Sodium Chloride,MIDAZOLAM IN SODIUM CHLORIDE,Hikma Pharmaceuticals USA Inc.,INTRAVENOUS,True,True,data/raw/depth/openfda/label-midazolam-2f01091b9dcfce60.json
+midazolam,51c8bfa4-5c78-4b7a-9ffb-8f00828acadc,20240329,Midazolam,MIDAZOLAM,Hikma Pharmaceuticals USA Inc.,INTRAMUSCULAR|INTRAVENOUS,True,True,data/raw/depth/openfda/label-midazolam-2f01091b9dcfce60.json
+oxazepam,03440821-831c-4085-98f9-faa88e98c503,20241114,Oxazepam,OXAZEPAM,American Health Packaging,ORAL,False,True,data/raw/depth/openfda/label-oxazepam-f31bcb49e832e114.json
+oxazepam,67f821fa-5663-4d69-82c9-5ee13a09f324,20250711,OXAZEPAM,OXAZEPAM,"Leading Pharma, LLC",ORAL,True,True,data/raw/depth/openfda/label-oxazepam-f31bcb49e832e114.json
+oxazepam,a0d5a4c1-ec79-42e6-8e8f-ae4d144edb43,20230801,Oxazepam,OXAZEPAM,"Actavis Pharma, Inc.",ORAL,False,True,data/raw/depth/openfda/label-oxazepam-f31bcb49e832e114.json
+oxazepam,bda8bc70-3328-46f2-89d5-7ef7a061b418,20210430,Oxazepam,OXAZEPAM,"TruPharma, LLC",ORAL,True,True,data/raw/depth/openfda/label-oxazepam-f31bcb49e832e114.json
+oxazepam,f1e50d01-f529-4894-97d4-0af680a8b461,20220310,Oxazepam,OXAZEPAM,"Aphena Pharma Solutions - Tennessee, LLC",ORAL,True,True,data/raw/depth/openfda/label-oxazepam-f31bcb49e832e114.json
+temazepam,066e25b2-8a1b-4b08-b585-ce36753bf104,20241211,Temazepam,TEMAZEPAM,Bryant Ranch Prepack,ORAL,False,True,data/raw/depth/openfda/label-temazepam-182ef6589b4a2808.json
+temazepam,08183adb-af12-fcb2-e063-6394a90afea4,20250109,temazepam,TEMAZEPAM,AvPAK,ORAL,True,True,data/raw/depth/openfda/label-temazepam-182ef6589b4a2808.json
+temazepam,0e752dda-f00f-4123-b59f-aa911b897a5a,20261110,temazepam,TEMAZEPAM,Bryant Ranch Prepack,ORAL,True,True,data/raw/depth/openfda/label-temazepam-182ef6589b4a2808.json
+temazepam,147a51d7-2f8d-43e8-b0ed-a79a2cdfc0a9,20261105,temazepam,TEMAZEPAM,Bryant Ranch Prepack,ORAL,True,True,data/raw/depth/openfda/label-temazepam-182ef6589b4a2808.json
+temazepam,19b2711e-587a-47d2-ab62-d564e7b87195,20251027,temazepam,TEMAZEPAM,A-S Medication Solutions,ORAL,True,True,data/raw/depth/openfda/label-temazepam-182ef6589b4a2808.json
+temazepam,1c08d30d-7c27-a09a-5240-7050771d5cc7,20260908,temazepam,TEMAZEPAM,Bryant Ranch Prepack,ORAL,True,True,data/raw/depth/openfda/label-temazepam-182ef6589b4a2808.json
+temazepam,1ddc31b7-2b23-fb10-e063-6394a90a55f3,20240722,Temazepam,TEMAZEPAM,"Golden State Medical Supply, Inc.",ORAL,True,True,data/raw/depth/openfda/label-temazepam-182ef6589b4a2808.json
+temazepam,1e37d59b-b8be-46ef-8706-fffd563a8c15,20261023,temazepam,TEMAZEPAM,Bryant Ranch Prepack,ORAL,True,True,data/raw/depth/openfda/label-temazepam-182ef6589b4a2808.json
+temazepam,2461dfbd-5704-42f4-bde7-d1461811d898,20190517,Temazepam,TEMAZEPAM,"Aphena Pharma Solutions - Tennessee, LLC",ORAL,False,False,data/raw/depth/openfda/label-temazepam-182ef6589b4a2808.json
+temazepam,254a0273-c0f3-4d2d-b18e-4ab51ba4bc50,20251008,temazepam,TEMAZEPAM,"Asclemed USA, Inc.",ORAL,True,True,data/raw/depth/openfda/label-temazepam-182ef6589b4a2808.json
+triazolam,0a96c618-1869-4cb6-b9f3-549e8581af72,20251126,Triazolam,TRIAZOLAM,A-S Medication Solutions,ORAL,True,True,data/raw/depth/openfda/label-triazolam-a09a6cb7381bbd72.json
+triazolam,4084da13-5825-4399-ad69-de701508c71d,20240814,Triazolam,TRIAZOLAM,Zydus Lifesciences Limited,ORAL,False,False,data/raw/depth/openfda/label-triazolam-a09a6cb7381bbd72.json
+triazolam,5a330f08-5d8f-4f8d-8847-a45b734412b4,20230511,Triazolam,TRIAZOLAM,A-S Medication Solutions,ORAL,True,True,data/raw/depth/openfda/label-triazolam-a09a6cb7381bbd72.json
+triazolam,5add318e-11b9-42f8-b052-0d8cebb32fcf,20260710,Triazolam,TRIAZOLAM,Mylan Pharmaceuticals Inc.,ORAL,True,True,data/raw/depth/openfda/label-triazolam-a09a6cb7381bbd72.json
+triazolam,5fccc31d-32c9-49e7-91a9-664cc726872b,20240828,Triazolam,TRIAZOLAM,Bryant Ranch Prepack,ORAL,True,True,data/raw/depth/openfda/label-triazolam-a09a6cb7381bbd72.json
+triazolam,8d414eb8-eec9-486f-90fc-00eed0cf7daf,20230210,Triazolam,TRIAZOLAM,Zydus Pharmaceuticals USA Inc.,ORAL,True,True,data/raw/depth/openfda/label-triazolam-a09a6cb7381bbd72.json
+triazolam,97164a9c-4bc7-4f15-829e-5f9e653c7fa5,20171116,Triazolam,TRIAZOLAM,"Aphena Pharma Solutions - Tennessee, LLC",ORAL,True,True,data/raw/depth/openfda/label-triazolam-a09a6cb7381bbd72.json
+triazolam,a0c99f0b-4122-4611-9b53-80fadfceacb6,20261209,Triazolam,TRIAZOLAM,"Ingenus Pharmaceuticals, LLC",ORAL,True,True,data/raw/depth/openfda/label-triazolam-a09a6cb7381bbd72.json
+triazolam,ba1d8955-41f8-4b4d-8ed8-e92667e294a1,20260401,Triazolam,TRIAZOLAM,Proficient Rx LP,ORAL,True,True,data/raw/depth/openfda/label-triazolam-a09a6cb7381bbd72.json
+triazolam,f8ca4773-e201-4cb9-8869-5ee07ba1d0bf,20261030,Triazolam,TRIAZOLAM,"PD-Rx Pharmaceuticals, Inc.",ORAL,True,True,data/raw/depth/openfda/label-triazolam-a09a6cb7381bbd72.json
+zolpidem,021153ce-fe27-4ed1-8d88-b4157b0ed734,20231116,Zolpidem,ZOLPIDEM TARTRATE,"ACI Healthcare USA, Inc",ORAL,True,True,data/raw/depth/openfda/label-zolpidem-7d64d5cb04fcd37a.json
+zolpidem,028bf425-7a72-464d-a242-aa5deee1ac23,20250808,ZOLPIDEM TARTRATE,ZOLPIDEM TARTRATE,Bryant Ranch Prepack,ORAL,True,True,data/raw/depth/openfda/label-zolpidem-7d64d5cb04fcd37a.json
+zolpidem,0553e26c-f2aa-43aa-adf9-6eb951a501d3,20240910,Zolpidem Tartrate,ZOLPIDEM TARTRATE,Sandoz Inc,ORAL,True,True,data/raw/depth/openfda/label-zolpidem-7d64d5cb04fcd37a.json
+zolpidem,08411424-e8a8-4964-bd04-5b0b5aa5baaf,20240412,ZOLPIDEM TARTRATE,ZOLPIDEM TARTRATE,"Aphena Pharma Solutions - Tennessee, LLC",ORAL,True,True,data/raw/depth/openfda/label-zolpidem-7d64d5cb04fcd37a.json
+zolpidem,0c64bc71-2e7f-4b15-a8e1-acb8de04395f,20231018,Zolpidem Tartrate,ZOLPIDEM TARTRATE,"Sun Pharmaceutical Industries, Inc.",ORAL,True,True,data/raw/depth/openfda/label-zolpidem-7d64d5cb04fcd37a.json
+zolpidem,0dd113e1-f789-48d2-8cb2-d39b71273658,20240828,Zolpidem Tartrate,ZOLPIDEM TARTRATE,"Chartwell RX, LLC",ORAL,True,True,data/raw/depth/openfda/label-zolpidem-7d64d5cb04fcd37a.json
+zolpidem,0f8488f3-851d-4111-af23-60f420aad0d6,20260415,Zolpidem Tartrate,ZOLPIDEM TARTRATE,REMEDYREPACK INC.,ORAL,True,True,data/raw/depth/openfda/label-zolpidem-7d64d5cb04fcd37a.json
+zolpidem,1584bad1-7bf4-4805-bdd9-7eb0fac92721,20260901,ZOLPIDEM TARTRATE,ZOLPIDEM TARTRATE,Torrent Pharmaceuticals Limited,ORAL,True,True,data/raw/depth/openfda/label-zolpidem-7d64d5cb04fcd37a.json
+zolpidem,1a8a8072-39bf-44c5-e063-6294a90a77c3,20240610,ZOLPIDEM TARTRATE,ZOLPIDEM TARTRATE,"Aphena Pharma Solutions - Tennessee, LLC",ORAL,True,True,data/raw/depth/openfda/label-zolpidem-7d64d5cb04fcd37a.json
+zolpidem,1e13ad50-f846-813a-e063-6294a90a5878,20240929,Zolpidem,ZOLPIDEM TARTRATE,"Aphena Pharma Solutions - Tennessee, LLC",ORAL,True,True,data/raw/depth/openfda/label-zolpidem-7d64d5cb04fcd37a.json

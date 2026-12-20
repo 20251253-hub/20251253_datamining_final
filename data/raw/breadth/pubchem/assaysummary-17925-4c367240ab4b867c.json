@@ -1,0 +1,1910 @@
+{
+  "Table": {
+    "Columns": {
+      "Column": [
+        "AID",
+        "Panel Member ID",
+        "SID",
+        "CID",
+        "Activity Outcome",
+        "Target Accession",
+        "Target GeneID",
+        "Activity Value [uM]",
+        "Activity Name",
+        "Assay Name",
+        "Assay Type",
+        "PubMed ID",
+        "RNAi"
+      ]
+    },
+    "Row": [
+      {
+        "Cell": [
+          "192",
+          "",
+          "442486",
+          "17925",
+          "Inactive",
+          "",
+          "",
+          "",
+          "",
+          "NCI In Vivo Anticancer Drug Screen. Data for tumor model  B16 Melanoma (intraperitoneal) in B6D2F1 (BDF1) mice",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "248",
+          "",
+          "442486",
+          "17925",
+          "Inactive",
+          "",
+          "",
+          "",
+          "",
+          "NCI In Vivo Anticancer Drug Screen. Data for tumor model  L1210 Leukemia (intraperitoneal) in B6D2F1 (BDF1) mice",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "7783",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Unbound fraction (plasma)",
+          "Other",
+          "14971904",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "8002",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Observed volume of distribution",
+          "Other",
+          "14971904",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "13304",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "-Log C was determined by performing the electroshock minimum test",
+          "Other",
+          "7381845",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "13305",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "-Log C was determined by performing the foot shock test",
+          "Other",
+          "7381845",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "13306",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "-Log C was determined by performing the incl screen test",
+          "Other",
+          "7381845",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "13307",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "-Log C was determined by performing the maximum electroshock test",
+          "Other",
+          "7381845",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "13308",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "-Log C was determined by performing the pentylenetetrazole test",
+          "Other",
+          "7381845",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "23479",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Partition coefficient (logP)",
+          "Other",
+          "7359533",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "26380",
+          "",
+          "103168931",
+          "17925",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "",
+          "Dissociation constant (pKa)",
+          "Other",
+          "14971904",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40974",
+          "",
+          "103168931",
+          "17925",
+          "Active",
+          "O00591",
+          "2568",
+          "0.0028",
+          "IC50",
+          "In vitro displacement of [3H]-diazepam from GABA-A Benzodiazepine receptor",
+          "Confirmatory",
+          "6127410",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40974",
+          "",
+          "103168931",
+          "17925",
+          "Active",
+          "O14764",
+          "2563",
+          "0.0028",
+          "IC50",
+          "In vitro displacement of [3H]-diazepam from GABA-A Benzodiazepine receptor",
+          "Confirmatory",
+          "6127410",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40974",
+          "",
+          "103168931",
+          "17925",
+          "Active",
+          "P14867",
+          "2554",
+          "0.0028",
+          "IC50",
+          "In vitro displacement of [3H]-diazepam from GABA-A Benzodiazepine receptor",
+          "Confirmatory",
+          "6127410",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40974",
+          "",
+          "103168931",
+          "17925",
+          "Active",
+          "P18505",
+          "2560",
+          "0.0028",
+          "IC50",
+          "In vitro displacement of [3H]-diazepam from GABA-A Benzodiazepine receptor",
+          "Confirmatory",
+          "6127410",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40974",
+          "",
+          "103168931",
+          "17925",
+          "Active",
+          "P18507",
+          "2566",
+          "0.0028",
+          "IC50",
+          "In vitro displacement of [3H]-diazepam from GABA-A Benzodiazepine receptor",
+          "Confirmatory",
+          "6127410",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40974",
+          "",
+          "103168931",
+          "17925",
+          "Active",
+          "P28472",
+          "2562",
+          "0.0028",
+          "IC50",
+          "In vitro displacement of [3H]-diazepam from GABA-A Benzodiazepine receptor",
+          "Confirmatory",
+          "6127410",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40974",
+          "",
+          "103168931",
+          "17925",
+          "Active",
+          "P31644",
+          "2558",
+          "0.0028",
+          "IC50",
+          "In vitro displacement of [3H]-diazepam from GABA-A Benzodiazepine receptor",
+          "Confirmatory",
+          "6127410",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40974",
+          "",
+          "103168931",
+          "17925",
+          "Active",
+          "P34903",
+          "2556",
+          "0.0028",
+          "IC50",
+          "In vitro displacement of [3H]-diazepam from GABA-A Benzodiazepine receptor",
+          "Confirmatory",
+          "6127410",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40974",
+          "",
+          "103168931",
+          "17925",
+          "Active",
+          "P47869",
+          "2555",
+          "0.0028",
+          "IC50",
+          "In vitro displacement of [3H]-diazepam from GABA-A Benzodiazepine receptor",
+          "Confirmatory",
+          "6127410",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40974",
+          "",
+          "103168931",
+          "17925",
+          "Active",
+          "P47870",
+          "2561",
+          "0.0028",
+          "IC50",
+          "In vitro displacement of [3H]-diazepam from GABA-A Benzodiazepine receptor",
+          "Confirmatory",
+          "6127410",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40974",
+          "",
+          "103168931",
+          "17925",
+          "Active",
+          "P48169",
+          "2557",
+          "0.0028",
+          "IC50",
+          "In vitro displacement of [3H]-diazepam from GABA-A Benzodiazepine receptor",
+          "Confirmatory",
+          "6127410",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40974",
+          "",
+          "103168931",
+          "17925",
+          "Active",
+          "P78334",
+          "2564",
+          "0.0028",
+          "IC50",
+          "In vitro displacement of [3H]-diazepam from GABA-A Benzodiazepine receptor",
+          "Confirmatory",
+          "6127410",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40974",
+          "",
+          "103168931",
+          "17925",
+          "Active",
+          "Q16445",
+          "2559",
+          "0.0028",
+          "IC50",
+          "In vitro displacement of [3H]-diazepam from GABA-A Benzodiazepine receptor",
+          "Confirmatory",
+          "6127410",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40974",
+          "",
+          "103168931",
+          "17925",
+          "Active",
+          "Q8N1C3",
+          "2565",
+          "0.0028",
+          "IC50",
+          "In vitro displacement of [3H]-diazepam from GABA-A Benzodiazepine receptor",
+          "Confirmatory",
+          "6127410",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40974",
+          "",
+          "103168931",
+          "17925",
+          "Active",
+          "Q99928",
+          "2567",
+          "0.0028",
+          "IC50",
+          "In vitro displacement of [3H]-diazepam from GABA-A Benzodiazepine receptor",
+          "Confirmatory",
+          "6127410",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40974",
+          "",
+          "103168931",
+          "17925",
+          "Active",
+          "Q9UN88",
+          "55879",
+          "0.0028",
+          "IC50",
+          "In vitro displacement of [3H]-diazepam from GABA-A Benzodiazepine receptor",
+          "Confirmatory",
+          "6127410",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40987",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "P30536",
+          "706",
+          "555904",
+          "IC50",
+          "Binding affinity of compound towards Benzodiazepine receptor in a competition assay",
+          "Confirmatory",
+          "8978853",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40995",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "O00591",
+          "2568",
+          "555904",
+          "IC50",
+          "Binding affinity towards benzodiazepine/GABA A receptor.",
+          "Confirmatory",
+          "7861419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40995",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "O14764",
+          "2563",
+          "555904",
+          "IC50",
+          "Binding affinity towards benzodiazepine/GABA A receptor.",
+          "Confirmatory",
+          "7861419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40995",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "P14867",
+          "2554",
+          "555904",
+          "IC50",
+          "Binding affinity towards benzodiazepine/GABA A receptor.",
+          "Confirmatory",
+          "7861419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40995",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "P18505",
+          "2560",
+          "555904",
+          "IC50",
+          "Binding affinity towards benzodiazepine/GABA A receptor.",
+          "Confirmatory",
+          "7861419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40995",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "P18507",
+          "2566",
+          "555904",
+          "IC50",
+          "Binding affinity towards benzodiazepine/GABA A receptor.",
+          "Confirmatory",
+          "7861419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40995",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "P28472",
+          "2562",
+          "555904",
+          "IC50",
+          "Binding affinity towards benzodiazepine/GABA A receptor.",
+          "Confirmatory",
+          "7861419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40995",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "P31644",
+          "2558",
+          "555904",
+          "IC50",
+          "Binding affinity towards benzodiazepine/GABA A receptor.",
+          "Confirmatory",
+          "7861419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40995",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "P34903",
+          "2556",
+          "555904",
+          "IC50",
+          "Binding affinity towards benzodiazepine/GABA A receptor.",
+          "Confirmatory",
+          "7861419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40995",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "P47869",
+          "2555",
+          "555904",
+          "IC50",
+          "Binding affinity towards benzodiazepine/GABA A receptor.",
+          "Confirmatory",
+          "7861419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40995",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "P47870",
+          "2561",
+          "555904",
+          "IC50",
+          "Binding affinity towards benzodiazepine/GABA A receptor.",
+          "Confirmatory",
+          "7861419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40995",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "P48169",
+          "2557",
+          "555904",
+          "IC50",
+          "Binding affinity towards benzodiazepine/GABA A receptor.",
+          "Confirmatory",
+          "7861419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40995",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "P78334",
+          "2564",
+          "555904",
+          "IC50",
+          "Binding affinity towards benzodiazepine/GABA A receptor.",
+          "Confirmatory",
+          "7861419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40995",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "Q16445",
+          "2559",
+          "555904",
+          "IC50",
+          "Binding affinity towards benzodiazepine/GABA A receptor.",
+          "Confirmatory",
+          "7861419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40995",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "Q8N1C3",
+          "2565",
+          "555904",
+          "IC50",
+          "Binding affinity towards benzodiazepine/GABA A receptor.",
+          "Confirmatory",
+          "7861419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40995",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "Q99928",
+          "2567",
+          "555904",
+          "IC50",
+          "Binding affinity towards benzodiazepine/GABA A receptor.",
+          "Confirmatory",
+          "7861419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40995",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "Q9UN88",
+          "55879",
+          "555904",
+          "IC50",
+          "Binding affinity towards benzodiazepine/GABA A receptor.",
+          "Confirmatory",
+          "7861419",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "131353",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Dose that prevents convulsions in 50% of the CF1 male mice tested after administration of 70 mg/kg of metrazole by intravenous route",
+          "Other",
+          "6127410",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "194131",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "ED50 value was reported as log1/C, which is the concentration required to reduce locomotor activity by 50% in rats",
+          "Other",
+          "7359533",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "194132",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Fourfod increase in lever pressing in punished rats, ED50 value reported as log1/C",
+          "Other",
+          "7359533",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "194134",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Halving of lever pressing in non punished rats, ED50 value reported as log 1/C",
+          "Other",
+          "7359533",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "227697",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Compound was evaluated for the Anti-fighting behavior.",
+          "Other",
+          "2202830",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "227698",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Evaluation for the Anti-pentylenetetrazole effect.",
+          "Other",
+          "2202830",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "228469",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Evaluation of inclined screen test.",
+          "Other",
+          "2202830",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "407138",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "4080",
+          "IC50",
+          "Antiviral activity against hepatitis B virus infected Hep G2.2.15 cells assessed as inhibition of HBeAg secretion",
+          "Confirmatory",
+          "18524583",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "407139",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "76",
+          "IC50",
+          "Antiviral activity against hepatitis B virus infected Hep G2.2.15 cells assessed as inhibition of HBsAg secretion",
+          "Confirmatory",
+          "18524583",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "407140",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "76",
+          "CC50",
+          "Cytotoxicity against human Hep G2.2.15 cells",
+          "Confirmatory",
+          "18524583",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "407141",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Selectivity index, ratio of CC50 for human Hep G2.2.15 cells to IC50 for HBV surface antigen secretion",
+          "Other",
+          "18524583",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "407142",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Selectivity index, ratio of CC50 for human Hep G2.2.15 cells to IC50 for HBV e antigen secretion",
+          "Other",
+          "18524583",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "540209",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Volume of distribution at steady state in human after iv administration",
+          "Other",
+          "18426954",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "540210",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Clearance in human after iv administration",
+          "Other",
+          "18426954",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "540211",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Fraction unbound in human after iv administration",
+          "Other",
+          "18426954",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "540212",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Mean residence time in human after iv administration",
+          "Other",
+          "18426954",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "540213",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Half life in human after iv administration",
+          "Other",
+          "18426954",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "599144",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Intrinsic solubility, log 1/S0 of the compound",
+          "Other",
+          "17574307",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1123456",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug excretion in Beagle dog urine at 10 mg/kg, po measured within 6 days by liquid scintillation spectrophotometric analysis",
+          "Other",
+          "34722",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1123457",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug excretion in Beagle dog feces at 10 mg/kg, po measured within 6 days by liquid scintillation spectrophotometric analysis",
+          "Other",
+          "34722",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1123458",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug excretion in Beagle dog urine at 10 mg/kg, po measured within 3 days by liquid scintillation spectrophotometric analysis",
+          "Other",
+          "34722",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1123459",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug excretion in Beagle dog urine at 10 mg/kg, po at pH 9 after 4 days by TLC analysis in absence of glusulase",
+          "Other",
+          "34722",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1123460",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug excretion in Beagle dog urine at 10 mg/kg, po at pH 7 after 4 days by TLC analysis in absence of glusulase",
+          "Other",
+          "34722",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1123461",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug excretion in Beagle dog urine at 10 mg/kg, po at pH 9 after 4 days by TLC analysis in presence of glusulase",
+          "Other",
+          "34722",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1123462",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug excretion in Beagle dog urine at 10 mg/kg, po at pH 7 after 4 days by TLC analysis in presence of glusulase",
+          "Other",
+          "34722",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1123463",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug excretion in Beagle dog urine at 10 mg/kg, po at pH 2 after 4 days by TLC analysis in presence of glusulase",
+          "Other",
+          "34722",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1123464",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug metabolism in Beagle dog urine assessed as formation of lorazepam at 10 mg/kg, po after 4 days by TLC analysis",
+          "Other",
+          "34722",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1123465",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug metabolism in Beagle dog urine assessed as formation of 2'-chloro-4'-hydroxy nordiazepam at 10 mg/kg, po after 4 days by TLC analysis",
+          "Other",
+          "34722",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1123467",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug metabolism in Beagle dog urine assessed as formation of 2'-chloro-9-hydroxy nordiazepam at 10 mg/kg, po after 4 days by TLC analysis",
+          "Other",
+          "34722",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1123468",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug excretion in Beagle dog feces at 10 mg/kg, po after 2 to 4 days by two-dimensional TLC analysis in absence of glusulase",
+          "Other",
+          "34722",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1123469",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug excretion in Beagle dog feces at 10 mg/kg, po after 2 to 4 days by two-dimensional TLC analysis presence of glusulase",
+          "Other",
+          "34722",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1123470",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug excretion in Beagle dog urine assessed as nonconjugated form of compound at 10 mg/kg, po after 4 days by two-dimensional TLC analysis",
+          "Other",
+          "34722",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1123471",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug excretion in Beagle dog urine assessed as nonconjugated form of lorazepam at 10 mg/kg, po after 4 days by two-dimensional TLC analysis",
+          "Other",
+          "34722",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1123472",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug excretion in Beagle dog urine assessed as conjugated form of lorazepam at 10 mg/kg, po after 4 days by two-dimensional TLC analysis",
+          "Other",
+          "34722",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1123473",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug excretion in Beagle dog urine assessed as nonconjugated form of 2'-chloro-4'-hydroxy nordiazepam at 10 mg/kg, po after 4 days by two-dimensional TLC analysis",
+          "Other",
+          "34722",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1123474",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug excretion in Beagle dog urine assessed as conjugated form of 2'-chloro-4'-hydroxy nordiazepam at 10 mg/kg, po after 4 days by two-dimensional TLC analysis",
+          "Other",
+          "34722",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1123475",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug excretion in Beagle dog urine assessed as nonconjugated form of 2'-chloro-9-hydroxy nordiazepam at 10 mg/kg, po after 4 days by two-dimensional TLC analysis",
+          "Other",
+          "34722",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1123476",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug excretion in Beagle dog urine assessed as conjugated form of 2'-chloro-9-hydroxy nordiazepam at 10 mg/kg, po after 4 days by two-dimensional TLC analysis",
+          "Other",
+          "34722",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1123477",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug excretion in Beagle dog feces assessed as nonconjugated form of compound at 10 mg/kg, po after 4 days by two-dimensional TLC analysis",
+          "Other",
+          "34722",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1123478",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug excretion in Beagle dog feces assessed as conjugated form of compound at 10 mg/kg, po after 4 days by two-dimensional TLC analysis",
+          "Other",
+          "34722",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1123479",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug excretion in Beagle dog feces assessed as nonconjugated form of lorazepam at 10 mg/kg, po after 4 days by two-dimensional TLC analysis",
+          "Other",
+          "34722",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1123480",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug excretion in Beagle dog feces assessed as conjugated form of lorazepam at 10 mg/kg, po after 4 days by two-dimensional TLC analysis",
+          "Other",
+          "34722",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1123481",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug excretion in Beagle dog feces assessed as nonconjugated form of 2'-chloro-4'-hydroxy nordiazepam at 10 mg/kg, po after 4 days by two-dimensional TLC analysis",
+          "Other",
+          "34722",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1123482",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug excretion in Beagle dog feces assessed as conjugated form of 2'-chloro-4'-hydroxy nordiazepam at 10 mg/kg, po after 4 days by two-dimensional TLC analysis",
+          "Other",
+          "34722",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1123483",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug excretion in Beagle dog feces assessed as nonconjugated form of 2'-chloro-9-hydroxy nordiazepam at 10 mg/kg, po after 4 days by two-dimensional TLC analysis",
+          "Other",
+          "34722",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1123484",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug excretion in Beagle dog feces assessed as conjugated form of 2'-chloro-9-hydroxy nordiazepam at 10 mg/kg, po after 4 days by two-dimensional TLC analysis",
+          "Other",
+          "34722",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1123485",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug excretion in dog urine assessed as conjugated form of lorazepam at 10 mg/kg, po",
+          "Other",
+          "34722",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1123486",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug excretion in dog urine assessed as conjugated form of lorazepam at 10 mg/kg, iv",
+          "Other",
+          "34722",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1150161",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Sedative activity in mouse",
+          "Other",
+          "926122",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1150162",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Muscle relaxant activity in mouse",
+          "Other",
+          "926122",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1150163",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Taming activity in mouse assessed as suppression of electrical current-induced aggressive behavior by foot-shock test",
+          "Other",
+          "926122",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1150164",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Anticonvulsion activity in mouse assessed as protection against pentylenetetrazole-induced convulsion",
+          "Other",
+          "926122",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1150165",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Muscle relaxant activity in cat suspended by scruff of neck assessed as relaxation of body and hind legs",
+          "Other",
+          "926122",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1159537",
+          "",
+          "252179615",
+          "17925",
+          "Inactive",
+          "",
+          "",
+          "",
+          "",
+          "qHTS screening for TAG (triacylglycerol) accumulators in algae",
+          "Screening",
+          "28652262",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1259251",
+          "",
+          "321942351",
+          "17925",
+          "Inactive",
+          "",
+          "",
+          "",
+          "",
+          "AlphaScreen-based biochemical high throughput primary assay to identify inhibitors of Unc-51 Like Autophagy Activating Kinase 1 (ULK1).",
+          "Screening",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1259310",
+          "",
+          "321942351",
+          "17925",
+          "Inactive",
+          "",
+          "",
+          "",
+          "",
+          "AlphaScreen-based biochemical high throughput primary assay to identify activators of the E3 ligase (FBW7).",
+          "Screening",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1259354",
+          "",
+          "348436900",
+          "17925",
+          "Inactive",
+          "4KC3_B",
+          "",
+          "",
+          "",
+          "Small-molecule inhibitors of ST2 (IL1RL1)",
+          "Screening",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1259374",
+          "",
+          "321942351",
+          "17925",
+          "Inactive",
+          "NP_001341533",
+          "4286",
+          "",
+          "",
+          "AlphaScreen-based biochemical high throughput primary assay to identify inhibitors of microphthalmia-associated transcription factor (MITF)",
+          "Screening",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1259422",
+          "",
+          "321942351",
+          "17925",
+          "Inactive",
+          "NP_001123617",
+          "10413",
+          "",
+          "",
+          "Luminescence cell-based high throughput primary assay to identify inhibitors of TEAD-YAP interaction.",
+          "Screening",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1508602",
+          "",
+          "321942351",
+          "17925",
+          "Inactive",
+          "Q8TDV0",
+          "134391",
+          "",
+          "",
+          "Cell-based high throughput primary assay to identify activators of GPR151",
+          "Screening",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1660982",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Inhibition of Escherichia coli Stx2 in human HeLa cells assessed as stimulation of protein synthesis by measuring increase in [14C]-leucine incorporation at 30 uM incubated with cells for 4 hrs prior to Stx2 addition and further incubated for 20 hrs and subsequent [14C]-leucine addition measured after 6 hrs by microbeta liquid scintillation counting analysis",
+          "Other",
+          "32648758",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1671202",
+          "",
+          "445038557",
+          "17925",
+          "Inactive",
+          "",
+          "3064",
+          "",
+          "",
+          "Alphascreen assay for small molecules abrogating mHTT-CaM Interaction",
+          "Screening",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1671202",
+          "",
+          "445038557",
+          "17925",
+          "Inactive",
+          "P42858",
+          "3064",
+          "",
+          "",
+          "Alphascreen assay for small molecules abrogating mHTT-CaM Interaction",
+          "Screening",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1671498",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "19.9526",
+          "IC50",
+          "Antiviral activity determined as inhibition of SARS-CoV-2 induced cytotoxicity of VERO-6 cells at 10 uM after 48 hours exposure to 0.01 MOI SARS CoV-2 virus by high content imaging",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1671498",
+          "",
+          "103168931",
+          "17925",
+          "Unspecified",
+          "",
+          "",
+          "20",
+          "IC50",
+          "Antiviral activity determined as inhibition of SARS-CoV-2 induced cytotoxicity of VERO-6 cells at 10 uM after 48 hours exposure to 0.01 MOI SARS CoV-2 virus by high content imaging",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1794808",
+          "",
+          "445038557",
+          "17925",
+          "Inactive",
+          "",
+          "",
+          "",
+          "",
+          "Fluorescence-based screening to identify small molecule inhibitors of Plasmodium falciparum apicoplast DNA polymerase (Pf-apPOL).",
+          "Screening",
+          "24687154",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1794808",
+          "",
+          "445038557",
+          "17925",
+          "Inactive",
+          "",
+          "",
+          "",
+          "",
+          "Fluorescence-based screening to identify small molecule inhibitors of Plasmodium falciparum apicoplast DNA polymerase (Pf-apPOL).",
+          "Screening",
+          "35514163",
+          ""
+        ]
+      }
+    ]
+  }
+}

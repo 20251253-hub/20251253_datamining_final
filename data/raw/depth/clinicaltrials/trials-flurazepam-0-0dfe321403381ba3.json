@@ -1,0 +1,496 @@
+{
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01391962",
+          "briefTitle": "Sunitinib or Cediranib for Alveolar Soft Part Sarcoma"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2011-07-18"
+          },
+          "completionDateStruct": {
+            "date": "2026-01-16"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sarcoma, Alveolar Soft Part"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 34
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Cediranib"
+            },
+            {
+              "name": "Sunitinib"
+            },
+            {
+              "name": "Prochlorperazine"
+            },
+            {
+              "name": "Promethazine"
+            },
+            {
+              "name": "Benzodiazepine"
+            },
+            {
+              "name": "Filgrastim"
+            },
+            {
+              "name": "Sargramostim"
+            },
+            {
+              "name": "Lomotil"
+            },
+            {
+              "name": "Loperamide"
+            },
+            {
+              "name": "Vitamin B6"
+            },
+            {
+              "name": "Aquaphor"
+            },
+            {
+              "name": "Acetaminophen"
+            },
+            {
+              "name": "Levothyroxine"
+            },
+            {
+              "name": "Warfarin"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02350309",
+          "briefTitle": "Study to Evaluate the Effect of 2 Dosage Strengths of Lemborexant (E2006) on a Multiple Sleep Latency Test in Participants With Insomnia Disorder"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2014-12-13"
+          },
+          "completionDateStruct": {
+            "date": "2015-04-21"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Insomnia Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 69
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Lemborexant 5 mg"
+            },
+            {
+              "name": "Lemborexant 10 mg"
+            },
+            {
+              "name": "Lemborexant-matched placebo."
+            },
+            {
+              "name": "Flurazepam 30 mg"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02374567",
+          "briefTitle": "Pharmacovigilance in Gerontopsychiatric Patients"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2015-01"
+          },
+          "completionDateStruct": {
+            "date": "2017-06-28"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Dementia",
+            "Depression",
+            "Schizophrenia",
+            "Psychosomatic Disorders",
+            "Anxiety Disorders"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 407
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Phenobarbital"
+            },
+            {
+              "name": "Phenytoin"
+            },
+            {
+              "name": "Carbamazepine"
+            },
+            {
+              "name": "Oxcarbazepine"
+            },
+            {
+              "name": "Valproic Acid"
+            },
+            {
+              "name": "Lamotrigine"
+            },
+            {
+              "name": "Topiramate"
+            },
+            {
+              "name": "Gabapentin"
+            },
+            {
+              "name": "Levetiracetam"
+            },
+            {
+              "name": "Pregabalin"
+            },
+            {
+              "name": "Lacosamide"
+            },
+            {
+              "name": "Clonazepam"
+            },
+            {
+              "name": "Biperiden"
+            },
+            {
+              "name": "Levomepromazine"
+            },
+            {
+              "name": "Fluphenazine"
+            },
+            {
+              "name": "Perphenazine"
+            },
+            {
+              "name": "Perazine"
+            },
+            {
+              "name": "Thioridazine"
+            },
+            {
+              "name": "Haloperidol"
+            },
+            {
+              "name": "Melperone"
+            },
+            {
+              "name": "Pipamperone"
+            },
+            {
+              "name": "Bromperidol"
+            },
+            {
+              "name": "Benperidol"
+            },
+            {
+              "name": "Sertindole"
+            },
+            {
+              "name": "Ziprasidone"
+            },
+            {
+              "name": "Flupentixol"
+            },
+            {
+              "name": "Chlorprothixene"
+            },
+            {
+              "name": "Zuclopenthixol"
+            },
+            {
+              "name": "Fluspirilene"
+            },
+            {
+              "name": "Pimozide"
+            },
+            {
+              "name": "Clozapine"
+            },
+            {
+              "name": "Olanzapine"
+            },
+            {
+              "name": "Quetiapine"
+            },
+            {
+              "name": "Sulpiride"
+            },
+            {
+              "name": "Tiapride"
+            },
+            {
+              "name": "Amisulpride"
+            },
+            {
+              "name": "Prothipendyl"
+            },
+            {
+              "name": "Risperidone"
+            },
+            {
+              "name": "Aripiprazole"
+            },
+            {
+              "name": "Paliperidone"
+            },
+            {
+              "name": "Diazepam"
+            },
+            {
+              "name": "Oxazepam"
+            },
+            {
+              "name": "Lorazepam"
+            },
+            {
+              "name": "Bromazepam"
+            },
+            {
+              "name": "Clobazam"
+            },
+            {
+              "name": "Alprazolam"
+            },
+            {
+              "name": "Hydroxyzine"
+            },
+            {
+              "name": "Buspirone"
+            },
+            {
+              "name": "Chloral Hydrate"
+            },
+            {
+              "name": "Flurazepam"
+            },
+            {
+              "name": "Nitrazepam"
+            },
+            {
+              "name": "Triazolam"
+            },
+            {
+              "name": "Lormetazepam"
+            },
+            {
+              "name": "Temazepam"
+            },
+            {
+              "name": "Midazolam"
+            },
+            {
+              "name": "Brotizolam"
+            },
+            {
+              "name": "Zopiclone"
+            },
+            {
+              "name": "Zolpidem"
+            },
+            {
+              "name": "Zaleplon"
+            },
+            {
+              "name": "Melatonin"
+            },
+            {
+              "name": "Clomethiazole"
+            },
+            {
+              "name": "Diphenhydramine"
+            },
+            {
+              "name": "Promethazine"
+            },
+            {
+              "name": "Imipramine"
+            },
+            {
+              "name": "Clomipramine"
+            },
+            {
+              "name": "Opipramol"
+            },
+            {
+              "name": "Trimipramine"
+            },
+            {
+              "name": "Amitriptyline"
+            },
+            {
+              "name": "Nortriptyline"
+            },
+            {
+              "name": "Doxepin"
+            },
+            {
+              "name": "Maprotiline"
+            },
+            {
+              "name": "Amitriptyline oxide"
+            },
+            {
+              "name": "Fluoxetine"
+            },
+            {
+              "name": "Citalopram"
+            },
+            {
+              "name": "Paroxetine"
+            },
+            {
+              "name": "Sertraline"
+            },
+            {
+              "name": "Fluvoxamine"
+            },
+            {
+              "name": "Escitalopram"
+            },
+            {
+              "name": "Tranylcypromine"
+            },
+            {
+              "name": "Moclobemide"
+            },
+            {
+              "name": "Mianserin"
+            },
+            {
+              "name": "Trazodone"
+            },
+            {
+              "name": "Mirtazapine"
+            },
+            {
+              "name": "Bupropion"
+            },
+            {
+              "name": "Venlafaxine"
+            },
+            {
+              "name": "Reboxetine"
+            },
+            {
+              "name": "Duloxetine"
+            },
+            {
+              "name": "Agomelatine"
+            },
+            {
+              "name": "Pyritinol"
+            },
+            {
+              "name": "Piracetam"
+            },
+            {
+              "name": "Donepezil"
+            },
+            {
+              "name": "Rivastigmine"
+            },
+            {
+              "name": "Galantamine"
+            },
+            {
+              "name": "Memantine"
+            },
+            {
+              "name": "Nicergoline"
+            },
+            {
+              "name": "Acamprosate"
+            },
+            {
+              "name": "Lithium"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00707915",
+          "briefTitle": "Effects of Discontinuation of Benzodiazepine-derivative Hypnotics on Cognitive and Motor Functions in Elderly Persons"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2008-01"
+          },
+          "completionDateStruct": {
+            "date": "2010-07"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Adverse Effects"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 30
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Drug: Benzodiazepine (listed out below)"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

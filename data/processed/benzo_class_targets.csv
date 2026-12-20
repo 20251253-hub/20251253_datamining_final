@@ -1,0 +1,237 @@
+target_chembl_id,pref_name,target_type,organism,gene_symbols,accessions,raw_path
+CHEMBL1827,"cGMP-specific 3',5'-cyclic phosphodiesterase",SINGLE PROTEIN,Homo sapiens,PDE5A,O76074,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL203,Epidermal growth factor receptor,SINGLE PROTEIN,Homo sapiens,EGFR,P00533,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL205,Carbonic anhydrase 2,SINGLE PROTEIN,Homo sapiens,CA2,P00918,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL206,Estrogen receptor,SINGLE PROTEIN,Homo sapiens,ESR1,P03372,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL2034,Glucocorticoid receptor,SINGLE PROTEIN,Homo sapiens,NR3C1,P04150,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL208,Progesterone receptor,SINGLE PROTEIN,Homo sapiens,PGR,P06401,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL210,Beta-2 adrenergic receptor,SINGLE PROTEIN,Homo sapiens,ADRB2,P07550,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL211,Muscarinic acetylcholine receptor M2,SINGLE PROTEIN,Homo sapiens,CHRM2,P08172,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL213,Beta-1 adrenergic receptor,SINGLE PROTEIN,Homo sapiens,ADRB1,P08588,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL214,5-hydroxytryptamine receptor 1A,SINGLE PROTEIN,Homo sapiens,HTR1A,P08908,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1867,Alpha-2A adrenergic receptor,SINGLE PROTEIN,Homo sapiens,ADRA2A,P08913,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL216,Muscarinic acetylcholine receptor M1,SINGLE PROTEIN,Homo sapiens,CHRM1,P11229,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1977,Vitamin D3 receptor,SINGLE PROTEIN,Homo sapiens,VDR,P11473,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL217,D(2) dopamine receptor,SINGLE PROTEIN,Homo sapiens,DRD2,P14416,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1962,Gamma-aminobutyric acid receptor subunit alpha-1,SINGLE PROTEIN,Homo sapiens,GABRA1,P14867,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1951,Amine oxidase [flavin-containing] A,SINGLE PROTEIN,Homo sapiens,MAOA,P21397,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL218,Cannabinoid receptor 1,SINGLE PROTEIN,Homo sapiens,CNR1,P21554,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL2056,D(1A) dopamine receptor,SINGLE PROTEIN,Homo sapiens,DRD1,P21728,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL219,D(4) dopamine receptor,SINGLE PROTEIN,Homo sapiens,DRD4,P21917,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL220,Acetylcholinesterase,SINGLE PROTEIN,Homo sapiens,ACHE,P22303,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL221,Prostaglandin G/H synthase 1,SINGLE PROTEIN,Homo sapiens,PTGS1,P23219,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL222,Sodium-dependent noradrenaline transporter,SINGLE PROTEIN,Homo sapiens,SLC6A2,P23975,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1941,Histamine H2 receptor,SINGLE PROTEIN,Homo sapiens,HRH2,P25021,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL223,Alpha-1D adrenergic receptor,SINGLE PROTEIN,Homo sapiens,ADRA1D,P25100,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1983,5-hydroxytryptamine receptor 1D,SINGLE PROTEIN,Homo sapiens,HTR1D,P28221,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL224,5-hydroxytryptamine receptor 2A,SINGLE PROTEIN,Homo sapiens,HTR2A,P28223,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL225,5-hydroxytryptamine receptor 2C,SINGLE PROTEIN,Homo sapiens,HTR2C,P28335,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1790,Vasopressin V2 receptor,SINGLE PROTEIN,Homo sapiens,AVPR2,P30518,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL226,Adenosine receptor A1,SINGLE PROTEIN,Homo sapiens,ADORA1,P30542,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL227,Type-1 angiotensin II receptor,SINGLE PROTEIN,Homo sapiens,AGTR1,P30556,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1832,Calcitonin receptor,SINGLE PROTEIN,Homo sapiens,CALCR,P30988,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL228,Sodium-dependent serotonin transporter,SINGLE PROTEIN,Homo sapiens,SLC6A4,P31645,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1800,Corticotropin-releasing factor receptor 1,SINGLE PROTEIN,Homo sapiens,CRHR1,P34998,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL229,Alpha-1A adrenergic receptor,SINGLE PROTEIN,Homo sapiens,ADRA1A,P35348,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL230,Prostaglandin G/H synthase 2,SINGLE PROTEIN,Homo sapiens,PTGS2,P35354,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL231,Histamine H1 receptor,SINGLE PROTEIN,Homo sapiens,HRH1,P35367,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL233,Mu-type opioid receptor,SINGLE PROTEIN,Homo sapiens,OPRM1,P35372,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL234,D(3) dopamine receptor,SINGLE PROTEIN,Homo sapiens,DRD3,P35462,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL235,Peroxisome proliferator-activated receptor gamma,SINGLE PROTEIN,Homo sapiens,PPARG,P37231,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1889,Vasopressin V1a receptor,SINGLE PROTEIN,Homo sapiens,AVPR1A,P37288,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL236,Delta-type opioid receptor,SINGLE PROTEIN,Homo sapiens,OPRD1,P41143,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL237,Kappa-type opioid receptor,SINGLE PROTEIN,Homo sapiens,OPRK1,P41145,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1899,5-hydroxytryptamine receptor 3A,SINGLE PROTEIN,Homo sapiens,HTR3A,P46098,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1985,Glucagon receptor,SINGLE PROTEIN,Homo sapiens,GCGR,P47871,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL238,Sodium-dependent dopamine transporter,SINGLE PROTEIN,Homo sapiens,SLC6A3,Q01959,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL240,Voltage-gated inwardly rectifying potassium channel KCNH2,SINGLE PROTEIN,Homo sapiens,KCNH2,Q12809,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1940,Voltage-dependent L-type calcium channel subunit alpha-1C,SINGLE PROTEIN,Homo sapiens,CACNA1C,Q13936,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL241,"cGMP-inhibited 3',5'-cyclic phosphodiesterase 3A",SINGLE PROTEIN,Homo sapiens,PDE3A,Q14432,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL242,Estrogen receptor beta,SINGLE PROTEIN,Homo sapiens,ESR2,Q92731,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1997,Equilibrative nucleoside transporter 1,SINGLE PROTEIN,Homo sapiens,SLC29A1,Q99808,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1798,Cysteinyl leukotriene receptor 1,SINGLE PROTEIN,Homo sapiens,CYSLTR1,Q9Y271,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1824,Receptor tyrosine-protein kinase erbB-2,SINGLE PROTEIN,Homo sapiens,ERBB2,P04626,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1821,Muscarinic acetylcholine receptor M4,SINGLE PROTEIN,Homo sapiens,CHRM4,P08173,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL2035,Muscarinic acetylcholine receptor M5,SINGLE PROTEIN,Homo sapiens,CHRM5,P08912,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1942,Alpha-2B adrenergic receptor,SINGLE PROTEIN,Homo sapiens,ADRA2B,P18089,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1916,Alpha-2C adrenergic receptor,SINGLE PROTEIN,Homo sapiens,ADRA2C,P18825,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL245,Muscarinic acetylcholine receptor M3,SINGLE PROTEIN,Homo sapiens,CHRM3,P20309,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1850,D(1B) dopamine receptor,SINGLE PROTEIN,Homo sapiens,DRD5,P21918,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL246,Beta-3 adrenergic receptor,SINGLE PROTEIN,Homo sapiens,ADRB3,P13945,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1833,5-hydroxytryptamine receptor 2B,SINGLE PROTEIN,Homo sapiens,HTR2B,P41595,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL248,Neutrophil elastase,SINGLE PROTEIN,Homo sapiens,ELANE,P08246,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL2069,Thromboxane A2 receptor,SINGLE PROTEIN,Homo sapiens,TBXA2R,P21731,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1785,Endothelin receptor type B,SINGLE PROTEIN,Homo sapiens,EDNRB,P24530,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1835,Thromboxane-A synthase,SINGLE PROTEIN,Homo sapiens,TBXAS1,P24557,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL252,Endothelin-1 receptor,SINGLE PROTEIN,Homo sapiens,EDNRA,P25101,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL249,Substance-P receptor,SINGLE PROTEIN,Homo sapiens,TACR1,P25103,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL250,Platelet-activating factor receptor,SINGLE PROTEIN,Homo sapiens,PTAFR,P25105,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL251,Adenosine receptor A2a,SINGLE PROTEIN,Homo sapiens,ADORA2A,P29274,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL256,Adenosine receptor A3,SINGLE PROTEIN,Homo sapiens,ADORA3,P0DMS8,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL3157,B2 bradykinin receptor,SINGLE PROTEIN,Homo sapiens,BDKRB2,P30411,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL258,Tyrosine-protein kinase Lck,SINGLE PROTEIN,Homo sapiens,LCK,P06239,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL259,Melanocortin receptor 4,SINGLE PROTEIN,Homo sapiens,MC4R,P32245,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL2327,Substance-K receptor,SINGLE PROTEIN,Homo sapiens,TACR2,P21452,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL260,Mitogen-activated protein kinase 14,SINGLE PROTEIN,Homo sapiens,MAPK14,Q16539,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL3155,5-hydroxytryptamine receptor 7,SINGLE PROTEIN,Homo sapiens,HTR7,P34969,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL2064,Gamma-aminobutyric acid type B receptor subunit 1,SINGLE PROTEIN,Homo sapiens,GABBR1,Q9UBS5,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL264,Histamine H3 receptor,SINGLE PROTEIN,Homo sapiens,HRH3,Q9Y5N1,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1901,Cholecystokinin receptor type A,SINGLE PROTEIN,Homo sapiens,CCKAR,P32238,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL2107,C-X-C chemokine receptor type 4,SINGLE PROTEIN,Homo sapiens,CXCR4,P61073,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL2414,C-C chemokine receptor type 4,SINGLE PROTEIN,Homo sapiens,CCR4,P51679,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL274,C-C chemokine receptor type 5,SINGLE PROTEIN,Homo sapiens,CCR5,P51681,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1882,Neuronal acetylcholine receptor subunit alpha-4,SINGLE PROTEIN,Homo sapiens,CHRNA4,P43681,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL3253,Albumin,SINGLE PROTEIN,Homo sapiens,ALB,P02768,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL2193,Arylsulfatase A,SINGLE PROTEIN,Homo sapiens,ARSA,P15289,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL2434,C-X-C chemokine receptor type 2,SINGLE PROTEIN,Homo sapiens,CXCR2,P25025,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL2457,Polyunsaturated fatty acid lipoxygenase ALOX15B,SINGLE PROTEIN,Homo sapiens,ALOX15B,O15296,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1868,Vascular endothelial growth factor receptor 1,SINGLE PROTEIN,Homo sapiens,FLT1,P17948,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL2203,Motilin receptor,SINGLE PROTEIN,Homo sapiens,MLNR,O43193,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL2047,Bile acid receptor,SINGLE PROTEIN,Homo sapiens,NR1H4,Q96RI1,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL2472,Gamma-aminobutyric acid receptor subunit alpha-4,SINGLE PROTEIN,Homo sapiens,GABRA4,P48169,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL287,Sigma non-opioid intracellular receptor 1,SINGLE PROTEIN,Homo sapiens,SIGMAR1,Q99720,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1865,Protein deacetylase HDAC6,SINGLE PROTEIN,Homo sapiens,HDAC6,Q9UBN7,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL288,"3',5'-cyclic-AMP phosphodiesterase 4D",SINGLE PROTEIN,Homo sapiens,PDE4D,Q08499,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL289,Cytochrome P450 2D6,SINGLE PROTEIN,Homo sapiens,CYP2D6,P10635,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1980,Sodium channel protein type 5 subunit alpha,SINGLE PROTEIN,Homo sapiens,SCN5A,Q14524,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL298,Gastrin/cholecystokinin type B receptor,SINGLE PROTEIN,Homo sapiens,CCKBR,P32239,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL3251,Nuclear factor NF-kappa-B p105 subunit,SINGLE PROTEIN,Homo sapiens,NFKB1,P19838,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL299,Protein kinase C alpha type,SINGLE PROTEIN,Homo sapiens,PRKCA,P17252,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1841,Tyrosine-protein kinase Fyn,SINGLE PROTEIN,Homo sapiens,FYN,P06241,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1784,Glucagon-like peptide 1 receptor,SINGLE PROTEIN,Homo sapiens,GLP1R,P43220,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL3243,Receptor-type tyrosine-protein phosphatase C,SINGLE PROTEIN,Homo sapiens,PTPRC,P08575,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL321,Matrix metalloproteinase-9,SINGLE PROTEIN,Homo sapiens,MMP9,P14780,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL3019,Cytochrome P450 3A5,SINGLE PROTEIN,Homo sapiens,CYP3A5,P20815,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL3026,Gamma-aminobutyric acid receptor subunit alpha-3,SINGLE PROTEIN,Homo sapiens,GABRA3,P34903,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1075138,Tyrosyl-DNA phosphodiesterase 1,SINGLE PROTEIN,Homo sapiens,TDP1,Q9NUW8,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1075094,Nuclear factor erythroid 2-related factor 2,SINGLE PROTEIN,Homo sapiens,NFE2L2,Q16236,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1163125,Bromodomain-containing protein 4,SINGLE PROTEIN,Homo sapiens,BRD4,O60885,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1287617,UDP-glucuronosyltransferase 1A1,SINGLE PROTEIN,Homo sapiens,UGT1A1,P22309,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1293191,Transcriptional regulator ERG,SINGLE PROTEIN,Homo sapiens,ERG,P11308,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1293226,Lysine-specific demethylase 4E,SINGLE PROTEIN,Homo sapiens,KDM4E,B2RXH2,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1293232,Survival motor neuron protein,SINGLE PROTEIN,Homo sapiens,SMN1|SMN2,Q16637,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1293235,Prelamin-A/C,SINGLE PROTEIN,Homo sapiens,LMNA,P02545,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1293237,RecQ-like DNA helicase BLM,SINGLE PROTEIN,Homo sapiens,BLM,P54132,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1293255,15-hydroxyprostaglandin dehydrogenase [NAD(+)],SINGLE PROTEIN,Homo sapiens,HPGD,P15428,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1293278,Geminin,SINGLE PROTEIN,Homo sapiens,GMNN,O75496,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1293289,Bromodomain-containing protein 2,SINGLE PROTEIN,Homo sapiens,BRD2,P25440,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1293298,Peripheral myelin protein 22,SINGLE PROTEIN,Homo sapiens,PMP22,Q01453,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1293299,Histone-lysine N-methyltransferase 2A,SINGLE PROTEIN,Homo sapiens,KMT2A,Q03164,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1293317,Muscleblind-like protein 1,SINGLE PROTEIN,Homo sapiens,MBNL1,Q9NR56,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1697668,Solute carrier organic anion transporter family member 1B1,SINGLE PROTEIN,Homo sapiens,SLCO1B1,Q9Y6L6,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1741193,Chromobox protein homolog 1,SINGLE PROTEIN,Homo sapiens,CBX1,P83916,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1741209,ATPase family AAA domain-containing protein 5,SINGLE PROTEIN,Homo sapiens,ATAD5,Q96QE3,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1741220,Bromodomain adjacent to zinc finger domain protein 2B,SINGLE PROTEIN,Homo sapiens,BAZ2B,Q9UIF8,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1743121,Solute carrier organic anion transporter family member 1B3,SINGLE PROTEIN,Homo sapiens,SLCO1B3,Q9NPD5,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1743124,Solute carrier organic anion transporter family member 2B1,SINGLE PROTEIN,Homo sapiens,SLCO2B1,O94956,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1743128,ATP-binding cassette sub-family C member 4,SINGLE PROTEIN,Homo sapiens,ABCC4,O15439,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1743316,UDP-glucuronosyltransferase 1A6,SINGLE PROTEIN,Homo sapiens,UGT1A6,P19224,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1743319,UDP-glucuronosyltransferase 1A9,SINGLE PROTEIN,Homo sapiens,UGT1A9,O60656,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1795085,Ataxin-2,SINGLE PROTEIN,Homo sapiens,ATXN2,Q99700,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1795087,Ubiquitin carboxyl-terminal hydrolase 1,SINGLE PROTEIN,Homo sapiens,USP1,O94782,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1795184,Protein polybromo-1,SINGLE PROTEIN,Homo sapiens,PBRM1,Q86U86,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1795185,Bromodomain testis-specific protein,SINGLE PROTEIN,Homo sapiens,BRDT,Q58F21,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL1795186,Bromodomain-containing protein 3,SINGLE PROTEIN,Homo sapiens,BRD3,Q15059,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL2007625,Isocitrate dehydrogenase [NADP] cytoplasmic,SINGLE PROTEIN,Homo sapiens,IDH1,O75874,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL2093861,Menin/Histone-lysine N-methyltransferase MLL,PROTEIN-PROTEIN INTERACTION,Homo sapiens,KMT2A|MEN1,O00255|Q03164,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL2093872,GABA-A receptor; anion channel,PROTEIN COMPLEX GROUP,Homo sapiens,GABRA1|GABRA2|GABRA3|GABRA4|GABRA5|GABRA6|GABRB1|GABRB2|GABRB3|GABRD|GABRE|GABRG1|GABRG2|GABRG3|GABRP|GABRQ,O00591|O14764|P14867|P18505|P18507|P28472|P31644|P34903|P47869|P47870|P48169|P78334|Q16445|Q8N1C3|Q99928|Q9UN88,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL2094120,GABA-A receptor; alpha-3/beta-3/gamma-2,PROTEIN COMPLEX,Homo sapiens,GABRA3|GABRB3|GABRG2,P18507|P28472|P34903,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL2094121,GABA-A receptor; alpha-1/beta-3/gamma-2,PROTEIN COMPLEX,Homo sapiens,GABRA1|GABRB3|GABRG2,P14867|P18507|P28472,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL2094122,GABA-A receptor; alpha-5/beta-3/gamma-2,PROTEIN COMPLEX,Homo sapiens,GABRA5|GABRB3|GABRG2,P18507|P28472|P31644,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL2094130,GABA-A receptor; alpha-2/beta-3/gamma-2,PROTEIN COMPLEX,Homo sapiens,GABRA2|GABRB3|GABRG2,P18507|P28472|P47869,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL2095172,GABA-A receptor; alpha-1/beta-2/gamma-2,PROTEIN COMPLEX,Homo sapiens,GABRA1|GABRB2|GABRG2,P14867|P18507|P47870,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL2095185,Cholecystokinin receptor,PROTEIN FAMILY,Homo sapiens,CCKAR|CCKBR,P32238|P32239,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL2095190,GABA-A receptor; alpha-6/beta-3/gamma-2,PROTEIN COMPLEX,Homo sapiens,GABRA6|GABRB3|GABRG2,P18507|P28472|Q16445,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL2095229,Voltage-gated L-type calcium channel,PROTEIN FAMILY,Homo sapiens,CACNA1C|CACNA1D|CACNA1F|CACNA1S,O60840|Q01668|Q13698|Q13936,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL2096682,"Sodium channel alpha subunits; brain (Types I, II, III)",PROTEIN FAMILY,Homo sapiens,SCN1A|SCN2A|SCN3A,P35498|Q99250|Q9NY46,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL2111413,GABA A receptor alpha-2/beta-2/gamma-2,PROTEIN COMPLEX,Homo sapiens,GABRA2|GABRB2|GABRG2,P18507|P47869|P47870,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL2111339,GABA A receptor alpha-3/beta-2/gamma-2,PROTEIN COMPLEX,Homo sapiens,GABRA3|GABRB2|GABRG2,P18507|P34903|P47870,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL2111370,GABA A receptor alpha-6/beta-2/gamma-2,PROTEIN COMPLEX,Homo sapiens,GABRA6|GABRB2|GABRG2,P18507|P47870|Q16445,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL2111392,GABA A receptor alpha-1/beta-1/gamma-2,PROTEIN COMPLEX,Homo sapiens,GABRA1|GABRB1|GABRG2,P14867|P18505|P18507,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL2367379,Liver microsome,TISSUE,Homo sapiens,,,data/raw/benzo_class/chembl/benzo-target-0-dfd4b16c855e9a14.json
+CHEMBL402,3-hydroxy-3-methylglutaryl-coenzyme A reductase,SINGLE PROTEIN,Homo sapiens,HMGCR,P04035,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL4794,Transient receptor potential cation channel subfamily V member 1,SINGLE PROTEIN,Homo sapiens,TRPV1,Q8NER1,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL4777,Neuropeptide Y receptor type 1,SINGLE PROTEIN,Homo sapiens,NPY1R,P25929,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL4018,Neuropeptide Y receptor type 2,SINGLE PROTEIN,Homo sapiens,NPY2R,P49146,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL4071,Cathepsin G,SINGLE PROTEIN,Homo sapiens,CTSG,P08311,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL3426,5-hydroxytryptamine receptor 5A,SINGLE PROTEIN,Homo sapiens,HTR5A,P47898,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL3371,5-hydroxytryptamine receptor 6,SINGLE PROTEIN,Homo sapiens,HTR6,P50406,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL4607,Type-2 angiotensin II receptor,SINGLE PROTEIN,Homo sapiens,AGTR2,P50052,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL4069,Corticotropin-releasing factor receptor 2,SINGLE PROTEIN,Homo sapiens,CRHR2,Q13324,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL3582,Protein kinase C epsilon type,SINGLE PROTEIN,Homo sapiens,PRKCE,Q02156,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL4644,Melanocortin receptor 3,SINGLE PROTEIN,Homo sapiens,MC3R,P41968,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL4608,Melanocortin receptor 5,SINGLE PROTEIN,Homo sapiens,MC5R,P33032,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL4308,B1 bradykinin receptor,SINGLE PROTEIN,Homo sapiens,BDKRB1,P46663,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL4302,ATP-dependent translocase ABCB1,SINGLE PROTEIN,Homo sapiens,ABCB1,P08183,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL5112,Gamma-aminobutyric acid receptor subunit alpha-5,SINGLE PROTEIN,Homo sapiens,GABRA5,P31644,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL3878,"Rod cGMP-specific 3',5'-cyclic phosphodiesterase subunit alpha",SINGLE PROTEIN,Homo sapiens,PDE6A,P16499,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL4616,Growth hormone secretagogue receptor type 1,SINGLE PROTEIN,Homo sapiens,GHSR,Q92847,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL4029,C-X-C chemokine receptor type 1,SINGLE PROTEIN,Homo sapiens,CXCR1,P25024,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL4015,C-C chemokine receptor type 2,SINGLE PROTEIN,Homo sapiens,CCR2,P41597,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL4801,Caspase-1,SINGLE PROTEIN,Homo sapiens,CASP1,P29466,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL4040,Mitogen-activated protein kinase 1,SINGLE PROTEIN,Homo sapiens,MAPK1,P28482,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL3385,Mitogen-activated protein kinase 3,SINGLE PROTEIN,Homo sapiens,MAPK3,P27361,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL3401,Nuclear receptor subfamily 1 group I member 2,SINGLE PROTEIN,Homo sapiens,NR1I2,O75469,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL3257,Aldehyde oxidase,SINGLE PROTEIN,Homo sapiens,AOX1,Q06278,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL4445,Protein phosphatase 3 catalytic subunit alpha,SINGLE PROTEIN,Homo sapiens,PPP3CA,Q08209,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL3356,Cytochrome P450 1A2,SINGLE PROTEIN,Homo sapiens,CYP1A2,P05177,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL4285,Alpha-1-acid glycoprotein 1,SINGLE PROTEIN,Homo sapiens,ORM1,P02763,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL4956,Gamma-aminobutyric acid receptor subunit alpha-2,SINGLE PROTEIN,Homo sapiens,GABRA2,P47869,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL4123,Neurotensin receptor type 1,SINGLE PROTEIN,Homo sapiens,NTSR1,P30989,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL3397,Cytochrome P450 2C9,SINGLE PROTEIN,Homo sapiens,CYP2C9,P11712,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL3622,Cytochrome P450 2C19,SINGLE PROTEIN,Homo sapiens,CYP2C19,P33261,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL332,Interstitial collagenase,SINGLE PROTEIN,Homo sapiens,MMP1,P03956,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL340,Cytochrome P450 3A4,SINGLE PROTEIN,Homo sapiens,CYP3A4,P08684,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL5281,Cytochrome P450 2E1,SINGLE PROTEIN,Homo sapiens,CYP2E1,P05181,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL5282,Cytochrome P450 2A6,SINGLE PROTEIN,Homo sapiens,CYP2A6,P11509,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL3797,Serine-protein kinase ATM,SINGLE PROTEIN,Homo sapiens,ATM,Q13315,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL372,Homo sapiens,ORGANISM,Homo sapiens,,,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL614058,Caco-2,CELL-LINE,Homo sapiens,,,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL612519,Daoy,CELL-LINE,Homo sapiens,,,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL614629,Ramos,CELL-LINE,Homo sapiens,,,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL614905,SF-126,CELL-LINE,Homo sapiens,,,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL614906,SF-188,CELL-LINE,Homo sapiens,,,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL614910,SH-SY5Y,CELL-LINE,Homo sapiens,,,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL614476,D283 Med,CELL-LINE,Homo sapiens,,,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL614478,D341 cell line,CELL-LINE,Homo sapiens,,,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL614818,HEK293,CELL-LINE,Homo sapiens,,,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL395,HepG2,CELL-LINE,Homo sapiens,,,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL397,Jurkat,CELL-LINE,Homo sapiens,,,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL4383,Gastric inhibitory polypeptide receptor,SINGLE PROTEIN,Homo sapiens,GIPR,P48546,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL4261,Hypoxia-inducible factor 1-alpha,SINGLE PROTEIN,Homo sapiens,HIF1A,Q16665,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL5144,Vasoactive intestinal polypeptide receptor 1,SINGLE PROTEIN,Homo sapiens,VIPR1,P32241,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL4681,Aldo-keto reductase family 1 member C3,SINGLE PROTEIN,Homo sapiens,AKR1C3,P42330,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL3785,Hydroxycarboxylic acid receptor 2,SINGLE PROTEIN,Homo sapiens,HCAR2,Q8TDS4,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL3491,Cytochrome P450 2J2,SINGLE PROTEIN,Homo sapiens,CYP2J2,P51589,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL4370,UDP-glucuronosyltransferase 2B7,SINGLE PROTEIN,Homo sapiens,UGT2B7,P16662,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL4159,3-hydroxyacyl-CoA dehydrogenase type-2,SINGLE PROTEIN,Homo sapiens,HSD17B10,Q99714,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL5500,Histone acetyltransferase KAT2B,SINGLE PROTEIN,Homo sapiens,KAT2B,Q92831,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL5501,Histone acetyltransferase KAT2A,SINGLE PROTEIN,Homo sapiens,KAT2A,Q92830,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL5391,DNA polymerase iota,SINGLE PROTEIN,Homo sapiens,POLI,Q9UNA4,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL5162,Neuropeptide S receptor,SINGLE PROTEIN,Homo sapiens,NPSR1,Q6W5P4,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL5685,Solute carrier family 22 member 1,SINGLE PROTEIN,Homo sapiens,SLC22A1,O15245,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL5747,CREB-binding protein,SINGLE PROTEIN,Homo sapiens,CREBBP,Q92793,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL5748,ATP-binding cassette sub-family C member 2,SINGLE PROTEIN,Homo sapiens,ABCC2,Q92887,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL5847,Aldo-keto reductase family 1 member C2,SINGLE PROTEIN,Homo sapiens,AKR1C2,P52895,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL5896,Lysine-specific demethylase 4A,SINGLE PROTEIN,Homo sapiens,KDM4A,O75164,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL5619,DNA repair nuclease/redox regulator APEX1,SINGLE PROTEIN,Homo sapiens,APEX1,P27695,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL5742,Translocator protein,SINGLE PROTEIN,Homo sapiens,TSPO,P30536,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL5905,Aldo-keto reductase family 1 member C1,SINGLE PROTEIN,Homo sapiens,AKR1C1,Q04828,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL613690,Hepatocyte,CELL-LINE,Homo sapiens,,,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL613373,Liver microsomes,SUBCELLULAR,Homo sapiens,,,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL613416,Blood,TISSUE,Homo sapiens,,,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL613419,Liver,TISSUE,Homo sapiens,,,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL613424,Plasma,TISSUE,Homo sapiens,,,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL613427,Zone of skin,TISSUE,Homo sapiens,,,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL6020,Bile salt export pump,SINGLE PROTEIN,Homo sapiens,ABCB11,O95342,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL6175,Lysine-specific demethylase 4C,SINGLE PROTEIN,Homo sapiens,KDM4C,Q9H3R0,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL6032,Histone-lysine N-methyltransferase EHMT2,SINGLE PROTEIN,Homo sapiens,EHMT2,Q96KQ7,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL5918,ATP-binding cassette sub-family C member 3,SINGLE PROTEIN,Homo sapiens,ABCC3,O15438,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL6196,UDP-glucuronosyltransferase 2B4,SINGLE PROTEIN,Homo sapiens,UGT2B4,P06133,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL6160,UDP-glucuronosyltransferase 2B10,SINGLE PROTEIN,Homo sapiens,UGT2B10,P36537,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL3638324,G-prodeshotein coupled receptor 4,SINGLE PROTEIN,Homo sapiens,GPR4,P46093,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL3713916,G-protein coupled receptor 68,SINGLE PROTEIN,Homo sapiens,GPR68,Q15743,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL3714081,G-protein coupled receptor 65,SINGLE PROTEIN,Homo sapiens,GPR65,Q8IYL9,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL4523507,Deoxynucleoside triphosphate triphosphohydrolase SAMHD1,SINGLE PROTEIN,Homo sapiens,SAMHD1,Q9Y3Z3,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL4523641,Gamma-aminobutyric acid receptor subunit alpha-5/beta-2/gamma-2,PROTEIN COMPLEX,Homo sapiens,GABRA5|GABRB2|GABRG2,P18507|P31644|P47870,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json
+CHEMBL5303741,Gamma-aminobutyric acid receptor subunit alpha-1/alpha-2/beta-2/gamma-2,PROTEIN COMPLEX,Homo sapiens,GABRA1|GABRA2|GABRB2|GABRG2,P14867|P18507|P47869|P47870,data/raw/benzo_class/chembl/benzo-target-150-d29f3bdaac3bf19d.json

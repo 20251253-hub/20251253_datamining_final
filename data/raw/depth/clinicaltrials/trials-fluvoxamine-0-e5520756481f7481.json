@@ -1,0 +1,4828 @@
+{
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03222570",
+          "briefTitle": "An Adaptive Algorithm-Based Approach to Treatment for Adolescent Depression"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2018-02-26"
+          },
+          "completionDateStruct": {
+            "date": "2024-04-28"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Depressive Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 90
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Interpersonal Psychotherapy for Depressed Adolescents"
+            },
+            {
+              "name": "Selective Serotonin Reuptake Inhibitor"
+            },
+            {
+              "name": "Usual Care"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06232109",
+          "briefTitle": "Drug-Drug Interaction of ASN51 With Fluvoxamine, Itraconazole and Paroxetine in Healthy Subjects"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2024-02-22"
+          },
+          "completionDateStruct": {
+            "date": "2024-07-03"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Drug Drug Interaction"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 50
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Fluvoxamine"
+            },
+            {
+              "name": "Itraconazole"
+            },
+            {
+              "name": "Paroxetine"
+            },
+            {
+              "name": "ASN51"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02977299",
+          "briefTitle": "Comparative Effectiveness Research Trial for Antidepressant Incomplete and Non-responders With TRD"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2017-07-13"
+          },
+          "completionDateStruct": {
+            "date": "2022-04-24"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Treatment Resistant Major Depressive Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 278
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Aripiprazole"
+            },
+            {
+              "name": "Repetitive transcranial magnetic stimulation (rTMS)"
+            },
+            {
+              "name": "Venlafaxine XR"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02023567",
+          "briefTitle": "Objective Diagnostic Markers and Personalized Intervention in MDD Patients"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2013-11"
+          },
+          "completionDateStruct": {
+            "date": "2016-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Depressive Disorder, Major"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 2400
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "SSRIs"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04510194",
+          "briefTitle": "COVID-OUT: Early Outpatient Treatment for SARS-CoV-2 Infection (COVID-19)"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2021-01-01"
+          },
+          "completionDateStruct": {
+            "date": "2022-12-14"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Covid19",
+            "SARS-CoV Infection"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 1323
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Metformin"
+            },
+            {
+              "name": "Placebo"
+            },
+            {
+              "name": "Fluvoxamine"
+            },
+            {
+              "name": "Ivermectin"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06821698",
+          "briefTitle": "To Determine the Effect of KP-001 on Rosuvastatin, Caffeine PK and the Effect of Fluvoxamine on KP-001 PK in Volunteers"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2025-02-13"
+          },
+          "completionDateStruct": {
+            "date": "2025-05-20"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healty Volunteers"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 38
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "KP-001"
+            },
+            {
+              "name": "Rosuvastatin calcium10mg"
+            },
+            {
+              "name": "Caffeine citrate"
+            },
+            {
+              "name": "Fluvoxamine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04923425",
+          "briefTitle": "Gustatory Modulators Among a Sample of Depressed Egyptian Adults Under Anti-depressants Therapy"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2020-02-22"
+          },
+          "completionDateStruct": {
+            "date": "2020-10-07"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Taste Disorders"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL",
+          "enrollmentInfo": {
+            "count": 30
+          }
+        },
+        "armsInterventionsModule": {}
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01700270",
+          "briefTitle": "Pharmacokinetic Drug-drug Interaction Study of Dovitinib (TKI258) in Patients With Advanced Solid Tumors."
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2013-05"
+          },
+          "completionDateStruct": {
+            "date": "2014-08"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Advanced Solid Tumors, Excluding Breast Cancer"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 45
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "dovitinib (TKI258)"
+            },
+            {
+              "name": "fluvoxamine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05890586",
+          "briefTitle": "ACTIV-6: COVID-19 Study of Repurposed Medications - Arm B (Fluvoxamine)"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2021-06-08"
+          },
+          "completionDateStruct": {
+            "date": "2022-09-04"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Covid19"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 1331
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Fluvoxamine"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04478513",
+          "briefTitle": "A Study to Assess the Effect of Fluvoxamine and Smoking on Pharmacokinetics ( the Movement of Drugs Within the Body) of AZD4635 in Healthy Volunteers"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2020-07-21"
+          },
+          "completionDateStruct": {
+            "date": "2020-12-23"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy Volunteer/DDI Study"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 28
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "AZD4635"
+            },
+            {
+              "name": "Fluvoxamine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06659094",
+          "briefTitle": "Reducing Maximal Support in OCD: Efficacy of Stepped-Care Online CBT"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2023-08-21"
+          },
+          "completionDateStruct": {
+            "date": "2025-12-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Obsessive Compulsive Disorder (OCD)"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 95
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "stepped-care Internet-based cognitive behavioral therapy(SC-ICBT)"
+            },
+            {
+              "name": "Cognitive Behavioral Group Therapy (CBGT)"
+            },
+            {
+              "name": "conventional medical treatment (TAU)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00000389",
+          "briefTitle": "Treatment for Anxiety in Children"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "1996-10"
+          },
+          "completionDateStruct": {
+            "date": "1999-11"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Obsessive-Compulsive Disorder",
+            "Anxiety Disorders",
+            "Generalized Anxiety Disorder",
+            "Social Phobia",
+            "Separation Anxiety"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ]
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Fluvoxamine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04342663",
+          "briefTitle": "A Double-blind, Placebo-controlled Clinical Trial of Fluvoxamine for Symptomatic Individuals With COVID-19 Infection"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2020-04-10"
+          },
+          "completionDateStruct": {
+            "date": "2020-12-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "COVID 19",
+            "Coronavirus"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 152
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Fluvoxamine"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02893371",
+          "briefTitle": "Longitudinal Comparative Effectiveness of Bipolar Disorder Therapies"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2016-09"
+          },
+          "completionDateStruct": {
+            "date": "2019-06-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Bipolar Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL",
+          "enrollmentInfo": {
+            "count": 1037352
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Lithium Carbonate"
+            },
+            {
+              "name": "Lamotrigine"
+            },
+            {
+              "name": "Valproic Acid"
+            },
+            {
+              "name": "Oxcarbazepine"
+            },
+            {
+              "name": "Carbamazepine"
+            },
+            {
+              "name": "Ziprasidone"
+            },
+            {
+              "name": "Risperidone"
+            },
+            {
+              "name": "Quetiapine"
+            },
+            {
+              "name": "Olanzapine"
+            },
+            {
+              "name": "Aripiprazole"
+            },
+            {
+              "name": "Fluoxetine / Olanzapine"
+            },
+            {
+              "name": "Haloperidol"
+            },
+            {
+              "name": "Perphenazine"
+            },
+            {
+              "name": "Clozapine"
+            },
+            {
+              "name": "Asenapine"
+            },
+            {
+              "name": "Lurasidone"
+            },
+            {
+              "name": "Paliperidone"
+            },
+            {
+              "name": "Mirtazapine"
+            },
+            {
+              "name": "Bupropion"
+            },
+            {
+              "name": "Desvenlafaxine"
+            },
+            {
+              "name": "Duloxetine"
+            },
+            {
+              "name": "Venlafaxine"
+            },
+            {
+              "name": "Citalopram"
+            },
+            {
+              "name": "Escitalopram"
+            },
+            {
+              "name": "Fluoxetine"
+            },
+            {
+              "name": "Fluvoxamine"
+            },
+            {
+              "name": "Paroxetine"
+            },
+            {
+              "name": "Sertraline"
+            },
+            {
+              "name": "Vilazodone"
+            },
+            {
+              "name": "Doxepin"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05148169",
+          "briefTitle": "A Pilot Study on Effect of add-on Sulforaphane to SSRIs and Application of Niacin Skin Flush Response Test in Major Depressive Disorder"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2020-01-01"
+          },
+          "completionDateStruct": {
+            "date": "2022-12-31"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Major Depressive Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 150
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "SSRIs"
+            },
+            {
+              "name": "SSRI plus Sulforaphane"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05889234",
+          "briefTitle": "Multimodal Magnetic Resonance Imaging-based Study of Electroconvulsive Efficacy Prediction in Adolescents With Depression: a Multicenter Prospective Cohort Study"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2023-11-06"
+          },
+          "completionDateStruct": {
+            "date": "2026-01-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Major Depressive Disorder",
+            "Magnetic Resonance Imaging",
+            "Electroconvulsive Therapy"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL",
+          "enrollmentInfo": {
+            "count": 180
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Modified Electroconvulsive Therapy"
+            },
+            {
+              "name": "Conventional pharmacotherapy"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05874037",
+          "briefTitle": "Fluvoxamine for Long COVID-19"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2023-05-15"
+          },
+          "completionDateStruct": {
+            "date": "2025-03-15"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Long COVID"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2",
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 191
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Fluvoxamine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00157547",
+          "briefTitle": "Quantitative EEG (QEEG) as a Predictor of Treatment Outcome in Depression"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2003-04"
+          },
+          "completionDateStruct": {
+            "date": "2006-08"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Major Depressive Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 95
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Selective serotonin reuptake inhibitors (SSRI)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04885530",
+          "briefTitle": "ACTIV-6: COVID-19 Study of Repurposed Medications"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2021-06-08"
+          },
+          "completionDateStruct": {
+            "date": "2024-04-29"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Covid19"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 10956
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Ivermectin"
+            },
+            {
+              "name": "Fluvoxamine"
+            },
+            {
+              "name": "Fluticasone"
+            },
+            {
+              "name": "Placebo"
+            },
+            {
+              "name": "Montelukast"
+            },
+            {
+              "name": "Metformin"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00012584",
+          "briefTitle": "Treatment of Youth With ADHD and Anxiety"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2000-11"
+          },
+          "completionDateStruct": {
+            "date": "2002-05"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Attention Deficit Hyperactivity Disorder",
+            "Anxiety, Separation",
+            "Social Phobia",
+            "Generalized Anxiety Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 120
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "methylphenidate"
+            },
+            {
+              "name": "fluvoxamine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05264142",
+          "briefTitle": "Risk of CYP2C19 Phenoconversion in Healthy Volunteers With Rapid, Normal, and Intermediate Predicted Metabolizers' Status"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2022-04-01"
+          },
+          "completionDateStruct": {
+            "date": "2023-08-31"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 45
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Voriconazole 200mg"
+            },
+            {
+              "name": "FluvoxaMINE 50 Mg Oral Tablet"
+            },
+            {
+              "name": "Omeprazole 10 MG Oral Tablet"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05528224",
+          "briefTitle": "Effect of SC-ICBT for Adults With OCD：A Three-Arm Randomized Controlled Trial"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2022-09-01"
+          },
+          "completionDateStruct": {
+            "date": "2024-03-31"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Obsessive-Compulsive Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 46
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "stepped-care Internet-based cognitive behavioral therapy(SC-ICBT)"
+            },
+            {
+              "name": "Cognitive Behavioral Group Therapy (CBGT)"
+            },
+            {
+              "name": "conventional medical treatment (TAU)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05087381",
+          "briefTitle": "Randomized-controlled Trial of the Effectiveness of COVID-19 Early Treatment in Community"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2021-10-01"
+          },
+          "completionDateStruct": {
+            "date": "2022-06-21"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Treatment Efficacy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 1200
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "FluvoxaMINE Maleate 50 MG"
+            },
+            {
+              "name": "Fluvoxamine, Bromhexine"
+            },
+            {
+              "name": "Fluvoxamine, Cyproheptadine"
+            },
+            {
+              "name": "Niclosamide Pill"
+            },
+            {
+              "name": "Niclosamide, Bromhexine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02191358",
+          "briefTitle": "YouScript IMPACT Registry"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2014-10"
+          },
+          "completionDateStruct": {
+            "date": "2015-08"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Adverse Drug Events",
+            "Adverse Drug Reactions",
+            "Drug Interaction Potentiation",
+            "Drug Metabolism, Poor, CYP2D6-RELATED",
+            "Drug Metabolism, Poor, CYP2C19-RELATED",
+            "Cytochrome P450 Enzyme Deficiency",
+            "Cytochrome P450 CYP2D6 Enzyme Deficiency",
+            "Cytochrome P450 CYP2C9 Enzyme Deficiency",
+            "Cytochrome P450 CYP2C19 Enzyme Deficiency",
+            "Cytochrome P450 CYP3A Enzyme Deficiency",
+            "Poor Metabolizer Due to Cytochrome P450 CYP2C9 Variant",
+            "Poor Metabolizer Due to Cytochrome P450 CYP2C19 Variant",
+            "Poor Metabolizer Due to Cytochrome P450 CYP2D6 Variant"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL",
+          "enrollmentInfo": {
+            "count": 800
+          }
+        },
+        "armsInterventionsModule": {}
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01796132",
+          "briefTitle": "Antidepressants During Pregnancy and Lactation: Pharmacokinetics and Clinical Implications"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2012-08"
+          },
+          "completionDateStruct": {
+            "date": "2018-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Depressive Disorder",
+            "Lactation"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 500
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "SSRI/SNRI"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05888207",
+          "briefTitle": "A Study to Assess the Effects of Fluvoxamine on Savolitinib Exposure in Healthy Male Subjects"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2023-06-02"
+          },
+          "completionDateStruct": {
+            "date": "2023-08-17"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy Male Subjects"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 16
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Savolitinib"
+            },
+            {
+              "name": "Fluvoxamine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05588102",
+          "briefTitle": "Electronic Training of Elderly Depression With Cognitive Impairment"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2021-05-18"
+          },
+          "completionDateStruct": {
+            "date": "2023-08-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Geriatric Depression",
+            "Cognitive Impairment"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 128
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Selective Serotonin Reuptake Inhibitor（SSRIs，Fluoxetine, paroxetine, fluvoxamine, sertraline, citalopram, escitalopram）"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03321526",
+          "briefTitle": "A Study to Compare the Efficacy, Safety, and Tolerability of JNJ-42847922 Versus Quetiapine Extended-Release as Adjunctive Therapy to Antidepressants in Adult Participants With Major Depressive Disorder Who Have Responded Inadequately to Antidepressant Therapy"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2017-12-12"
+          },
+          "completionDateStruct": {
+            "date": "2019-06-27"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Depressive Disorder, Major"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 107
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "JNJ-42847922"
+            },
+            {
+              "name": "Placebo Matching to JNJ-42847922"
+            },
+            {
+              "name": "Quetiapine XR"
+            },
+            {
+              "name": "Placebo Matching to Quetiapine XR"
+            },
+            {
+              "name": "Selective Serotonin Reuptake Inhibitor (SSRI)"
+            },
+            {
+              "name": "Serotonin-Norepinephrine Reuptake Inhibitor (SNRI)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00175981",
+          "briefTitle": "Interaction Between Fluvoxamine and Sildenafil"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2003-02"
+          },
+          "completionDateStruct": {
+            "date": "2004-11"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 12
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "sildenafil, fluvoxamine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03634345",
+          "briefTitle": "Drug Drug Interaction Study Evaluating the Effect of Fluvoxamine or Fluconazole on PK and Safety of PF-04965842."
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2018-09-12"
+          },
+          "completionDateStruct": {
+            "date": "2018-12-13"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Dermatitis, Atopic"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 24
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Period 1 - Day 1: PF-04965842 administered"
+            },
+            {
+              "name": "Period 2: Cohort 1: Fluvoxamine & PF-04965842"
+            },
+            {
+              "name": "Period 2: Cohort 2: Fluconazole & PF-04965842"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00353028",
+          "briefTitle": "Fluvoxamine Maleate in the Treatment of Depression/Depressive State : A Post-marketing Clinical Study in Children and Adolescents"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2006-10"
+          },
+          "completionDateStruct": {
+            "date": "2009-07"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Major Depressive Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 90
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Fluvoxamine maleate"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03534063",
+          "briefTitle": "Implementing Genomics in Practice (IGNITE): CYP2D6 Genotype-Guided Pain Management in Patients Undergoing Arthroplasty Surgery"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2018-06-07"
+          },
+          "completionDateStruct": {
+            "date": "2020-04-29"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Pain, Postoperative"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 260
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "CYP2D6-guided opioid therapy"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01831440",
+          "briefTitle": "Pharmacotherapy and Psychotherapy for MDD After Remission on Psychology and Neuroimaging"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2011-01"
+          },
+          "completionDateStruct": {
+            "date": "2014-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Depressive Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 200
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "medicine combined CBT"
+            },
+            {
+              "name": "medicine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03511118",
+          "briefTitle": "Pharmacokinetics and Safety of Commonly Used Drugs in Lactating Women and Breastfed Infants"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2018-10-04"
+          },
+          "completionDateStruct": {
+            "date": "2028-07-31"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Lactating Women on Select DOI",
+            "Breastfed Infants of Mothers on Select DOI"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL",
+          "enrollmentInfo": {
+            "count": 1600
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Tranexamic acid (TXA)"
+            },
+            {
+              "name": "labetalol"
+            },
+            {
+              "name": "metformin"
+            },
+            {
+              "name": "nifedipine"
+            },
+            {
+              "name": "clindamycin"
+            },
+            {
+              "name": "oxycodone"
+            },
+            {
+              "name": "azithromycin"
+            },
+            {
+              "name": "escitalopram"
+            },
+            {
+              "name": "sertraline"
+            },
+            {
+              "name": "ondansetron"
+            },
+            {
+              "name": "Ciprofloxacin"
+            },
+            {
+              "name": "Doxycycline"
+            },
+            {
+              "name": "Levofloxacin"
+            },
+            {
+              "name": "Methylphenidate"
+            },
+            {
+              "name": "Sumatriptan"
+            },
+            {
+              "name": "Citalopram"
+            },
+            {
+              "name": "Cyclobenzaprine"
+            },
+            {
+              "name": "Furosemide"
+            },
+            {
+              "name": "Gabapentin"
+            },
+            {
+              "name": "Hydrochlorothiazide"
+            },
+            {
+              "name": "Hydroxyurea"
+            },
+            {
+              "name": "Rosuvastatin"
+            },
+            {
+              "name": "Topiramate"
+            },
+            {
+              "name": "Trazodone"
+            },
+            {
+              "name": "Valganciclovir"
+            },
+            {
+              "name": "Venlafaxine"
+            },
+            {
+              "name": "Verapamil"
+            },
+            {
+              "name": "Remdesivir"
+            },
+            {
+              "name": "Anakinra"
+            },
+            {
+              "name": "Tocilizumab"
+            },
+            {
+              "name": "Fluvoxamine"
+            },
+            {
+              "name": "Amoxicillin"
+            },
+            {
+              "name": "Bupropion"
+            },
+            {
+              "name": "Duloxetine"
+            },
+            {
+              "name": "Hydrocodone"
+            },
+            {
+              "name": "Levetiracetam"
+            },
+            {
+              "name": "Paroxetine"
+            },
+            {
+              "name": "Buprenorphine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03219008",
+          "briefTitle": "Multi-Dimensional Diagnosis,Individualized Therapy,and Management Technique for Major Depressive Disorder:Based on Clinical and Pathological Characteristics"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2017-08-01"
+          },
+          "completionDateStruct": {
+            "date": "2020-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Depressive Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 800
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Fluoxetine"
+            },
+            {
+              "name": "fluoxetine + cognitive-behavioral treatment（CBT）"
+            },
+            {
+              "name": "fluoxetine + Amfebutamone"
+            },
+            {
+              "name": "physical treatment+fluoxetine+amfebutamone"
+            },
+            {
+              "name": "Fluvoxamine"
+            },
+            {
+              "name": "Lithium+fluvoxamine"
+            },
+            {
+              "name": "fluvoxamine + lithium + physical therapy"
+            },
+            {
+              "name": "Cognitive behavior treatment +fluvoxamine"
+            },
+            {
+              "name": "Mirtazapine/SNRIs"
+            },
+            {
+              "name": "mirtazapine+ Cognitive behavior treatment"
+            },
+            {
+              "name": "mirtazapine + SNRIs"
+            },
+            {
+              "name": "mirtazapine + SNRIs + physical therapy"
+            },
+            {
+              "name": "TAU(treat as usual)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01908296",
+          "briefTitle": "Study to Evaluate the Effect of Multiple-dose of Fluvoxamine on the Plasma Concentration of Quetiapine (FK949E) in Healthy Male Volunteers"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2011-07"
+          },
+          "completionDateStruct": {
+            "date": "2011-08"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy",
+            "Pharmacokinetics of Quetiapine"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 24
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "FK949E"
+            },
+            {
+              "name": "fluvoxamine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01707407",
+          "briefTitle": "A Phase 1 Open-Label Study to Evaluate the Effect of CYP450 and P-gp Inhibition and Induction on the Pharmacokinetics of Pomalidomide (CC-4047) in Healthy Male Subjects"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2012-09-01"
+          },
+          "completionDateStruct": {
+            "date": "2012-11-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Pharmacology, Clinical",
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 32
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Pomalidomide"
+            },
+            {
+              "name": "Ketoconazole"
+            },
+            {
+              "name": "Fluvoxamine"
+            },
+            {
+              "name": "Carbamazepine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07359482",
+          "briefTitle": "sElective Serotonin reuPtake inhibitoRs In posT-covid After COVID-19"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2026-06-04"
+          },
+          "completionDateStruct": {
+            "date": "2028-05-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Post-COVID",
+            "POST-Covid 19",
+            "Post-COVID Conditions"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 160
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Fluvoxamine"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01944657",
+          "briefTitle": "Supplemental Transcranial Magnetic Stimulation (TMS) vs. Standard Medication Monotherapy for Treating Major Depression: An Exploratory Field Study"
+        },
+        "statusModule": {
+          "overallStatus": "WITHDRAWN",
+          "startDateStruct": {
+            "date": "2013-09"
+          },
+          "completionDateStruct": {
+            "date": "2015-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "1. Major Depressive Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 0
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Supplemental TMS"
+            },
+            {
+              "name": "Standard Medication Monotherapy"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02022709",
+          "briefTitle": "Efficacy of Exposure and Response Prevention(ERP) and SSRIs in Chinese OCD Patients"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2014-01"
+          },
+          "completionDateStruct": {
+            "date": "2018-03-13"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Obsessive-Compulsive Disorder",
+            "Anxiety Disorders",
+            "Mental Disorders"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 78
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Fluoxetine"
+            },
+            {
+              "name": "Sertraline"
+            },
+            {
+              "name": "Paroxetine"
+            },
+            {
+              "name": "Citalopram"
+            },
+            {
+              "name": "Fluvoxamine"
+            },
+            {
+              "name": "Exposure and Response Prevention"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07738497",
+          "briefTitle": "Biomarkers and Pharmacogenomics for Precision Depression Therapy"
+        },
+        "statusModule": {
+          "overallStatus": "NOT_YET_RECRUITING",
+          "startDateStruct": {
+            "date": "2026-07-01"
+          },
+          "completionDateStruct": {
+            "date": "2029-01-19"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Depression / Major Depressive Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 220
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Pharmacogenomic Testing"
+            },
+            {
+              "name": "Antidepressant Agents"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03599011",
+          "briefTitle": "Gustatory Dysfunction Among a Sample of Depressed Egyptian Adults Under Anti-depressants Therapy"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2020-02-22"
+          },
+          "completionDateStruct": {
+            "date": "2020-10-07"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Taste Disorders"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL",
+          "enrollmentInfo": {
+            "count": 30
+          }
+        },
+        "armsInterventionsModule": {}
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05850572",
+          "briefTitle": "A Study of the Efficacy of Fecal Microbiota Transplantation(FMT) in the Treatment of Depression"
+        },
+        "statusModule": {
+          "overallStatus": "NOT_YET_RECRUITING",
+          "startDateStruct": {
+            "date": "2023-07"
+          },
+          "completionDateStruct": {
+            "date": "2026-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Depression"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 100
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Fecal microbiota transplantation(FMT)"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01933919",
+          "briefTitle": "A Phase 3 Study of Fluvoxamine (SME3110) in Pediatric/Adolescent Patients With Obsessive Compulsive Disorder"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2013-08-14"
+          },
+          "completionDateStruct": {
+            "date": "2016-07-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Obsessive Compulsive Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 38
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Fluvoxamine maleate"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04160377",
+          "briefTitle": "A Clinical Trial of Fluvoxamine for Melancholia"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2019-08-01"
+          },
+          "completionDateStruct": {
+            "date": "2022-09-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Depressive Disorder",
+            "Endogenous Depression",
+            "Melancholia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 150
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Fluvoxamine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00456560",
+          "briefTitle": "AV650 Drug-Drug Interaction Study"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2007-04"
+          },
+          "completionDateStruct": {
+            "date": "2007-05"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 30
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "AV650"
+            },
+            {
+              "name": "Fluvoxamine"
+            },
+            {
+              "name": "Paroxetine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04668950",
+          "briefTitle": "Fluvoxamine for Early Treatment of Covid-19 (Stop Covid 2)"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2020-12-22"
+          },
+          "completionDateStruct": {
+            "date": "2021-09-28"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Covid19",
+            "Coronavirus"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 670
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Fluvoxamine"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02442713",
+          "briefTitle": "The Effect of Fluvoxamine on Polysonogram in Depressed Patients With Insomnia"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2014-11"
+          },
+          "completionDateStruct": {
+            "date": "2016-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Depression"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 30
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "fluvoxamine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00000373",
+          "briefTitle": "Treatment of Obsessive-Compulsive Disorder"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "1992-09"
+          },
+          "completionDateStruct": {
+            "date": "2003-07"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Obsessive-Compulsive Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 74
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "olanzapine + fluoxetine"
+            },
+            {
+              "name": "placebo + fluoxetine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01665404",
+          "briefTitle": "A Study of the Effect of Fluvoxamine on the Pharmacokinetics of RO4917523 in Healthy Volunteers"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2012-07"
+          },
+          "completionDateStruct": {
+            "date": "2012-09"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy Volunteer"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 16
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Fluvoxamine"
+            },
+            {
+              "name": "RO4917523"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06337539",
+          "briefTitle": "Precision Psychiatry for Depression: Immune Response and Affective Symptoms as Predictors of Response to Antidepressants"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2024-04-01"
+          },
+          "completionDateStruct": {
+            "date": "2026-07-31"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Depression",
+            "Inflammation",
+            "Antidepressants",
+            "Immunity"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL",
+          "enrollmentInfo": {
+            "count": 50
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "SSRI"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04963257",
+          "briefTitle": "Sertraline Combined With Fluvoxamine in the Treatment of Refractory Obsessive-compulsive Disorder"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2020-01-01"
+          },
+          "completionDateStruct": {
+            "date": "2024-12-31"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "OCD"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 400
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "sertraline fluvoxamine"
+            },
+            {
+              "name": "sertraline"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01269333",
+          "briefTitle": "Impact of Omeprazole and Fluvoxamine on Platelet Response to Clopidogrel"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2011-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Drug Interaction of Clopidogrel"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 15
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "omeprazole"
+            },
+            {
+              "name": "fluvoxamine"
+            },
+            {
+              "name": "placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02374567",
+          "briefTitle": "Pharmacovigilance in Gerontopsychiatric Patients"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2015-01"
+          },
+          "completionDateStruct": {
+            "date": "2017-06-28"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Dementia",
+            "Depression",
+            "Schizophrenia",
+            "Psychosomatic Disorders",
+            "Anxiety Disorders"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 407
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Phenobarbital"
+            },
+            {
+              "name": "Phenytoin"
+            },
+            {
+              "name": "Carbamazepine"
+            },
+            {
+              "name": "Oxcarbazepine"
+            },
+            {
+              "name": "Valproic Acid"
+            },
+            {
+              "name": "Lamotrigine"
+            },
+            {
+              "name": "Topiramate"
+            },
+            {
+              "name": "Gabapentin"
+            },
+            {
+              "name": "Levetiracetam"
+            },
+            {
+              "name": "Pregabalin"
+            },
+            {
+              "name": "Lacosamide"
+            },
+            {
+              "name": "Clonazepam"
+            },
+            {
+              "name": "Biperiden"
+            },
+            {
+              "name": "Levomepromazine"
+            },
+            {
+              "name": "Fluphenazine"
+            },
+            {
+              "name": "Perphenazine"
+            },
+            {
+              "name": "Perazine"
+            },
+            {
+              "name": "Thioridazine"
+            },
+            {
+              "name": "Haloperidol"
+            },
+            {
+              "name": "Melperone"
+            },
+            {
+              "name": "Pipamperone"
+            },
+            {
+              "name": "Bromperidol"
+            },
+            {
+              "name": "Benperidol"
+            },
+            {
+              "name": "Sertindole"
+            },
+            {
+              "name": "Ziprasidone"
+            },
+            {
+              "name": "Flupentixol"
+            },
+            {
+              "name": "Chlorprothixene"
+            },
+            {
+              "name": "Zuclopenthixol"
+            },
+            {
+              "name": "Fluspirilene"
+            },
+            {
+              "name": "Pimozide"
+            },
+            {
+              "name": "Clozapine"
+            },
+            {
+              "name": "Olanzapine"
+            },
+            {
+              "name": "Quetiapine"
+            },
+            {
+              "name": "Sulpiride"
+            },
+            {
+              "name": "Tiapride"
+            },
+            {
+              "name": "Amisulpride"
+            },
+            {
+              "name": "Prothipendyl"
+            },
+            {
+              "name": "Risperidone"
+            },
+            {
+              "name": "Aripiprazole"
+            },
+            {
+              "name": "Paliperidone"
+            },
+            {
+              "name": "Diazepam"
+            },
+            {
+              "name": "Oxazepam"
+            },
+            {
+              "name": "Lorazepam"
+            },
+            {
+              "name": "Bromazepam"
+            },
+            {
+              "name": "Clobazam"
+            },
+            {
+              "name": "Alprazolam"
+            },
+            {
+              "name": "Hydroxyzine"
+            },
+            {
+              "name": "Buspirone"
+            },
+            {
+              "name": "Chloral Hydrate"
+            },
+            {
+              "name": "Flurazepam"
+            },
+            {
+              "name": "Nitrazepam"
+            },
+            {
+              "name": "Triazolam"
+            },
+            {
+              "name": "Lormetazepam"
+            },
+            {
+              "name": "Temazepam"
+            },
+            {
+              "name": "Midazolam"
+            },
+            {
+              "name": "Brotizolam"
+            },
+            {
+              "name": "Zopiclone"
+            },
+            {
+              "name": "Zolpidem"
+            },
+            {
+              "name": "Zaleplon"
+            },
+            {
+              "name": "Melatonin"
+            },
+            {
+              "name": "Clomethiazole"
+            },
+            {
+              "name": "Diphenhydramine"
+            },
+            {
+              "name": "Promethazine"
+            },
+            {
+              "name": "Imipramine"
+            },
+            {
+              "name": "Clomipramine"
+            },
+            {
+              "name": "Opipramol"
+            },
+            {
+              "name": "Trimipramine"
+            },
+            {
+              "name": "Amitriptyline"
+            },
+            {
+              "name": "Nortriptyline"
+            },
+            {
+              "name": "Doxepin"
+            },
+            {
+              "name": "Maprotiline"
+            },
+            {
+              "name": "Amitriptyline oxide"
+            },
+            {
+              "name": "Fluoxetine"
+            },
+            {
+              "name": "Citalopram"
+            },
+            {
+              "name": "Paroxetine"
+            },
+            {
+              "name": "Sertraline"
+            },
+            {
+              "name": "Fluvoxamine"
+            },
+            {
+              "name": "Escitalopram"
+            },
+            {
+              "name": "Tranylcypromine"
+            },
+            {
+              "name": "Moclobemide"
+            },
+            {
+              "name": "Mianserin"
+            },
+            {
+              "name": "Trazodone"
+            },
+            {
+              "name": "Mirtazapine"
+            },
+            {
+              "name": "Bupropion"
+            },
+            {
+              "name": "Venlafaxine"
+            },
+            {
+              "name": "Reboxetine"
+            },
+            {
+              "name": "Duloxetine"
+            },
+            {
+              "name": "Agomelatine"
+            },
+            {
+              "name": "Pyritinol"
+            },
+            {
+              "name": "Piracetam"
+            },
+            {
+              "name": "Donepezil"
+            },
+            {
+              "name": "Rivastigmine"
+            },
+            {
+              "name": "Galantamine"
+            },
+            {
+              "name": "Memantine"
+            },
+            {
+              "name": "Nicergoline"
+            },
+            {
+              "name": "Acamprosate"
+            },
+            {
+              "name": "Lithium"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02043197",
+          "briefTitle": "Fevarin® Effectiveness in Treatment of Depression in Patients With Neurological Disorder"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2014-01"
+          },
+          "completionDateStruct": {
+            "date": "2015-11"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Depression"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL",
+          "enrollmentInfo": {
+            "count": 300
+          }
+        },
+        "armsInterventionsModule": {}
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06942494",
+          "briefTitle": "Effect of a Family-Based CBT Self-Help Intervention for Adolescents With OCD"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2025-04-30"
+          },
+          "completionDateStruct": {
+            "date": "2027-12-31"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Obsessive - Compulsive Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 88
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "conventional medical treatment (TAU)"
+            },
+            {
+              "name": "Family-Based Self-help Book for Adolescents with Obsessive-Compulsive Disorder"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03179839",
+          "briefTitle": "The Study of Mindfulness Based Cognitive Therapy and Obsessive-Compulsive Disorder"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2017-01-20"
+          },
+          "completionDateStruct": {
+            "date": "2019-07-20"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Obsessive-Compulsive Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 123
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Mindfulness-based Cognitive Therapy"
+            },
+            {
+              "name": "Psycho-education Program"
+            },
+            {
+              "name": "sertraline, fluvoxamine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06128967",
+          "briefTitle": "A Multicenter, Adaptive, Randomized, doublE-blinded, Placebo-controlled Study in Participants With Long COVID-19: The REVIVE Trial"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2023-10-18"
+          },
+          "completionDateStruct": {
+            "date": "2025-08-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Long COVID-19 Syndrome",
+            "Chronic Fatigue Syndrome"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 399
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Fluvoxamine Maleate 100 MG"
+            },
+            {
+              "name": "Placebo"
+            },
+            {
+              "name": "Metformin Extended Release Oral Tablet"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04923321",
+          "briefTitle": "Taste Supra-thresholds Among a Sample of Depressed Egyptian Adult Under Anti-depressants Therapy"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2021-02-22"
+          },
+          "completionDateStruct": {
+            "date": "2021-05-07"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Taste Disorders"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL",
+          "enrollmentInfo": {
+            "count": 30
+          }
+        },
+        "armsInterventionsModule": {}
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05532358",
+          "briefTitle": "A Drug-Drug Interaction Study to Assess the CYP1A2 and CYP3A4 Interaction Potential of TEV-56286 (anle138b)"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2022-09-12"
+          },
+          "completionDateStruct": {
+            "date": "2023-02-10"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy Volunteers"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 54
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "anle138b (TEV-56286)"
+            },
+            {
+              "name": "Fluvoxamine 100 mg QD for 5 days"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00352768",
+          "briefTitle": "Fluvoxamine Maleate in the Treatment of Obsessive-Compulsive Disorder: A Post-marketing Clinical Study in Children and Adolescents"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2006-08"
+          },
+          "completionDateStruct": {
+            "date": "2009-04"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Obsessive Compulsive Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 20
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Fluvoxamine maleate"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05894564",
+          "briefTitle": "ACTIV-6: COVID-19 Study of Repurposed Medications - Arm E (Fluvoxamine 100)"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2022-08-25"
+          },
+          "completionDateStruct": {
+            "date": "2023-05-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Covid19"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 1208
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Fluvoxamine"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04711863",
+          "briefTitle": "Fluvoxamine for Adults With Mild to Moderate COVID-19"
+        },
+        "statusModule": {
+          "overallStatus": "SUSPENDED",
+          "startDateStruct": {
+            "date": "2021-01-16"
+          },
+          "completionDateStruct": {
+            "date": "2021-07-31"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Severe Acute Respiratory Syndrome Coronavirus 2",
+            "Coronavirus Infection",
+            "Mild to Moderate COVID-19"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 400
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Fluvoxamine"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01704638",
+          "briefTitle": "Kinetics of Fluvoxamine and Digoxin in Subjects With Different MDR1 Genotypes"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2008-08"
+          },
+          "completionDateStruct": {
+            "date": "2012-10"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Depression"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 14
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "fluvoxamine"
+            },
+            {
+              "name": "Digoxin"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00704860",
+          "briefTitle": "Treatment-Resistant Depression, Hippocampus Atrophy and Serotonin Genetic Polymorphism"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2005-02"
+          },
+          "completionDateStruct": {
+            "date": "2010-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Major Depression"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 27
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Open label pharmacotherapy"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03558256",
+          "briefTitle": "The Study of Mindfulness-based Cognitive Therapy and Major Depressive Disorder"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2016-05-16"
+          },
+          "completionDateStruct": {
+            "date": "2018-12-31"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Major Depressive Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 105
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Mindfulness-based Cognitive Therapy"
+            },
+            {
+              "name": "Medication"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00854919",
+          "briefTitle": "Effectiveness and Safety of Atypical Antipsychotic Agents in Augmenting SSRI-Refractory Obsessive-Compulsive Disorder"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2006-01"
+          },
+          "completionDateStruct": {
+            "date": "2007-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "SSRI-Refractory Obsessive-Compulsive Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ]
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "atypical antipsychotic drug"
+            },
+            {
+              "name": "exposure response prevention"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02431845",
+          "briefTitle": "Pharmaco(Epi)Genetic, Proteomic, and Microbiomic Study of Obsessive-Compulsive Disorder"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2013-01-01"
+          },
+          "completionDateStruct": {
+            "date": "2030-12-31"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Obsessive-Compulsive Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 200
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "SSRIs"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01832285",
+          "briefTitle": "Effect of Fluvoxamine on Cognition, Behavior, Symptoms and mRNA and Protein Expression in Schizophrenia Patients"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2012-12"
+          },
+          "completionDateStruct": {
+            "date": "2013-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "SCHIZOPHRENIA 1 (Disorder)"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 40
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "fluvoxamine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02285699",
+          "briefTitle": "The Gut Microbiota in Obsessive-Compulsive Disorder"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2014-11-01"
+          },
+          "completionDateStruct": {
+            "date": "2016-03-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Obsessive-Compulsive Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 43
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "SSRIs"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05121714",
+          "briefTitle": "Evaluation of the Potential CYP1A2-mediated Drug Drug Interaction Safety, and Tolerability of ABX464"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2020-12-17"
+          },
+          "completionDateStruct": {
+            "date": "2021-05-18"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 59
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Caffeine"
+            },
+            {
+              "name": "ABX464"
+            },
+            {
+              "name": "Fluvoxamine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03930602",
+          "briefTitle": "Study to Characterize the Effects of Cytochrome p450 1A2 Inhibition on Systemic Exposure to BMS-986165"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2019-05-01"
+          },
+          "completionDateStruct": {
+            "date": "2019-05-27"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 16
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "BMS-986165"
+            },
+            {
+              "name": "Fluvoxamine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07025590",
+          "briefTitle": "Effect of Exercise on Tapering Antipsychotics in Patients With Psycho-cardiological Disease(EXTRA-study)"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2025-04-22"
+          },
+          "completionDateStruct": {
+            "date": "2027-03-31"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Cardiovascular Diseases (CVD)",
+            "Depression Anxiety Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 106
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Moderate-intensity continuous movement and Antipsychotics intervention"
+            },
+            {
+              "name": "Antipsychotics intervention(sertraline, escitalopram, fluoxetine, duloxetine, paroxetine, venlafaxine, and fluvoxamine)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01396720",
+          "briefTitle": "Impact of Citalopharm and Fluvoxamine on Platelet Response to Clopidogrel"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2011-09"
+          },
+          "completionDateStruct": {
+            "date": "2012-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Drug Interactions Between Clopidogrel and Serotonin Reuptake Inhibitors"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 15
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "fluvoxamine"
+            },
+            {
+              "name": "citalopharm"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06358014",
+          "briefTitle": "Assessment of the Improvement in Cognitive Levels of Postmenopausal Depression Patients by Estrogen"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2023-05-12"
+          },
+          "completionDateStruct": {
+            "date": "2024-12-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Postmenopausal Depression",
+            "Estrogen"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 40
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Fematon (estradiol/estradiol-norethindrone acetate combination tablet package)+SSRIs"
+            },
+            {
+              "name": "SSRIs"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01540500",
+          "briefTitle": "Pharmacokinetics of Tasimelteon Alone and in Combination With CYP1A2 Inhibitor, Fluvoxamine"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2012-02"
+          },
+          "completionDateStruct": {
+            "date": "2012-03"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy Volunteers"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 24
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Tasimelteon"
+            },
+            {
+              "name": "Fluvoxamine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00743834",
+          "briefTitle": "Cost-Effectiveness of Adding Web-Based Cognitive-Behavioral Therapy (CBT) to Luvox CR for Obsessive Compulsive Disorder (OCD)"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2008-09"
+          },
+          "completionDateStruct": {
+            "date": "2009-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Obsessive Compulsive Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 50
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Luvox CR"
+            },
+            {
+              "name": "Behavioral Therapy"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05712265",
+          "briefTitle": "Study to Evaluate the Effects of a Cytochrome P450 2C19 Inhibitor on the Pharmacokinetics of Miricorilant"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2023-01-24"
+          },
+          "completionDateStruct": {
+            "date": "2023-02-23"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Antipsychotic Induced Weight Gain",
+            "Non-alcoholic Steatohepatitis (NASH)"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 26
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Miricorilant"
+            },
+            {
+              "name": "Fluvoxamine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02320240",
+          "briefTitle": "Serotonin-norepinephrine Reuptake Inhibitors and Acute Kidney Injury"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2013-06"
+          },
+          "completionDateStruct": {
+            "date": "2014-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Depression",
+            "Acute Kidney Injury"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL",
+          "enrollmentInfo": {
+            "count": 3255526
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Duloxetine"
+            },
+            {
+              "name": "Venlafaxine"
+            },
+            {
+              "name": "Desvenlafaxine"
+            },
+            {
+              "name": "Citalopram"
+            },
+            {
+              "name": "Escitalopram"
+            },
+            {
+              "name": "Fluoxetine"
+            },
+            {
+              "name": "Fluvoxamine"
+            },
+            {
+              "name": "Paroxetine"
+            },
+            {
+              "name": "Sertraline"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01896349",
+          "briefTitle": "Interpersonal Psychotherapy for Treatment Resistant Depression"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2013-04"
+          },
+          "completionDateStruct": {
+            "date": "2014-11"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Treatment Resistant Depression"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 74
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "IPT+ antidepressant drugs"
+            },
+            {
+              "name": "fluoxetine"
+            },
+            {
+              "name": "sertraline"
+            },
+            {
+              "name": "paroxetine"
+            },
+            {
+              "name": "Citalopram"
+            },
+            {
+              "name": "escitalopram"
+            },
+            {
+              "name": "fluvoxamine"
+            },
+            {
+              "name": "Venlafaxine"
+            },
+            {
+              "name": "Duloxetine"
+            },
+            {
+              "name": "Bupropion"
+            },
+            {
+              "name": "Lithium"
+            },
+            {
+              "name": "Risperidone"
+            },
+            {
+              "name": "tranylcypromine"
+            },
+            {
+              "name": "Imipramine"
+            },
+            {
+              "name": "amitriptyline"
+            },
+            {
+              "name": "Clomipramine"
+            },
+            {
+              "name": "nortriptyline"
+            },
+            {
+              "name": "trazodone"
+            },
+            {
+              "name": "Mirtazapine"
+            },
+            {
+              "name": "sulpiride"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03779789",
+          "briefTitle": "Vortioxetine in the Elderly vs. Selective Serotonin Reuptake Inhibitors (SSRIs): a Pragmatic Assessment"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2019-02-01"
+          },
+          "completionDateStruct": {
+            "date": "2023-02-28"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Major Depressive Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 362
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Vortioxetine"
+            },
+            {
+              "name": "Sertraline"
+            },
+            {
+              "name": "citalopram"
+            },
+            {
+              "name": "Escitalopram"
+            },
+            {
+              "name": "Paroxetine"
+            },
+            {
+              "name": "Fluoxetine"
+            },
+            {
+              "name": "Fluvoxamine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00645580",
+          "briefTitle": "Genetic Expression in Schizophrenics Treated With SSRI Augmentation: Relationship to Clinical and Cognitive Function"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2008-04"
+          },
+          "completionDateStruct": {
+            "date": "2009-04"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Schizophrenia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 15
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Fluvoxamine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03340662",
+          "briefTitle": "Study Evaluating the Effects of Food, Cytochrome P450 Inhibition and Induction on the Pharmacokinetics of CC-122"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2017-11-09"
+          },
+          "completionDateStruct": {
+            "date": "2018-01-27"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy Volunteer"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 81
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "CC-122"
+            },
+            {
+              "name": "Itraconazole"
+            },
+            {
+              "name": "Fluvoxamine"
+            },
+            {
+              "name": "Rifampin"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01299415",
+          "briefTitle": "Safety and Pharmacokinetics of ASA404 When Given Together With Fluvoxamine, a Selective Serotonin Receptor Reuptake Inhibitor and CYP1A2 Inhibitor"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2009-08"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Solid Tumors"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 17
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Vadimezan™"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04727424",
+          "briefTitle": "Repurposed Approved and Under Development Therapies for Patients With Early-Onset COVID-19 and Mild Symptoms"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2021-01-19"
+          },
+          "completionDateStruct": {
+            "date": "2024-07-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Covid19",
+            "SARS-Associated Coronavirus"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 7819
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Spirulin Platensis"
+            },
+            {
+              "name": "Budesonide Powder"
+            },
+            {
+              "name": "Fluoxetine 20 MG"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02016261",
+          "briefTitle": "Study to Evaluate Cognitive Functioning in Remitted Depression During Treatment With Fluvoxamine"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2013-12"
+          },
+          "completionDateStruct": {
+            "date": "2015-07"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Recurrent Depressive Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 50
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Fluvoxamine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07014930",
+          "briefTitle": "Identification of New Tools for Predicting Natural Metabolic Performance of the Liver"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2024-12-05"
+          },
+          "completionDateStruct": {
+            "date": "2026-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy Volunteers"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 40
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Control session"
+            },
+            {
+              "name": "Inhibition session"
+            },
+            {
+              "name": "Induction session"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01764867",
+          "briefTitle": "Algorithm Guided Treatment Strategies for Major Depressive Disorder"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2012-06"
+          },
+          "completionDateStruct": {
+            "date": "2014-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Major Depressive Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 1080
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Escitalopram"
+            },
+            {
+              "name": "Mirtazapine"
+            },
+            {
+              "name": "modified electroconvulsive therapy"
+            },
+            {
+              "name": "repetitive transcranial magnetic stimulation"
+            },
+            {
+              "name": "Fluoxetine"
+            },
+            {
+              "name": "Citalopram"
+            },
+            {
+              "name": "Escitalopram"
+            },
+            {
+              "name": "Paroxetine"
+            },
+            {
+              "name": "Sertraline"
+            },
+            {
+              "name": "Fluvoxamine"
+            },
+            {
+              "name": "Venlafaxine"
+            },
+            {
+              "name": "Duloxetine"
+            },
+            {
+              "name": "Mirtazapine"
+            },
+            {
+              "name": "Bupropion"
+            },
+            {
+              "name": "Trazodone"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01731067",
+          "briefTitle": "Cocktail Approach for Cytochrome P450 and P-glycoprotein Activity Assessment Using Dried Blood Spot"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2012-11"
+          },
+          "completionDateStruct": {
+            "date": "2014-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy Volunteers"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 10
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Cocktail probe drugs"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02194075",
+          "briefTitle": "Methylphenidate Hydrochloride Controlled-Release Tablets Augmentation Strategy for Patients With Obsessive Compulsive Disorder"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2013-10"
+          },
+          "completionDateStruct": {
+            "date": "2015-10"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Obsessive Compulsive Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 60
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Fluvoxamine+Methylphenidate hydrochloride"
+            },
+            {
+              "name": "Fluvoxamine+sugar pill"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03432793",
+          "briefTitle": "Drug-Drug Interaction (DDI) Study for TD-9855"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2018-02-28"
+          },
+          "completionDateStruct": {
+            "date": "2018-04-21"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Drug Drug Interaction (DDI)"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 41
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "TD-9855"
+            },
+            {
+              "name": "Fluvoxamine"
+            },
+            {
+              "name": "Itraconazole"
+            },
+            {
+              "name": "Caffeine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01460212",
+          "briefTitle": "Magnetic Resonance Imaging Study of Cognitive-Behavior Therapy for Major Depressive Disorder"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2011-12"
+          },
+          "completionDateStruct": {
+            "date": "2015-10"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Major Depressive Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 80
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "SSRI antidepressants"
+            },
+            {
+              "name": "Cognitive-Behavior Therapy"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05216614",
+          "briefTitle": "Fluvoxamine to Augment Olfactory Recovery For Long COVID-19 Parosmia"
+        },
+        "statusModule": {
+          "overallStatus": "WITHDRAWN",
+          "startDateStruct": {
+            "date": "2021-12-14"
+          },
+          "completionDateStruct": {
+            "date": "2022-02-22"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "COVID-19",
+            "Olfactory Disorder",
+            "Parosmia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 0
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Fluvoxamine"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02739061",
+          "briefTitle": "The Study of the Pathogenesis and Cognitive Behavioral Group Therapy in Obsessive-Compulsive Disorder"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2014-06-12"
+          },
+          "completionDateStruct": {
+            "date": "2017-07-24"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Obsessive-Compulsive Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 142
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "cognitive behavioral group therapy"
+            },
+            {
+              "name": "sertraline, fluvoxamine"
+            },
+            {
+              "name": "cognitive behavioral group therapy and drug therapy"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00655174",
+          "briefTitle": "Fluvoxamine and Sertraline in Childhood Autism - Does SSRI Therapy Improve Behaviour and/or Mood?"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "1999-06"
+          },
+          "completionDateStruct": {
+            "date": "2007-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Autism"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 108
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "fluvoxamine"
+            },
+            {
+              "name": "sertraline"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02655354",
+          "briefTitle": "A Policy Relevant US Trauma Care System Pragmatic Trial for PTSD and Comorbidity"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2015-10"
+          },
+          "completionDateStruct": {
+            "date": "2019-11"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Posttraumatic Stress Disorder",
+            "Depression",
+            "Alcohol-Related Disorders",
+            "Suicidal Ideation",
+            "Substance-Related Disorders",
+            "Mild Cognitive Impairment",
+            "Quality of Life",
+            "Pain",
+            "Wounds and Injury",
+            "Brain Injuries",
+            "Chronic Disease"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 635
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Motivational Interviewing"
+            },
+            {
+              "name": "Cognitive Behavioral Therapy Elements"
+            },
+            {
+              "name": "Care Management"
+            },
+            {
+              "name": "Fluoxetine"
+            },
+            {
+              "name": "Fluvoxamine"
+            },
+            {
+              "name": "Paroxetine"
+            },
+            {
+              "name": "Sertraline"
+            },
+            {
+              "name": "Citalopram"
+            },
+            {
+              "name": "Venlafaxine"
+            },
+            {
+              "name": "Duloxetine"
+            },
+            {
+              "name": "Mirtazapine"
+            },
+            {
+              "name": "Diphenhydramine"
+            },
+            {
+              "name": "Trazodone"
+            },
+            {
+              "name": "Prazosin"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04718480",
+          "briefTitle": "Fluvoxamine Administration in Moderate SARS-CoV-2 (COVID-19) Infected Patients"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2020-11-27"
+          },
+          "completionDateStruct": {
+            "date": "2022-05-31"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Covid19"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 66
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Placebo"
+            },
+            {
+              "name": "Fluvoxamine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03993535",
+          "briefTitle": "Predicting Treatment Response in Patients With OCD"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2018-10-10"
+          },
+          "completionDateStruct": {
+            "date": "2023-04-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Obsessive-Compulsive Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 250
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "selective serotonin reuptake inhibitor"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02853136",
+          "briefTitle": "Influence of Fluvoxamine on the Pharmacokinetics of BI 409306"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2016-08-25"
+          },
+          "completionDateStruct": {
+            "date": "2016-10-25"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 18
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Fluvoxamine"
+            },
+            {
+              "name": "BI 409306 - Powder for oral solution (PfOS)"
+            },
+            {
+              "name": "BI 409306 - film coated tablet"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05737511",
+          "briefTitle": "Efficacy of Hydroxyzine for Patients With Panic Disorder"
+        },
+        "statusModule": {
+          "overallStatus": "NOT_YET_RECRUITING",
+          "startDateStruct": {
+            "date": "2023-12-30"
+          },
+          "completionDateStruct": {
+            "date": "2026-12-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Panic Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 80
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Hydroxyzine"
+            },
+            {
+              "name": "Escitalopram Oxalate"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "nextPageToken": "ZVNj7o2Elu8o3lp9T82ju7LumpOQJJxsbPCj3_wZkA"
+}

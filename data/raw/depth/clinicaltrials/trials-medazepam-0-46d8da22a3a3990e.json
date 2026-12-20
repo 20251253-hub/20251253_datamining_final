@@ -1,0 +1,87 @@
+{
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04807101",
+          "briefTitle": "Sedation Regimens in GI Endoscopy"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2021-04-05"
+          },
+          "completionDateStruct": {
+            "date": "2023-07-10"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Anesthesia",
+            "Endoscopy",
+            "Colonoscopy",
+            "Conscious Sedation"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "EARLY_PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 300
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "midazolam alone"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01984931",
+          "briefTitle": "Study of Trimebutine Maleate (NEWBUTIN SR 300 mg Tab)for Treatment of Post Operative Nausea and Vomiting"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2013-10"
+          },
+          "completionDateStruct": {
+            "date": "2013-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Nausea",
+            "Vomiting"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 45
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Trimebutine Maleate (NEWBUTIN SR 300 mg Tab)"
+            },
+            {
+              "name": "Metoclopramide hydrochloride monohydrate"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

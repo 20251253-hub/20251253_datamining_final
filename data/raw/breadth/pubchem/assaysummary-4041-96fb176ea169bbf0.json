@@ -1,0 +1,4987 @@
+{
+  "Table": {
+    "Columns": {
+      "Column": [
+        "AID",
+        "Panel Member ID",
+        "SID",
+        "CID",
+        "Activity Outcome",
+        "Target Accession",
+        "Target GeneID",
+        "Activity Value [uM]",
+        "Activity Name",
+        "Assay Name",
+        "Assay Type",
+        "PubMed ID",
+        "RNAi"
+      ]
+    },
+    "Row": [
+      {
+        "Cell": [
+          "23479",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Partition coefficient (logP)",
+          "Other",
+          "7359533",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "39918",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P16257",
+          "24230",
+          "0.01",
+          "Kd",
+          "Binding affinity constant for peripheral (mitochondrial) Benzodiazepine receptor",
+          "Confirmatory",
+          "7473601",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40970",
+          "",
+          "103195368",
+          "4041",
+          "Active",
+          "O09028",
+          "81658",
+          "0.528",
+          "Ki",
+          "In vitro binding affinity against benzodiazepine receptor using [3H]diazepam as radioligand",
+          "Confirmatory",
+          "2993620",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40970",
+          "",
+          "103195368",
+          "4041",
+          "Active",
+          "P15431",
+          "25450",
+          "0.528",
+          "Ki",
+          "In vitro binding affinity against benzodiazepine receptor using [3H]diazepam as radioligand",
+          "Confirmatory",
+          "2993620",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40970",
+          "",
+          "103195368",
+          "4041",
+          "Active",
+          "P18506",
+          "29689",
+          "0.528",
+          "Ki",
+          "In vitro binding affinity against benzodiazepine receptor using [3H]diazepam as radioligand",
+          "Confirmatory",
+          "2993620",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40970",
+          "",
+          "103195368",
+          "4041",
+          "Active",
+          "P18508",
+          "29709",
+          "0.528",
+          "Ki",
+          "In vitro binding affinity against benzodiazepine receptor using [3H]diazepam as radioligand",
+          "Confirmatory",
+          "2993620",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40970",
+          "",
+          "103195368",
+          "4041",
+          "Active",
+          "P19969",
+          "29707",
+          "0.528",
+          "Ki",
+          "In vitro binding affinity against benzodiazepine receptor using [3H]diazepam as radioligand",
+          "Confirmatory",
+          "2993620",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40970",
+          "",
+          "103195368",
+          "4041",
+          "Active",
+          "P20236",
+          "24947",
+          "0.528",
+          "Ki",
+          "In vitro binding affinity against benzodiazepine receptor using [3H]diazepam as radioligand",
+          "Confirmatory",
+          "2993620",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40970",
+          "",
+          "103195368",
+          "4041",
+          "Active",
+          "P23574",
+          "140674",
+          "0.528",
+          "Ki",
+          "In vitro binding affinity against benzodiazepine receptor using [3H]diazepam as radioligand",
+          "Confirmatory",
+          "2993620",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40970",
+          "",
+          "103195368",
+          "4041",
+          "Active",
+          "P23576",
+          "289606",
+          "0.528",
+          "Ki",
+          "In vitro binding affinity against benzodiazepine receptor using [3H]diazepam as radioligand",
+          "Confirmatory",
+          "2993620",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40970",
+          "",
+          "103195368",
+          "4041",
+          "Active",
+          "P28471",
+          "140675",
+          "0.528",
+          "Ki",
+          "In vitro binding affinity against benzodiazepine receptor using [3H]diazepam as radioligand",
+          "Confirmatory",
+          "2993620",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40970",
+          "",
+          "103195368",
+          "4041",
+          "Active",
+          "P28473",
+          "79211",
+          "0.528",
+          "Ki",
+          "In vitro binding affinity against benzodiazepine receptor using [3H]diazepam as radioligand",
+          "Confirmatory",
+          "2993620",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40970",
+          "",
+          "103195368",
+          "4041",
+          "Active",
+          "P30191",
+          "29708",
+          "0.528",
+          "Ki",
+          "In vitro binding affinity against benzodiazepine receptor using [3H]diazepam as radioligand",
+          "Confirmatory",
+          "2993620",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40970",
+          "",
+          "103195368",
+          "4041",
+          "Active",
+          "P62813",
+          "29705",
+          "0.528",
+          "Ki",
+          "In vitro binding affinity against benzodiazepine receptor using [3H]diazepam as radioligand",
+          "Confirmatory",
+          "2993620",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40970",
+          "",
+          "103195368",
+          "4041",
+          "Active",
+          "P63079",
+          "24922",
+          "0.528",
+          "Ki",
+          "In vitro binding affinity against benzodiazepine receptor using [3H]diazepam as radioligand",
+          "Confirmatory",
+          "2993620",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40970",
+          "",
+          "103195368",
+          "4041",
+          "Active",
+          "P63138",
+          "25451",
+          "0.528",
+          "Ki",
+          "In vitro binding affinity against benzodiazepine receptor using [3H]diazepam as radioligand",
+          "Confirmatory",
+          "2993620",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40970",
+          "",
+          "103195368",
+          "4041",
+          "Active",
+          "Q91ZM7",
+          "",
+          "0.528",
+          "Ki",
+          "In vitro binding affinity against benzodiazepine receptor using [3H]diazepam as radioligand",
+          "Confirmatory",
+          "2993620",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "40970",
+          "",
+          "103195368",
+          "4041",
+          "Active",
+          "Q9ES14",
+          "65191",
+          "0.528",
+          "Ki",
+          "In vitro binding affinity against benzodiazepine receptor using [3H]diazepam as radioligand",
+          "Confirmatory",
+          "2993620",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "194131",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "ED50 value was reported as log1/C, which is the concentration required to reduce locomotor activity by 50% in rats",
+          "Other",
+          "7359533",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "194133",
+          "",
+          "103195368",
+          "4041",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "",
+          "ED50 value was reported as log1/C, which is the concentration that caused fourfold increase of lever pressing in 50% of rats for the punished schedule; ND means no data",
+          "Other",
+          "7359533",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "194135",
+          "",
+          "103195368",
+          "4041",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "",
+          "ED50 value was reported as log1/C, which is the concentration that would decrease to a half the lever pressing in 50% of rats for the non punished schedule; ND means no data",
+          "Other",
+          "7359533",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "226432",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "O09028",
+          "81658",
+          "",
+          "",
+          "Relative binding to GABA-A central benzodiazepine receptor in the presence and absence of 10e-4 M GABA (GABA shift)",
+          "Other",
+          "2993620",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "226432",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P15431",
+          "25450",
+          "",
+          "",
+          "Relative binding to GABA-A central benzodiazepine receptor in the presence and absence of 10e-4 M GABA (GABA shift)",
+          "Other",
+          "2993620",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "226432",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P18506",
+          "29689",
+          "",
+          "",
+          "Relative binding to GABA-A central benzodiazepine receptor in the presence and absence of 10e-4 M GABA (GABA shift)",
+          "Other",
+          "2993620",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "226432",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P18508",
+          "29709",
+          "",
+          "",
+          "Relative binding to GABA-A central benzodiazepine receptor in the presence and absence of 10e-4 M GABA (GABA shift)",
+          "Other",
+          "2993620",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "226432",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P19969",
+          "29707",
+          "",
+          "",
+          "Relative binding to GABA-A central benzodiazepine receptor in the presence and absence of 10e-4 M GABA (GABA shift)",
+          "Other",
+          "2993620",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "226432",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P20236",
+          "24947",
+          "",
+          "",
+          "Relative binding to GABA-A central benzodiazepine receptor in the presence and absence of 10e-4 M GABA (GABA shift)",
+          "Other",
+          "2993620",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "226432",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P23574",
+          "140674",
+          "",
+          "",
+          "Relative binding to GABA-A central benzodiazepine receptor in the presence and absence of 10e-4 M GABA (GABA shift)",
+          "Other",
+          "2993620",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "226432",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P23576",
+          "289606",
+          "",
+          "",
+          "Relative binding to GABA-A central benzodiazepine receptor in the presence and absence of 10e-4 M GABA (GABA shift)",
+          "Other",
+          "2993620",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "226432",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P28471",
+          "140675",
+          "",
+          "",
+          "Relative binding to GABA-A central benzodiazepine receptor in the presence and absence of 10e-4 M GABA (GABA shift)",
+          "Other",
+          "2993620",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "226432",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P28473",
+          "79211",
+          "",
+          "",
+          "Relative binding to GABA-A central benzodiazepine receptor in the presence and absence of 10e-4 M GABA (GABA shift)",
+          "Other",
+          "2993620",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "226432",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P30191",
+          "29708",
+          "",
+          "",
+          "Relative binding to GABA-A central benzodiazepine receptor in the presence and absence of 10e-4 M GABA (GABA shift)",
+          "Other",
+          "2993620",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "226432",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P62813",
+          "29705",
+          "",
+          "",
+          "Relative binding to GABA-A central benzodiazepine receptor in the presence and absence of 10e-4 M GABA (GABA shift)",
+          "Other",
+          "2993620",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "226432",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P63079",
+          "24922",
+          "",
+          "",
+          "Relative binding to GABA-A central benzodiazepine receptor in the presence and absence of 10e-4 M GABA (GABA shift)",
+          "Other",
+          "2993620",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "226432",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P63138",
+          "25451",
+          "",
+          "",
+          "Relative binding to GABA-A central benzodiazepine receptor in the presence and absence of 10e-4 M GABA (GABA shift)",
+          "Other",
+          "2993620",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "226432",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "Q91ZM7",
+          "",
+          "",
+          "",
+          "Relative binding to GABA-A central benzodiazepine receptor in the presence and absence of 10e-4 M GABA (GABA shift)",
+          "Other",
+          "2993620",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "226432",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "Q9ES14",
+          "65191",
+          "",
+          "",
+          "Relative binding to GABA-A central benzodiazepine receptor in the presence and absence of 10e-4 M GABA (GABA shift)",
+          "Other",
+          "2993620",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "346025",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Binding affinity to beta cyclodextrin",
+          "Other",
+          "19056282",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "599144",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Intrinsic solubility, log 1/S0 of the compound",
+          "Other",
+          "17574307",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "602332",
+          "",
+          "26757942",
+          "4041",
+          "Inactive",
+          "CAQ08732",
+          "",
+          "",
+          "Potency",
+          "qHTS for Inducers of the Endoplasmic Reticulum Stress Response (ERSR) in Human Glioma: qHTS",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "624030",
+          "",
+          "26757942",
+          "4041",
+          "Inactive",
+          "AAA29795",
+          "116160065",
+          "",
+          "Potency",
+          "Biochemical firefly luciferase enzyme assay for NPC",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "624170",
+          "",
+          "26757942",
+          "4041",
+          "Inactive",
+          "AAH38507",
+          "2744",
+          "",
+          "Potency",
+          "qHTS for Inhibitors of Glutaminase (GLS)",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "624172",
+          "",
+          "26757942",
+          "4041",
+          "Inconclusive",
+          "AAB64013",
+          "2740",
+          "10",
+          "Potency",
+          "qHTS of GLP-1 Receptor Agonists",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "624173",
+          "",
+          "26757942",
+          "4041",
+          "Inactive",
+          "AAX80043",
+          "",
+          "",
+          "Potency",
+          "qHTS of Trypanosoma Brucei Inhibitors",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "651631",
+          "",
+          "144206658",
+          "4041",
+          "Inconclusive",
+          "P04637",
+          "7157",
+          "5.9557",
+          "Potency",
+          "qHTS assay for small molecule agonists of the p53 signaling pathway",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "651632",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "Q96QE3",
+          "79915",
+          "",
+          "Potency",
+          "qHTS assay for small molecules that induce genotoxicity in human embryonic kidney cells expressing luciferase-tagged ATAD5",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "651633",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "",
+          "Potency",
+          "qHTS assay for small molecule agonists of the p53 signaling pathway - cell viability",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "651634",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "",
+          "Potency",
+          "qHTS assay for small molecules that induce genotoxicity in human embryonic kidney cells expressing luciferase-tagged ATAD5 - cell viability",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "651635",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "",
+          "6311",
+          "",
+          "Potency",
+          "Viability Counterscreen for Primary qHTS for Inhibitors of ATXN expression",
+          "Confirmatory",
+          "35787375",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "651635",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "Q99700",
+          "6311",
+          "",
+          "Potency",
+          "Viability Counterscreen for Primary qHTS for Inhibitors of ATXN expression",
+          "Confirmatory",
+          "35787375",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "652048",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "NP_387512",
+          "1814",
+          "",
+          "",
+          "qHTS of D3 Dopamine Receptor Agonist: qHTS",
+          "Screening",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "652051",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "NP_387512",
+          "1814",
+          "",
+          "",
+          "qHTS of D3 Dopamine Receptor Potentiators: qHTS",
+          "Screening",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "686978",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "AAI07878",
+          "",
+          "",
+          "Potency",
+          "qHTS for Inhibitors of human tyrosyl-DNA phosphodiesterase 1 (TDP1): qHTS in cells in absence of CPT",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "686979",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "AAI07878",
+          "",
+          "",
+          "Potency",
+          "qHTS for Inhibitors of human tyrosyl-DNA phosphodiesterase 1 (TDP1): qHTS in cells in presence of CPT",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "720516",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "Q96QE3",
+          "79915",
+          "",
+          "Potency",
+          "qHTS assay for small molecules that induce genotoxicity in human embryonic kidney cells expressing luciferase-tagged ATAD5: Summary",
+          "Summary",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "720532",
+          "",
+          "144206658",
+          "4041",
+          "Inconclusive",
+          "B45705",
+          "",
+          "39.8107",
+          "Potency",
+          "qHTS for Inhibitors of binding or entry into cells for Marburg Virus",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "720533",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "",
+          "Potency",
+          "qHTS for Inhibitors of binding or entry into cells for Lassa Virus",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "720552",
+          "",
+          "144206658",
+          "4041",
+          "Active",
+          "P04637",
+          "7157",
+          "",
+          "Potency",
+          "qHTS assay for small molecule agonists of the p53 signaling pathway: Summary",
+          "Summary",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "720634",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "",
+          "Potency",
+          "qHTS assay for small molecule disruptors of the mitochondrial membrane potential - cell viability",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "720635",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "",
+          "Potency",
+          "qHTS assay for small molecule disruptors of the mitochondrial membrane potential",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "720637",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "",
+          "Potency",
+          "qHTS assay for small molecule disruptors of the mitochondrial membrane potential: Summary",
+          "Summary",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "720674",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "",
+          "Potency",
+          "qHTS assay to test for compound auto fluorescence at 590 nm (red) in HepG2 cells",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "720675",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "",
+          "Potency",
+          "qHTS assay to test for compound auto fluorescence at 535 nm (green) in HepG2 cells",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "720678",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "",
+          "Potency",
+          "qHTS assay to test for compound auto fluorescence at 460 nm (blue) in HEK293 cells",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "720679",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "",
+          "Potency",
+          "qHTS assay to test for compound auto fluorescence at 590 nm (red) in HEK293 cells",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "720680",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "",
+          "Potency",
+          "qHTS assay to test for compound auto fluorescence at 535 nm (green) in HEK293 cells",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "720681",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "",
+          "Potency",
+          "qHTS assay to test for compound auto fluorescence at 460 nm (blue) in HEK293 cell free culture",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "720682",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "",
+          "Potency",
+          "qHTS assay to test for compound auto fluorescence at 535 nm (green) in HEK293 cell free culture",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "720683",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "",
+          "Potency",
+          "qHTS assay to test for compound auto fluorescence at 590 nm (red) in HEK293 cell free culture",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "720684",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "",
+          "Potency",
+          "qHTS assay to test for compound auto fluorescence at 590 nm (red) in HepG2 cell free culture",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "720685",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "",
+          "Potency",
+          "qHTS assay to test for compound auto fluorescence at 460 nm (blue) in HepG2 cell free culture",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "720686",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "",
+          "Potency",
+          "qHTS assay to test for compound auto fluorescence at 535 nm (green) in HepG2 cell free culture",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "720687",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "",
+          "Potency",
+          "qHTS assay to test for compound auto fluorescence at 460 nm (blue) in HepG2 cells",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "720691",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "ADP91253",
+          "2908",
+          "",
+          "Potency",
+          "qHTS assay to identify small molecule agonists of the glucocorticoid receptor (GR) signaling pathway",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "720692",
+          "",
+          "144206658",
+          "4041",
+          "Inconclusive",
+          "ADP91253",
+          "2908",
+          "",
+          "Potency",
+          "qHTS assay to identify small molecule antagonists of the glucocorticoid receptor (GR) signaling pathway",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "720693",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "",
+          "Potency",
+          "qHTS assay to identify small molecule antagonists of the glucocorticoid receptor (GR) signaling pathway - cell viability counter screen",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "720719",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "ADP91253",
+          "2908",
+          "",
+          "Potency",
+          "qHTS assay to identify small molecule agonists of the glucocorticoid receptor (GR) signaling pathway: Summary",
+          "Summary",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "720725",
+          "",
+          "144206658",
+          "4041",
+          "Inconclusive",
+          "ADP91253",
+          "2908",
+          "",
+          "",
+          "qHTS assay to identify small molecule antagonists of the glucocorticoid receptor (GR) signaling pathway: Summary",
+          "Summary",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "743012",
+          "",
+          "144206658",
+          "4041",
+          "Inconclusive",
+          "",
+          "",
+          "",
+          "Potency",
+          "qHTS assay for identifying genotoxic compounds that show differential cytotoxicity against isogenic chicken DT40 cell lines with known DNA damage response pathways - wild type cell line",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "743014",
+          "",
+          "144206658",
+          "4041",
+          "Inconclusive",
+          "",
+          "",
+          "26.6032",
+          "Potency",
+          "qHTS assay for identifying genotoxic compounds that show differential cytotoxicity against isogenic chicken DT40 cell lines with known DNA damage response pathways - Rev3 mutant cell line",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "743015",
+          "",
+          "144206658",
+          "4041",
+          "Inconclusive",
+          "",
+          "",
+          "21.1317",
+          "Potency",
+          "qHTS assay for identifying genotoxic compounds that show differential cytotoxicity against isogenic chicken DT40 cell lines with known DNA damage response pathways - Rad54/Ku70 mutant cell line",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "743033",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "",
+          "Potency",
+          "qHTS assay to identify small molecule antagonists of the androgen  receptor (AR) signaling pathway - cell viability counter screen",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "743035",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "AAI32976",
+          "367",
+          "",
+          "Potency",
+          "qHTS assay to identify small molecule antagonists of the androgen receptor (AR) signaling pathway",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "743036",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "AAI32976",
+          "367",
+          "",
+          "Potency",
+          "qHTS assay to identify small molecule agonists of the androgen receptor (AR) signaling pathway",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "743040",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "AAI32976",
+          "367",
+          "",
+          "Potency",
+          "qHTS assay to identify small molecule agonists of the androgen  receptor (AR) signaling pathway using the MDA cell line",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "743041",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "",
+          "Potency",
+          "qHTS assay to identify small molecule antagonists of the androgen  receptor (AR) signaling pathway using the MDA cell line - cell viability counter screen",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "743042",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "AAI32976",
+          "367",
+          "",
+          "Potency",
+          "qHTS assay to identify small molecule antagonists of the androgen  receptor (AR) signaling pathway using the MDA cell line",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "743053",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "AAI32976",
+          "367",
+          "",
+          "Potency",
+          "qHTS assay to identify small molecule agonists of the androgen receptor (AR) signaling pathway: Summary",
+          "Summary",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "743054",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "AAI32976",
+          "367",
+          "",
+          "Potency",
+          "qHTS assay to identify small molecule antagonists of the androgen receptor (AR) signaling pathway using the MDA cell line: Summary",
+          "Summary",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "743063",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "AAI32976",
+          "367",
+          "",
+          "Potency",
+          "qHTS assay to identify small molecule antagonists of the androgen receptor (AR) signaling pathway: Summary",
+          "Summary",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "743064",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "",
+          "Potency",
+          "qHTS assay to identify small molecule antagonists of the thyroid receptor (TR) signaling pathway - cell viability counter screen",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "743065",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "NP_001257783",
+          "24831",
+          "",
+          "Potency",
+          "qHTS assay to identify small molecule antagonists of the thyroid receptor (TR) signaling pathway",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "743066",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "NP_001257783",
+          "24831",
+          "",
+          "Potency",
+          "qHTS assay to identify small molecule agonists of the thyroid receptor (TR) signaling pathway",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "743067",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "NP_001257783",
+          "24831",
+          "",
+          "Potency",
+          "qHTS assay to identify small molecule antagonists of the thyroid receptor (TR) signaling pathway: Summary",
+          "Summary",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "743069",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "AEP43755",
+          "2099",
+          "",
+          "Potency",
+          "qHTS assay to identify small molecule antagonists of the estrogen receptor alpha (ER-alpha) signaling pathway",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "743074",
+          "",
+          "144206658",
+          "4041",
+          "Inconclusive",
+          "",
+          "",
+          "1.0682",
+          "Potency",
+          "qHTS assay to identify small molecule antagonists of the estrogen receptor alpha (ER-alpha) signaling pathway - cell viability counter screen",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "743075",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "AEP43755",
+          "2099",
+          "21.3138",
+          "Potency",
+          "qHTS assay to identify small molecule agonists of the estrogen receptor alpha (ER-alpha) signaling pathway",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "743077",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "AEP43755",
+          "2099",
+          "",
+          "Potency",
+          "qHTS assay to identify small molecule agonists of the estrogen receptor alpha (ER-alpha) signaling pathway: Summary",
+          "Summary",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "743078",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "AEP43755",
+          "2099",
+          "",
+          "Potency",
+          "qHTS assay to identify small molecule antagonists of the estrogen receptor alpha (ER-alpha) signaling pathway: Summary",
+          "Summary",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "743079",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "AEP43755",
+          "2099",
+          "",
+          "Potency",
+          "qHTS assay to identify small molecule agonists of the estrogen receptor alpha (ER-alpha) signaling pathway using the BG1 cell line",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "743080",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "AEP43755",
+          "2099",
+          "",
+          "Potency",
+          "qHTS assay to identify small molecule antagonists of the estrogen receptor alpha (ER-alpha) signaling pathway using the BG1 cell line",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "743081",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "",
+          "Potency",
+          "qHTS assay to identify small molecule antagonists of the estrogen receptor alpha (ER-alpha) signaling pathway using the BG1 cell line - cell viability counter screen",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "743083",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "EAW77416",
+          "1588",
+          "",
+          "Potency",
+          "qHTS assay to identify aromatase inhibitors",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "743084",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "",
+          "Potency",
+          "qHTS assay to identify aromatase inhibitors - cell viability counter screen",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "743085",
+          "",
+          "144206658",
+          "4041",
+          "Inconclusive",
+          "EAL24281",
+          "196",
+          "21.1317",
+          "Potency",
+          "qHTS assay to identify small molecule that activate the aryl hydrocarbon receptor (AhR) signaling pathway",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "743086",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "",
+          "Potency",
+          "qHTS assay to identify small molecule that activate the aryl hydrocarbon receptor (AhR) signaling pathway - cell viability counter screen",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "743091",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "AEP43755",
+          "2099",
+          "",
+          "Potency",
+          "qHTS assay to identify small molecule antagonists of the estrogen receptor alpha (ER-alpha) signaling pathway using the BG1 cell line: Summary",
+          "Summary",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "743094",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "BAH02283",
+          "5468",
+          "",
+          "Potency",
+          "qHTS assay to identify small molecule agonists of the peroxisome proliferator-activated receptor gamma (PPARg) signaling pathway",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "743122",
+          "",
+          "144206658",
+          "4041",
+          "Inconclusive",
+          "EAL24281",
+          "196",
+          "",
+          "Potency",
+          "qHTS assay to identify small molecule that activate the aryl hydrocarbon receptor (AhR) signaling pathway: Summary",
+          "Summary",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "743139",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "EAW77416",
+          "1588",
+          "",
+          "",
+          "qHTS assay to identify aromatase inhibitors: Summary",
+          "Summary",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "743140",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "BAH02283",
+          "5468",
+          "",
+          "Potency",
+          "qHTS assay to identify small molecule agonists of the peroxisome proliferator-activated receptor gamma (PPARg) signaling pathway: Summary",
+          "Summary",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "743244",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "",
+          "Potency",
+          "qHTS Assay for Identifying Gametocytocidal Compounds",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "743262",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "AAB64013",
+          "2740",
+          "",
+          "Potency",
+          "qHTS of GLP-1 Receptor Agonists: Hit Validation",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1097336",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Drug level in Homo sapiens (human) whole blood assessed as retention time by UPLC-TOF-MS analysis",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1130718",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Potency index, ratio of chlordiazepoxide ED50 to compound ED50 for anticonvulsant activity in po dosed albino Swiss-Webster mouse assessed as reduction of pentylenetetrazole-induced seizure",
+          "Other",
+          "490555",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1130720",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Potency index, ratio of chlordiazepoxide ED50 to compound ED50 for anticonvulsant activity in po dosed albino Swiss-Webster mouse assessed as reduction of maximum electro shock-induced seizure",
+          "Other",
+          "490555",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1130721",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Potency index, ratio of chlordiazepoxide ED50 to compound ED50 for anticonvulsant activity in po dosed albino Swiss-Webster mouse assessed as reduction of minimum electro shock-induced seizure",
+          "Other",
+          "490555",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1130724",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Potency index, ratio of chlordiazepoxide ED50 to compound ED50 for muscle relaxing activity in po dosed albino Swiss-Webster mouse",
+          "Other",
+          "490555",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1130726",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Potency index, ratio of chlordiazepoxide ED50 to compound ED50 for behavioral activity in po dosed albino Swiss-Webster mouse by fighting test",
+          "Other",
+          "490555",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1130727",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Potency index, ratio of chlordiazepoxide ED50 to compound ED50 for hypnotic activity in po dosed albino Swiss-Webster mouse",
+          "Other",
+          "490555",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1130728",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Toxicity in po dosed albino Swiss-Webster mouse",
+          "Other",
+          "490555",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1130729",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "1-Octanol-aqueous phosphate buffer partition coefficient, log P of the compound at pH 7.35",
+          "Other",
+          "490555",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1259344",
+          "",
+          "144206658",
+          "4041",
+          "Inconclusive",
+          "",
+          "",
+          "17.7828",
+          "Potency",
+          "qHTS assay to identify small molecule phospholipidosis (PLD) inducers",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1259397",
+          "",
+          "354951135",
+          "4041",
+          "Inactive",
+          "Q8C6L5",
+          "214763",
+          "",
+          "",
+          "mouse cGAS RapidFire screen",
+          "Screening",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1259398",
+          "",
+          "354951135",
+          "4041",
+          "Inactive",
+          "Q8N884",
+          "115004",
+          "",
+          "",
+          "human cGAS chemiluminescence screen",
+          "Screening",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1259423",
+          "",
+          "354951135",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "",
+          "",
+          "Primary cell-based high-throughput screening assay for identification of small molecule agonists of Aedes aegypti NPYLR7 [Small Molecule Inhibitors of Mosquito Biting Behavior]",
+          "Screening",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1296008",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "",
+          "",
+          "Cytotoxic Profiling of Annotated Libraries Using Quantitative High-Throughput Screening",
+          "Confirmatory",
+          "31498718",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1296008",
+          "",
+          "144206658",
+          "4041",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Cytotoxic Profiling of Annotated Libraries Using Quantitative High-Throughput Screening",
+          "Confirmatory",
+          "31498718",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1345199",
+          "",
+          "144206658",
+          "4041",
+          "Active",
+          "",
+          "",
+          "28.1838",
+          "",
+          "Drug repurposing screens with cells derived from glioblastoma tumor samples",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1345199",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "",
+          "",
+          "Drug repurposing screens with cells derived from glioblastoma tumor samples",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1345199",
+          "",
+          "144206658",
+          "4041",
+          "Inconclusive",
+          "",
+          "",
+          "0.7943",
+          "",
+          "Drug repurposing screens with cells derived from glioblastoma tumor samples",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1346986",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "",
+          "",
+          "P-glycoprotein substrates identified in KB-3-1 adenocarcinoma cell line, qHTS therapeutic library screen",
+          "Confirmatory",
+          "31515284",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1346987",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "",
+          "Potency",
+          "P-glycoprotein substrates identified in KB-8-5-11 adenocarcinoma cell line, qHTS therapeutic library screen",
+          "Confirmatory",
+          "31515284",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1645882",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "",
+          "10411",
+          "",
+          "Potency",
+          "Validation qHTS for antagonist of cAMP-regulated guanine nucleotide exchange factor 3 (EPAC1)",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1645882",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "O95398",
+          "10411",
+          "",
+          "Potency",
+          "Validation qHTS for antagonist of cAMP-regulated guanine nucleotide exchange factor 3 (EPAC1)",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1645883",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "",
+          "10411",
+          "",
+          "Potency",
+          "Validation qHTS for agonist of cAMP-regulated guanine nucleotide exchange factor 3 (EPAC1)",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1645883",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "O95398",
+          "10411",
+          "",
+          "Potency",
+          "Validation qHTS for agonist of cAMP-regulated guanine nucleotide exchange factor 3 (EPAC1)",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1645886",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "",
+          "11069",
+          "",
+          "Potency",
+          "Validation qHTS for antagonist of cAMP-regulated guanine nucleotide exchange factor 4 (EPAC2)",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1645886",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "Q8WZA2",
+          "11069",
+          "",
+          "Potency",
+          "Validation qHTS for antagonist of cAMP-regulated guanine nucleotide exchange factor 4 (EPAC2)",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1645887",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "",
+          "11069",
+          "",
+          "Potency",
+          "Validation qHTS for agonist of cAMP-regulated guanine nucleotide exchange factor 4 (EPAC2)",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1645887",
+          "",
+          "144206658",
+          "4041",
+          "Inactive",
+          "Q8WZA2",
+          "11069",
+          "",
+          "Potency",
+          "Validation qHTS for agonist of cAMP-regulated guanine nucleotide exchange factor 4 (EPAC2)",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961681",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P30542",
+          "134",
+          "30",
+          "AC50",
+          "Binding affinity towards human ADORA1 in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961683",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P29274",
+          "135",
+          "30",
+          "AC50",
+          "Binding affinity towards human ADORA2A in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961684",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P0DMS8",
+          "140",
+          "15",
+          "AC50",
+          "Binding affinity towards human ADORA3 in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961686",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P35348",
+          "148",
+          "30",
+          "AC50",
+          "Agonist activity at human ADRA1A in an in vitro cell-based assay (NIBR assay) measured by fluorescent imaging plate reader",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961691",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P08913",
+          "150",
+          "30",
+          "AC50",
+          "Agonist activity at human ADRA2A in an in vitro cell-based assay measured by fluorescent imaging plate reader",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961692",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P08913",
+          "150",
+          "30",
+          "AC50",
+          "Antagonist activity at human ADRA2A in an in vitro cell-based assay measured by fluorescent imaging plate reader",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961694",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P18089",
+          "151",
+          "30",
+          "AC50",
+          "Binding affinity towards human ADRA2B in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961695",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P18825",
+          "152",
+          "30",
+          "AC50",
+          "Compound was evaluated for inhibition of human ADRA2C in an in vitro assay with cellular components measured by membrane filtration",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961696",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P08588",
+          "153",
+          "30",
+          "AC50",
+          "Agonist activity at human ADRB1 in an in vitro cell-based assay measured by time-resolved fluorescence resonance energy transfer method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961697",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P08588",
+          "153",
+          "30",
+          "AC50",
+          "Compound was evaluated for inhibition of human ADRB1 in an in vitro assay measured by radioactivity method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961698",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P07550",
+          "154",
+          "30",
+          "AC50",
+          "Agonist activity at human ADRB2 in an in vitro cell-based assay measured by time-resolved fluorescence resonance energy transfer method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961699",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P07550",
+          "154",
+          "30",
+          "AC50",
+          "Binding affinity towards human ADRB2 in an in vitro assay with cellular components measured by radioactivity method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961701",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P30556",
+          "185",
+          "30",
+          "AC50",
+          "Binding affinity towards human AGTR1 in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961703",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P15207",
+          "24208",
+          "30",
+          "AC50",
+          "Agonist activity at rat Ar in an in vitro cell free assay measured by time-resolved fluorescence resonance energy transfer method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961704",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P15207",
+          "24208",
+          "30",
+          "AC50",
+          "Antagonist activity at rat Ar in an in vitro cell free assay measured by time-resolved fluorescence resonance energy transfer method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961707",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P37288",
+          "552",
+          "30",
+          "AC50",
+          "Binding affinity towards human AVPR1A in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961708",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P30518",
+          "554",
+          "30",
+          "AC50",
+          "Binding affinity towards human AVPR2 in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961710",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P30411",
+          "624",
+          "30",
+          "AC50",
+          "Binding affinity towards human BDKRB2 in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961712",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P22002",
+          "24239",
+          "30",
+          "AC50",
+          "Compound was evaluated for inhibition of rat Cacna1c in an in vitro assay with cellular components measured by membrane filtration",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961714",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P32238",
+          "886",
+          "30",
+          "AC50",
+          "Binding affinity towards human CCKAR in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961715",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P32239",
+          "887",
+          "30",
+          "AC50",
+          "Binding affinity towards human CCKBR in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961720",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P11229",
+          "1128",
+          "30",
+          "AC50",
+          "Compound was evaluated for inhibition of human CHRM1 in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961721",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P08172",
+          "1129",
+          "30",
+          "AC50",
+          "Agonist activity at human CHRM2 in an in vitro cell-based assay measured by fluorescent imaging plate reader",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961722",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P08172",
+          "1129",
+          "30",
+          "AC50",
+          "Antagonist activity at human CHRM2 in an in vitro cell-based assay measured by fluorescent imaging plate reader",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961724",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P20309",
+          "1131",
+          "30",
+          "AC50",
+          "Binding affinity towards human CHRM3 in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961727",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P43681",
+          "1137",
+          "29.9999",
+          "AC50",
+          "Binding affinity towards human CHRNA4 in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961728",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P21554",
+          "1268",
+          "30",
+          "AC50",
+          "Agonist activity at human CNR1 in an in vitro cell-based assay measured by fluorescent imaging plate reader",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961729",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P21554",
+          "1268",
+          "30",
+          "AC50",
+          "Antagonist activity at human CNR1 in an in vitro cell-based assay measured by fluorescent imaging plate reader",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961734",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P21728",
+          "1812",
+          "30",
+          "AC50",
+          "Agonist activity at human DRD1 in an in vitro cell-based assay measured by time-resolved fluorescence resonance energy transfer method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961738",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P14416",
+          "1813",
+          "30",
+          "AC50",
+          "Binding affinity towards human DRD2 in an in vitro assay with cellular components measured by membrane filtration, scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961742",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P25101",
+          "1909",
+          "30",
+          "AC50",
+          "Binding affinity towards human EDNRA in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961748",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P03372",
+          "2099",
+          "30",
+          "AC50",
+          "Binding affinity towards human ESR1 in an in vitro cell free assay (NIBR assay) measured by fluorescence polarization method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961755",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P62813",
+          "29705",
+          "30",
+          "AC50",
+          "Binding affinity towards rat Gabra1 in an in vitro assay with cellular components measured by membrane filtration",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961758",
+          "",
+          "103195368",
+          "4041",
+          "Active",
+          "P62813",
+          "29705",
+          "2.1",
+          "AC50",
+          "Compound was evaluated for inhibition of rat Gabra1 in an in vitro assay with cellular components measured by membrane filtration",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961760",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "Q92847",
+          "2693",
+          "30",
+          "AC50",
+          "Binding affinity towards human GHSR in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961762",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P35439",
+          "24408",
+          "30",
+          "AC50",
+          "Binding affinity towards rat Grin1 in an in vitro assay with cellular components measured by membrane filtration",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961766",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P35367",
+          "3269",
+          "30",
+          "AC50",
+          "Binding affinity towards human HRH1 in an in vitro assay measured by filtration",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961767",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P25021",
+          "3274",
+          "30",
+          "AC50",
+          "Agonist activity at human HRH2 in an in vitro cell-based assay measured by time-resolved fluorescence resonance energy transfer method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961770",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P08908",
+          "3350",
+          "30",
+          "AC50",
+          "Agonist activity at human HTR1A in an in vitro cell-based assay measured by fluorescent imaging plate reader",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961771",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P08908",
+          "3350",
+          "30",
+          "AC50",
+          "Antagonist activity at human HTR1A in an in vitro cell-based assay measured by fluorescent imaging plate reader",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961773",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P28223",
+          "3356",
+          "30",
+          "AC50",
+          "Agonist activity at human HTR2A in an in vitro cell-based assay measured by fluorescent imaging plate reader",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961774",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P28223",
+          "3356",
+          "30",
+          "AC50",
+          "Antagonist activity at human HTR2A in an in vitro cell-based assay measured by fluorescent imaging plate reader",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961776",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P41595",
+          "3357",
+          "30",
+          "AC50",
+          "Agonist activity at human HTR2B in an in vitro cell-based assay (NIBR assay) measured by fluorescent imaging plate reader",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961778",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P41595",
+          "3357",
+          "30",
+          "AC50",
+          "Antagonist activity at human HTR2B in an in vitro cell-based assay measured by fluorescent imaging plate reader",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961780",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P28335",
+          "3358",
+          "25",
+          "AC50",
+          "Binding affinity towards human HTR2C in an in vitro assay with cellular components measured by radioactivity method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961781",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P46098",
+          "3359",
+          "30",
+          "AC50",
+          "Compound was evaluated for inhibition of human HTR3A in an in vitro assay with cellular components measured by membrane filtration, radioactivity method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961788",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P41968",
+          "4159",
+          "30",
+          "AC50",
+          "Binding affinity towards human MC3R in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961790",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "O43193",
+          "2862",
+          "30",
+          "AC50",
+          "Binding affinity towards human MLNR in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961791",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P25929",
+          "4886",
+          "30",
+          "AC50",
+          "Binding affinity towards human NPY1R in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961801",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "O75469",
+          "8856",
+          "30",
+          "AC50",
+          "Agonist activity at human NR1I2 in an in vitro cell free assay measured by time-resolved fluorescence resonance energy transfer method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961802",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "O75469",
+          "8856",
+          "30",
+          "AC50",
+          "Antagonist activity at human NR1I2 in an in vitro cell free assay measured by time-resolved fluorescence resonance energy transfer method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961803",
+          "",
+          "103195368",
+          "4041",
+          "Active",
+          "O75469",
+          "8856",
+          "3.1",
+          "AC50",
+          "Binding affinity towards human NR1I2 in an in vitro cell free assay measured by time-resolved fluorescence resonance energy transfer method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961807",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P04150",
+          "2908",
+          "30",
+          "AC50",
+          "Binding affinity towards human NR3C1 in an in vitro cell free assay measured by filtration, radioactivity method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961809",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P41143",
+          "4985",
+          "30",
+          "AC50",
+          "Binding affinity towards human OPRD1 in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961810",
+          "",
+          "103195368",
+          "4041",
+          "Active",
+          "P41145",
+          "4986",
+          "0.99",
+          "AC50",
+          "Binding affinity towards human OPRK1 in an in vitro assay with cellular components measured by membrane filtration, scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961811",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P35372",
+          "4988",
+          "30",
+          "AC50",
+          "Agonist activity at human OPRM1 in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961815",
+          "",
+          "103195368",
+          "4041",
+          "Active",
+          "Q08499",
+          "5144",
+          "5.2",
+          "AC50",
+          "Compound was evaluated for inhibition of human PDE4D in an in vitro cell free assay measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961817",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P06401",
+          "5241",
+          "30",
+          "AC50",
+          "Agonist activity at human PGR in an in vitro cell free assay measured by time-resolved fluorescence resonance energy transfer method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961825",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "Q63921",
+          "24693",
+          "16",
+          "AC50",
+          "Compound was evaluated for inhibition of rat Ptgs1 in an in vitro cell free assay measured by fluorescence spectroscopy",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961827",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P35354",
+          "5743",
+          "17.9999",
+          "AC50",
+          "Compound was evaluated for inhibition of human PTGS2 in an in vitro cell free assay measured by fluorescence spectroscopy",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961846",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P21731",
+          "6915",
+          "30",
+          "AC50",
+          "Binding affinity towards human TBXA2R in an in vitro assay with cellular components measured by scintillation proximity assay",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961847",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "Q01959",
+          "6531",
+          "21.9999",
+          "AC50",
+          "Binding affinity towards human SLC6A3 in an in vitro assay with cellular components measured by scintillation counting",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961848",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P23975",
+          "6530",
+          "30",
+          "AC50",
+          "Binding affinity towards human SLC6A2 in an in vitro assay with cellular components measured by scintillation counting",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961849",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P31645",
+          "6532",
+          "30",
+          "AC50",
+          "Binding affinity towards human SLC6A4 in an in vitro assay with cellular components measured by scintillation counting",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961852",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P21397",
+          "4128",
+          "30",
+          "AC50",
+          "Compound was evaluated for inhibition of human MAOA in an in vitro cell free assay measured by fluorescence spectroscopy",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961855",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "Q14432",
+          "5139",
+          "30",
+          "AC50",
+          "Compound was evaluated for inhibition of human PDE3A in an in vitro cell free assay measured by time-resolved fluorescence resonance energy transfer method",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961856",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P35462",
+          "1814",
+          "30",
+          "AC50",
+          "Binding affinity towards human DRD3 in an in vitro assay with cellular components measured by scintillation counting",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961858",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "P35348",
+          "148",
+          "18.9998",
+          "AC50",
+          "Antagonist activity at human ADRA1A in an in vitro cell-based assay measured by fluorescence spectroscopy",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1961878",
+          "",
+          "103195368",
+          "4041",
+          "Unspecified",
+          "Q9Y5N1",
+          "11255",
+          "30",
+          "AC50",
+          "Binding affinity towards human HRH3 in an in vitro assay with cellular components measured by scintillation counting",
+          "Confirmatory",
+          "37468498",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1963987",
+          "",
+          "597371",
+          "4041",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "HIV Cellular Data",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283389",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "0.000108147",
+          "AC50",
+          "TOX21_AR_BLA_Agonist_ch2: Tox21 HEK293T Androgen Receptor (AR) Agonism Beta-lactamase Assay, Channel 2 Readout of Cleaved Substrate",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283390",
+          "",
+          "528309582",
+          "4041",
+          "Inconclusive",
+          "",
+          "367",
+          "19.1571",
+          "AC50",
+          "TOX21_AR_BLA_Agonist_ratio: Tox21 HEK293T Androgen Receptor (AR) Agonism Beta-lactamase Assay, Ratio",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283391",
+          "",
+          "528309582",
+          "4041",
+          "Active",
+          "",
+          "367",
+          "5.98748e-05",
+          "AC50",
+          "TOX21_AR_LUC_MDAKB2_Antagonist_10nM_R1881: Tox21 MDa-kb2 Androgen Receptor (AR) Antagonism (10nM R1881) Luciferase Assay",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283392",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "4.83301e-05",
+          "AC50",
+          "TOX21_AR_BLA_Antagonist_viability: Viability Assessment in the Tox21 HEK293T Androgen Receptor (AR) Antagonism Beta-lactamase Assay",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283393",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "367",
+          "5.89801e-05",
+          "AC50",
+          "TOX21_AR_LUC_MDAKB2_Agonist: Tox21 MDa-kb2 Androgen Receptor (AR) Agonism Luciferase Assay",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283394",
+          "",
+          "528309582",
+          "4041",
+          "Inconclusive",
+          "",
+          "",
+          "4.00315",
+          "AC50",
+          "TOX21_AR_BLA_Agonist_ch1: Tox21 HEK293T Androgen Receptor (AR) Agonism Beta-lactamase Assay, Channel 1 Readout of Uncleaved Substrate",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283395",
+          "",
+          "528309582",
+          "4041",
+          "Active",
+          "",
+          "367",
+          "9.7744e-05",
+          "AC50",
+          "TOX21_AR_BLA_Antagonist_ratio: Tox21 HEK293T Androgen Receptor (AR) Antagonism Beta-lactamase Assay, Ratio",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283396",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "0.000162805",
+          "AC50",
+          "TOX21_AR_LUC_MDAKB2_Antagonist_10nM_R1881_viability: Viability Assessment in the Tox21 MDa-kb2 Androgen Receptor (AR) Antagonism (10nM R1881) Luciferase Assay",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283397",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "5.82998e-05",
+          "AC50",
+          "TOX21_Aromatase_LUC_Antagonist_viability: Viability Assessment in the Tox21 MCF-7aro Aromatase Antagonism Luciferase Assay",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283398",
+          "",
+          "528309582",
+          "4041",
+          "Active",
+          "",
+          "1588",
+          "0.000188246",
+          "AC50",
+          "TOX21_Aromatase_LUC_Antagonist: Tox21 MCF-7aro Aromatase Antagonism Luciferase Assay",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283399",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "23.0415",
+          "AC50",
+          "TOX21_MMP_viability: Viability Assessment in the Tox21 Mitochondrial Membrane Potential (MMP) Assay",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283400",
+          "",
+          "528309582",
+          "4041",
+          "Inconclusive",
+          "",
+          "5468",
+          "4.88672e-05",
+          "AC50",
+          "TOX21_PPARg_BLA_Agonist_ratio: Tox21 HEK293 Peroxisome Proliferator-activated Receptor-gamma (PPARg) Agonism Beta-lactamase Assay, Ratio",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283401",
+          "",
+          "528309582",
+          "4041",
+          "Inconclusive",
+          "",
+          "",
+          "7.73339e-05",
+          "AC50",
+          "TOX21_PPARg_BLA_Agonist_ch1: Tox21 HEK293 Peroxisome Proliferator-activated Receptor-gamma (PPARg) Agonism Beta-lactamase Assay, Channel 1 Readout of Uncleaved Substrate",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283402",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "19.1571",
+          "AC50",
+          "TOX21_PPARg_BLA_Agonist_ch2: Tox21 HEK293 Peroxisome Proliferator-activated Receptor-gamma (PPARg) Agonism Beta-lactamase Assay, Channel 2 Readout of Cleaved Substrate",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283403",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "7067",
+          "38.7589",
+          "AC50",
+          "TOX21_TR_LUC_GH3_Antagonist: Tox21 GH3 Thyroid Hormone Receptor Antagonism Luciferase Assay",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283403",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "7068",
+          "38.7589",
+          "AC50",
+          "TOX21_TR_LUC_GH3_Antagonist: Tox21 GH3 Thyroid Hormone Receptor Antagonism Luciferase Assay",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283404",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "7067",
+          "21.056",
+          "AC50",
+          "TOX21_TR_LUC_GH3_Agonist: Tox21 GH3 Thyroid Hormone Receptor Agonism Luciferase Assay",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283404",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "7068",
+          "21.056",
+          "AC50",
+          "TOX21_TR_LUC_GH3_Agonist: Tox21 GH3 Thyroid Hormone Receptor Agonism Luciferase Assay",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283405",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "23.0415",
+          "AC50",
+          "TOX21_AutoFluor_HEK293_Cell_green: Tox21 HEK293 Autofluorescence Assay for Cells at 535 nm (green)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283406",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "23.0415",
+          "AC50",
+          "TOX21_AutoFluor_HEK293_Cell_blue: Tox21 HEK293 Autofluorescence Assay for Cells at 460 nm (blue)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283407",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "0.00737327",
+          "AC50",
+          "TOX21_AutoFluor_HEK293_Cell_red: Tox21 HEK293 Autofluorescence Assay for Cells at 590 nm (red)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283408",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "23.0415",
+          "AC50",
+          "TOX21_AutoFluor_HEK293_Media_blue: Tox21 HEK293 Autofluorescence Assay for Media at 460 nm (blue)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283409",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "23.0415",
+          "AC50",
+          "TOX21_AutoFluor_HEK293_Media_green: Tox21 HEK293 Autofluorescence Assay for Media at 535 nm (green)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283410",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "3.98827",
+          "AC50",
+          "TOX21_AutoFluor_HEK293_Media_red: Tox21 HEK293 Autofluorescence Assay for Media at 590 nm (red)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283411",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "23.0415",
+          "AC50",
+          "TOX21_AutoFluor_HEPG2_Cell_blue: Tox21 HepG2 Autofluorescence Assay for Cells at 460 nm (blue)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283412",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "23.0415",
+          "AC50",
+          "TOX21_AutoFluor_HEPG2_Cell_green: Tox21 HepG2 Autofluorescence Assay for Cells at 535 nm (green)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283413",
+          "",
+          "528309582",
+          "4041",
+          "Inconclusive",
+          "",
+          "",
+          "23.0415",
+          "AC50",
+          "TOX21_AutoFluor_HEPG2_Cell_red: Tox21 HepG2 Autofluorescence Assay for Cells at  590 nm (red)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283414",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "23.0415",
+          "AC50",
+          "TOX21_AutoFluor_HEPG2_Media_blue: Tox21 HepG2 Autofluorescence Assay for Media at 460 nm (blue)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283415",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "0.392064",
+          "AC50",
+          "TOX21_AutoFluor_HEPG2_Media_green: Tox21 HepG2 Autofluorescence Assay for Media at 535 nm (green)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283416",
+          "",
+          "528309582",
+          "4041",
+          "Inconclusive",
+          "",
+          "",
+          "23.0415",
+          "AC50",
+          "TOX21_AutoFluor_HEPG2_Media_red: Tox21 HepG2 Autofluorescence Assay for Media at 590 nm (red)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283417",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "79915",
+          "5.89862e-05",
+          "AC50",
+          "TOX21_ELG1_LUC_Agonist: Tox21 HEK293T Enhanced Level of Genome Instability Gene 1 (ELG1/ATAD5) Agonism Luciferase Assay",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283418",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "2099",
+          "19.1571",
+          "AC50",
+          "TOX21_ERa_BLA_Agonist_ratio: Tox21 HEK293T Estrogen Receptor-alpha (ESR1) Agonism Beta-lactamase Assay, Ratio",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283419",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "2099",
+          "19.1571",
+          "AC50",
+          "TOX21_ERa_BLA_Antagonist_ratio: Tox21 HEK293T Estrogen Receptor-alpha (ESR1) Antagonism Beta-lactamase Assay, Ratio",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283420",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "0.000537791",
+          "AC50",
+          "TOX21_ELG1_LUC_Agonist_viability: Viability Assessment in the Tox21 HEK293T Enhanced Level of Genome Instability Gene 1 (ELG1/ATAD5) Agonism Luciferase Assay",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283421",
+          "",
+          "528309582",
+          "4041",
+          "Inconclusive",
+          "",
+          "",
+          "26.6516",
+          "AC50",
+          "TOX21_ERa_BLA_Agonist_ch1: Tox21 HEK293T Estrogen Receptor-alpha (ESR1) Agonism Beta-lactamase Assay, Channel 1 Readout of Uncleaved Substrate",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283422",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "30.6585",
+          "AC50",
+          "TOX21_ERa_BLA_Agonist_ch2: Tox21 HEK293T Estrogen Receptor-alpha (ESR1) Agonism Beta-lactamase Assay, Channel 2 Readout of Cleaved Substrate",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283423",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "19.1571",
+          "AC50",
+          "TOX21_ERa_BLA_Antagonist_viability: Viability Assessment in the Tox21 HEK293T Estrogen Receptor-alpha (ESR1) Antagonism Beta-lactamase Assay",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283424",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "2099",
+          "30.8417",
+          "AC50",
+          "TOX21_ERa_LUC_VM7_Agonist: Tox21 VM7 Estrogen Receptor-alpha (ESR1) Agonism Luciferase Assay",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283425",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "0.000668055",
+          "AC50",
+          "TOX21_ERa_LUC_VM7_Antagonist_0.5nM_E2_viability: Viability Assessment in the Tox21 VM7 Estrogen Receptor-alpha (ESR1) Antagonism (0.5nM E2) Luciferase Assay",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283426",
+          "",
+          "528309582",
+          "4041",
+          "Inconclusive",
+          "",
+          "",
+          "35.5488",
+          "AC50",
+          "TOX21_GR_BLA_Agonist_ch1: Tox21 HeLa Glucocorticoid Receptor (GR) Agonism Beta-lactamase Assay, Channel 1 Readout of Uncleaved Substrate",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283427",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "2908",
+          "27.9227",
+          "AC50",
+          "TOX21_GR_BLA_Antagonist_ratio: Tox21 HeLa Glucocorticoid Receptor (GR) Antagonism Beta-lactamase Assay, Ratio",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283428",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "5.89862e-05",
+          "AC50",
+          "TOX21_MMP_fitc: Tox21 Mitochondrial Membrane Potential (MMP) Assay, Fluorescein isothiocyanate (FITC, green)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283429",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "2099",
+          "23.0415",
+          "AC50",
+          "TOX21_ERa_LUC_VM7_Antagonist_0.5nM_E2: Tox21 VM7 Estrogen Receptor-alpha (ESR1) Antagonism (0.5nM E2) Luciferase Assay",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283430",
+          "",
+          "528309582",
+          "4041",
+          "Inconclusive",
+          "",
+          "",
+          "19.1571",
+          "AC50",
+          "TOX21_GR_BLA_Agonist_ch2: Tox21 HeLa Glucocorticoid Receptor (GR) Agonism Beta-lactamase Assay, Channel 2 Readout of Cleaved Substrate",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283431",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "2908",
+          "19.1571",
+          "AC50",
+          "TOX21_GR_BLA_Agonist_ratio: Tox21 HeLa Glucocorticoid Receptor (GR) Agonism Beta-lactamase Assay, Ratio",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283433",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "0.000706115",
+          "AC50",
+          "TOX21_GR_BLA_Antagonist_viability: Viability Assessment in the Tox21 HeLa Glucocorticoid Receptor (GR) Antagonism Beta-lactamase Assay",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283443",
+          "",
+          "528309582",
+          "4041",
+          "Inconclusive",
+          "",
+          "",
+          "23.0415",
+          "AC50",
+          "TOX21_MMP_rhodamine: Tox21 Mitochondrial Membrane Potential (MMP) Assay, Rhodamine (red)",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283444",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "39.6942",
+          "AC50",
+          "TOX21_TR_LUC_GH3_Antagonist_viability: Viability Assessment in the Tox21 GH3 Thyroid Hormone Receptor Antagonism Luciferase Reporter Follow-Up Assay",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283445",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "8.45997e-06",
+          "AC50",
+          "TOX21_AhR_LUC_Agonist_viability: Viability Assessment in the Tox21 HepG2 Aryl Hydrocarbon Receptor (AhR) Agonism Luciferase Assay",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283446",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "196",
+          "23.0415",
+          "AC50",
+          "TOX21_AhR_LUC_Agonist: Tox21 HepG2 Aryl Hydrocarbon Receptor (AhR) Agonism Luciferase Assay",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283553",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "7157",
+          "39.9586",
+          "AC50",
+          "TOX21_p53_BLA_p1_ratio: Tox21 HCT-116 p53 Agonism Beta-lactamase Assay, Ratio, Phase 1",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283554",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "7.11098",
+          "AC50",
+          "TOX21_p53_BLA_p1_ch1: Tox21 HCT-116 p53 Agonism Beta-lactamase Assay, Phase 1, Channel 1 Readout of Uncleaved Substrate",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283558",
+          "",
+          "528309582",
+          "4041",
+          "Active",
+          "",
+          "",
+          "34.5227",
+          "AC50",
+          "TOX21_p53_BLA_p1_ch2: Tox21 HCT-116 p53 Agonism Beta-lactamase Assay, Phase 1, Channel 2 Readout of Cleaved Substrate",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283568",
+          "",
+          "528309582",
+          "4041",
+          "Active",
+          "",
+          "",
+          "4.90784e-05",
+          "AC50",
+          "TOX21_DT40_LUC: Tox21 DNA Damage Assay in wild-type DT40 cells",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283571",
+          "",
+          "528309582",
+          "4041",
+          "Inconclusive",
+          "",
+          "",
+          "23.0415",
+          "AC50",
+          "TOX21_p53_BLA_p1_viability: Viability Assessment in the Tox21 HCT-116 p53 Agonism Beta-lactamase Assay, Phase 1",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283574",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "30.2162",
+          "AC50",
+          "TOX21_ERa_BLA_Antagonist_ch1: Tox21 HEK293T Estrogen Receptor-alpha (ESR1) Antagonism Beta-lactamase Assay, Channel 1 Readout of Uncleaved Substrate",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283575",
+          "",
+          "528309582",
+          "4041",
+          "Inconclusive",
+          "",
+          "",
+          "19.1571",
+          "AC50",
+          "TOX21_ERa_BLA_Antagonist_ch2: Tox21 HEK293T Estrogen Receptor-alpha (ESR1) Antagonism Beta-lactamase Assay, Channel 2 Readout of Cleaved Substrate",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283577",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "31.9521",
+          "AC50",
+          "TOX21_GR_BLA_Antagonist_ch1: Tox21 HeLa Glucocorticoid Receptor (GR) Antagonism Beta-lactamase Assay, Channel 1 Readout of Uncleaved Substrate",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283580",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "19.1571",
+          "AC50",
+          "TOX21_GR_BLA_Antagonist_ch2: Tox21 HeLa Glucocorticoid Receptor (GR) Antagonism Beta-lactamase Assay, Channel 2 Readout of Cleaved Substrate",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283587",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "3.37097e-05",
+          "AC50",
+          "TOX21_AR_BLA_Antagonist_ch1: Tox21 HEK293T Androgen Receptor (AR) Antagonism Beta-lactamase Assay, Channel 1 Readout of Uncleaved Substrate",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283588",
+          "",
+          "528309582",
+          "4041",
+          "Active",
+          "",
+          "",
+          "0.000163439",
+          "AC50",
+          "TOX21_AR_BLA_Antagonist_ch2: Tox21 HEK293T Androgen Receptor (AR) Antagonism Beta-lactamase Assay, Channel 2 Readout of Cleaved Substrate",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283589",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "9.22458e-05",
+          "AC50",
+          "TOX21_p53_BLA_p2_ch1: Tox21 HCT-116 p53 Agonism Beta-lactamase Assay, Phase 2, Channel 1 Readout of Uncleaved Substrate",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283590",
+          "",
+          "528309582",
+          "4041",
+          "Active",
+          "",
+          "",
+          "5.9609e-05",
+          "AC50",
+          "TOX21_p53_BLA_p2_ch2: Tox21 HCT-116 p53 Agonism Beta-lactamase Assay, Phase 2, Channel 2 Readout of Cleaved Substrate",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283591",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "23.0415",
+          "AC50",
+          "TOX21_p53_BLA_p2_viability: Viability Assessment in the Tox21 HCT-116 p53 Agonism Beta-lactamase Assay, Phase 2",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283592",
+          "",
+          "528309582",
+          "4041",
+          "Active",
+          "",
+          "7157",
+          "0.000141297",
+          "AC50",
+          "TOX21_p53_BLA_p2_ratio: Tox21 HCT-116 p53 Agonism Beta-lactamase Assay, Ratio, Phase 2",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283593",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "23.0415",
+          "AC50",
+          "TOX21_p53_BLA_p3_viability: Viability Assessment in the Tox21 HCT-116 p53 Agonism Beta-lactamase Assay, Phase 3",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283594",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "23.0415",
+          "AC50",
+          "TOX21_p53_BLA_p3_ch1: Tox21 HCT-116 p53 Agonism Beta-lactamase Assay, Phase 3, Channel 1 Readout of Uncleaved Substrate",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283595",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "29.4256",
+          "AC50",
+          "TOX21_p53_BLA_p3_ch2: Tox21 HCT-116 p53 Agonism Beta-lactamase Assay, Phase 3, Channel 2 Readout of Cleaved Substrate",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283596",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "7157",
+          "40.5268",
+          "AC50",
+          "TOX21_p53_BLA_p3_ratio: Tox21 HCT-116 p53 Agonism Beta-lactamase Assay, Ratio, Phase 3",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283597",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "5.92264e-05",
+          "AC50",
+          "TOX21_p53_BLA_p4_viability: Viability Assessment in the Tox21 HCT-116 p53 Agonism Beta-lactamase Assay, Phase 4",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283598",
+          "",
+          "528309582",
+          "4041",
+          "Active",
+          "",
+          "",
+          "6.26063e-05",
+          "AC50",
+          "TOX21_p53_BLA_p5_ch1: Tox21 HCT-116 p53 Agonism Beta-lactamase Assay, Phase 5, Channel 1 Readout of Uncleaved Substrate",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283599",
+          "",
+          "528309582",
+          "4041",
+          "Active",
+          "",
+          "7157",
+          "0.000103558",
+          "AC50",
+          "TOX21_p53_BLA_p5_ratio: Tox21 HCT-116 p53 Agonism Beta-lactamase Assay, Ratio, Phase 5",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283600",
+          "",
+          "528309582",
+          "4041",
+          "Active",
+          "",
+          "",
+          "0.000386052",
+          "AC50",
+          "TOX21_p53_BLA_p5_viability: Viability Assessment in the Tox21 HCT-116 p53 Agonism Beta-lactamase Assay, Phase 5",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283601",
+          "",
+          "528309582",
+          "4041",
+          "Active",
+          "",
+          "7157",
+          "2.6684e-05",
+          "AC50",
+          "TOX21_p53_BLA_p4_ratio: Tox21 HCT-116 p53 Agonism Beta-lactamase Assay, Ratio, Phase 4",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283602",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "0.000411491",
+          "AC50",
+          "TOX21_p53_BLA_p4_ch1: Tox21 HCT-116 p53 Agonism Beta-lactamase Assay, Phase 4, Channel 1 Readout of Uncleaved Substrate",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283603",
+          "",
+          "528309582",
+          "4041",
+          "Active",
+          "",
+          "",
+          "3.6168e-05",
+          "AC50",
+          "TOX21_p53_BLA_p4_ch2: Tox21 HCT-116 p53 Agonism Beta-lactamase Assay, Phase 4, Channel 2 Readout of Cleaved Substrate",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283604",
+          "",
+          "528309582",
+          "4041",
+          "Active",
+          "",
+          "",
+          "0.0180304",
+          "AC50",
+          "TOX21_p53_BLA_p5_ch2: Tox21 HCT-116 p53 Agonism Beta-lactamase Assay, Phase 5, Channel 2 Readout of Cleaved Substrate",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283792",
+          "",
+          "528309582",
+          "4041",
+          "Inactive",
+          "",
+          "",
+          "5.71237",
+          "AC50",
+          "TOX21_MMP_ratio: Tox21 Mitochondrial Membrane Potential (MMP) Assay, Ratio",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283922",
+          "",
+          "528309582",
+          "4041",
+          "Active",
+          "",
+          "8438",
+          "7.77603e-05",
+          "AC50",
+          "TOX21_DT40_100_LUC: Tox21 DNA Damage Assay in DT40 cells with Rev3 gene deletions",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283922",
+          "",
+          "528309582",
+          "4041",
+          "Active",
+          "",
+          "387703",
+          "7.77603e-05",
+          "AC50",
+          "TOX21_DT40_100_LUC: Tox21 DNA Damage Assay in DT40 cells with Rev3 gene deletions",
+          "Other",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "2283923",
+          "",
+          "528309582",
+          "4041",
+          "Active",
+          "",
+          "5980",
+          "5.42122e-05",
+          "AC50",
+          "TOX21_DT40_657_LUC: Tox21 DNA Damage Assay in DT40 cells with Ku70 and Rad54 gene deletions",
+          "Other",
+          "",
+          ""
+        ]
+      }
+    ]
+  }
+}

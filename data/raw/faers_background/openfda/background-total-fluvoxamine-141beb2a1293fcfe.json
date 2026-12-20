@@ -1,0 +1,411 @@
+{
+  "meta": {
+    "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+    "terms": "https://open.fda.gov/terms/",
+    "license": "https://open.fda.gov/license/",
+    "last_updated": "2026-10-28",
+    "results": {
+      "skip": 0,
+      "limit": 1,
+      "total": 5239
+    }
+  },
+  "results": [
+    {
+      "safetyreportversion": "2",
+      "safetyreportid": "10004142",
+      "primarysourcecountry": "DE",
+      "occurcountry": "DE",
+      "transmissiondateformat": "102",
+      "transmissiondate": "20141212",
+      "reporttype": "1",
+      "serious": "1",
+      "seriousnesshospitalization": "1",
+      "receivedateformat": "102",
+      "receivedate": "20140312",
+      "receiptdateformat": "102",
+      "receiptdate": "20140416",
+      "fulfillexpeditecriteria": "1",
+      "companynumb": "DE-009507513-1403DEU003337",
+      "duplicate": "1",
+      "reportduplicate": {
+        "duplicatesource": "MERCK",
+        "duplicatenumb": "DE-009507513-1403DEU003337"
+      },
+      "primarysource": {
+        "reportercountry": "DE",
+        "qualification": "1"
+      },
+      "sender": {
+        "sendertype": "2",
+        "senderorganization": "FDA-Public Use"
+      },
+      "receiver": {
+        "receivertype": "6",
+        "receiverorganization": "FDA"
+      },
+      "patient": {
+        "patientonsetage": "15",
+        "patientonsetageunit": "801",
+        "patientweight": "84",
+        "patientsex": "2",
+        "reaction": [
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Seizure like phenomena",
+            "reactionoutcome": "6"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Myoclonus",
+            "reactionoutcome": "6"
+          }
+        ],
+        "drug": [
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "REMERGIL",
+            "drugauthorizationnumb": "020415",
+            "drugstructuredosagenumb": "7.5",
+            "drugstructuredosageunit": "003",
+            "drugseparatedosagenumb": "1",
+            "drugintervaldosageunitnumb": "1",
+            "drugintervaldosagedefinition": "804",
+            "drugdosagetext": "7.5 MG, QD",
+            "drugdosageform": "TABLET",
+            "drugadministrationroute": "048",
+            "drugindication": "DEPRESSION",
+            "drugstartdateformat": "610",
+            "drugstartdate": "201103",
+            "actiondrug": "5",
+            "drugrecurreadministration": "3"
+          },
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "FLUVOXAMINE MALEATE",
+            "drugstructuredosagenumb": "50",
+            "drugstructuredosageunit": "003",
+            "drugseparatedosagenumb": "1",
+            "drugintervaldosageunitnumb": "1",
+            "drugintervaldosagedefinition": "804",
+            "drugdosagetext": "50 MG, QD",
+            "drugadministrationroute": "048",
+            "drugindication": "DEPRESSION",
+            "drugstartdateformat": "610",
+            "drugstartdate": "201103",
+            "actiondrug": "5",
+            "drugrecurreadministration": "3",
+            "openfda": {
+              "application_number": [
+                "ANDA217917",
+                "ANDA220328",
+                "ANDA217024",
+                "NDA021519",
+                "ANDA091476",
+                "ANDA219055",
+                "ANDA212182",
+                "ANDA075900",
+                "ANDA091482",
+                "ANDA075902"
+              ],
+              "brand_name": [
+                "FLUVOXAMINE MALEATE"
+              ],
+              "generic_name": [
+                "FLUVOXAMINE MALEATE"
+              ],
+              "manufacturer_name": [
+                "Bionpharma Inc.",
+                "Upsher-Smith Laboratories, LLC",
+                "Camber Pharmaceuticals, Inc.",
+                "ANI Pharmaceuticals, Inc.",
+                "Par Health USA, LLC",
+                "Ajanta Pharma USA Inc.",
+                "Chartwell RX, LLC",
+                "Actavis Pharma, Inc.",
+                "Apotex Corp"
+              ],
+              "product_ndc": [
+                "69452-454",
+                "69452-455",
+                "0832-6025",
+                "0832-6026",
+                "31722-064",
+                "31722-065",
+                "62559-158",
+                "62559-159",
+                "62559-160",
+                "10370-175",
+                "10370-176",
+                "27241-274",
+                "27241-275",
+                "69452-182",
+                "69452-183",
+                "62135-931",
+                "62135-932",
+                "62135-933",
+                "69452-287",
+                "69452-288",
+                "69452-289",
+                "0228-2848",
+                "0228-2849",
+                "60505-0164",
+                "60505-0165",
+                "60505-0166"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "ORAL"
+              ],
+              "substance_name": [
+                "FLUVOXAMINE MALEATE"
+              ],
+              "rxcui": [
+                "903884",
+                "903887",
+                "903873",
+                "903879",
+                "903891"
+              ],
+              "spl_id": [
+                "2df4f998-43b1-dca5-e063-6394a90aae95",
+                "e8d5c618-7a45-447a-bb44-71c9fe5b10c5",
+                "3d922dc6-629d-73e8-e063-6294a90a7d09",
+                "cfb2098d-d30b-4a8e-84c1-aeb8065b519c",
+                "26cb8a8c-1b8a-4f72-b0c2-218b83098116",
+                "658eeffd-e919-4d41-8814-e55273a471e9",
+                "19874c71-b387-6008-e063-6294a90ab365",
+                "2c617129-3c30-3713-e063-6294a90af923",
+                "2fa05c01-e84f-99b2-e063-6394a90af57f",
+                "b051dd36-d5c1-48f0-93d9-1d6fae21b16f",
+                "2aa18614-fba5-8c56-f4fd-e8cb590e2284"
+              ],
+              "spl_set_id": [
+                "2df4f9cf-5803-d8ea-e063-6394a90ad855",
+                "49601858-df61-4522-ac99-0d2892f92e11",
+                "e5574f41-d4df-42d5-baae-b317fb7c88bf",
+                "7ecd83ec-88f5-4f85-9cc2-9068375d8820",
+                "d492230c-f56a-4759-ba86-7090b9f44063",
+                "0a6836ab-bd0e-410b-82af-07720e386532",
+                "9924422b-7c90-42bf-a680-ffd92063d5f0",
+                "b8320308-084f-43fb-9b1d-5620a0efaf46",
+                "191912e6-b3c8-be1a-e063-6394a90a8dd4",
+                "8bbd7e39-b9ab-4716-9522-aa8c4b92210e",
+                "6eeb14df-6fcf-a737-5359-5744eb4accea"
+              ],
+              "package_ndc": [
+                "69452-454-20",
+                "69452-454-30",
+                "69452-454-32",
+                "69452-455-20",
+                "69452-455-30",
+                "69452-455-32",
+                "0832-6025-30",
+                "0832-6026-30",
+                "31722-064-30",
+                "31722-064-01",
+                "31722-065-30",
+                "31722-065-01",
+                "62559-158-01",
+                "62559-159-01",
+                "62559-160-01",
+                "10370-175-11",
+                "10370-175-10",
+                "10370-176-11",
+                "10370-176-28",
+                "27241-274-30",
+                "27241-275-30",
+                "69452-182-13",
+                "69452-182-32",
+                "69452-183-13",
+                "69452-183-32",
+                "62135-931-90",
+                "62135-932-60",
+                "62135-933-30",
+                "69452-287-20",
+                "69452-288-20",
+                "69452-288-30",
+                "69452-288-32",
+                "69452-289-20",
+                "0228-2848-03",
+                "0228-2849-03",
+                "60505-0164-1",
+                "60505-0164-2",
+                "60505-0165-1",
+                "60505-0165-2",
+                "60505-0166-1",
+                "60505-0166-2"
+              ],
+              "unii": [
+                "5LGN83G74V"
+              ]
+            }
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "ZINC SULFATE",
+            "drugstructuredosagenumb": "20",
+            "drugstructuredosageunit": "003",
+            "drugseparatedosagenumb": "3",
+            "drugintervaldosageunitnumb": "1",
+            "drugintervaldosagedefinition": "804",
+            "drugdosagetext": "20 MG, TID",
+            "drugadministrationroute": "048",
+            "drugindication": "ZINC DEFICIENCY",
+            "drugrecurreadministration": "3",
+            "openfda": {
+              "application_number": [
+                "ANDA216135",
+                "ANDA217074",
+                "NDA209377",
+                "ANDA216249",
+                "ANDA216145",
+                "ANDA219585",
+                "ANDA218059"
+              ],
+              "brand_name": [
+                "ZINC SULFATE"
+              ],
+              "generic_name": [
+                "ZINC SULFATE",
+                "ZINC SULFATE INJECTION,",
+                "ZINC SULFATE INJECTION"
+              ],
+              "manufacturer_name": [
+                "Somerset Therapeutics, LLC",
+                "Zydus Pharmaceuticals USA Inc.",
+                "American Regent, Inc.",
+                "Gland Pharma Limited",
+                "Fresenius Kabi USA, LLC",
+                "Piramal Critical Care Inc.",
+                "Zydus Lifesciences Limited",
+                "Camber Pharmaceuticals, Inc.",
+                "Apotex Corp"
+              ],
+              "product_ndc": [
+                "70069-691",
+                "70069-692",
+                "70710-1876",
+                "70710-1877",
+                "70710-1878",
+                "0517-6101",
+                "0517-6103",
+                "0517-8005",
+                "68083-498",
+                "68083-499",
+                "68083-608",
+                "65219-401",
+                "65219-403",
+                "65219-405",
+                "66794-255",
+                "66794-239",
+                "66794-240",
+                "70771-1848",
+                "70771-1849",
+                "70771-1850",
+                "31722-453",
+                "31722-454",
+                "31722-455",
+                "60505-6260",
+                "60505-6261"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "INTRAVENOUS"
+              ],
+              "substance_name": [
+                "ZINC SULFATE",
+                "ZINC SULFATE, UNSPECIFIED FORM"
+              ],
+              "rxcui": [
+                "2201521",
+                "2201524",
+                "2369390"
+              ],
+              "spl_id": [
+                "e1880316-9556-4529-8ba1-8669113a993e",
+                "245bc553-262e-47ff-91d0-0b7c136b6413",
+                "daf09709-3280-43f1-9db6-e5dbad4c060b",
+                "cfa59996-1de2-4313-a7ac-1766764513e2",
+                "af258d83-398d-4601-ab09-14c9fe383cc2",
+                "2983a6f9-6e71-82b0-e063-6294a90ad007",
+                "408d57c6-f539-d129-e063-6394a90a226b",
+                "4a7d1f4a-5a38-48a6-9eae-0616d6c77ecd",
+                "4c2fa3c5-612d-9133-e063-6394a90ab707",
+                "5896cfbb-5571-509f-40d9-da61c8263869"
+              ],
+              "spl_set_id": [
+                "c9d45d0e-a165-4112-81f9-c0e455572ecf",
+                "95aa8437-10bc-4205-939f-d21d8fa52a00",
+                "4b528c88-07a0-4dce-84c6-ccd32555bbff",
+                "8f354f0a-4e10-4e4e-b86c-49d97cbd631d",
+                "37d54dcd-b720-4168-bfb2-c8f381466aac",
+                "0b6078d9-624c-e162-e063-6394a90a147d",
+                "dfa8a859-c285-17a3-e053-2a95a90a9343",
+                "74d8d07b-cfd9-4262-b689-fea12673bbd1",
+                "49698d00-f44b-4b1f-ae34-6b9067911757",
+                "b9cf2dab-6ec8-e099-464a-af46a3601971"
+              ],
+              "package_ndc": [
+                "70069-692-01",
+                "70069-692-25",
+                "70069-691-01",
+                "70069-691-25",
+                "70710-1876-1",
+                "70710-1876-7",
+                "70710-1877-1",
+                "70710-1877-7",
+                "70710-1878-1",
+                "70710-1878-7",
+                "0517-6103-01",
+                "0517-6103-25",
+                "0517-8005-01",
+                "0517-8005-25",
+                "0517-6101-01",
+                "0517-6101-25",
+                "68083-498-25",
+                "68083-499-25",
+                "68083-608-25",
+                "65219-403-01",
+                "65219-403-03",
+                "65219-405-02",
+                "65219-405-05",
+                "65219-401-00",
+                "65219-401-01",
+                "66794-255-02",
+                "66794-255-42",
+                "66794-240-02",
+                "66794-240-42",
+                "66794-239-02",
+                "66794-239-42",
+                "70771-1848-1",
+                "70771-1848-7",
+                "70771-1849-1",
+                "70771-1849-7",
+                "70771-1850-1",
+                "70771-1850-7",
+                "31722-453-10",
+                "31722-453-31",
+                "31722-454-10",
+                "31722-454-31",
+                "31722-455-32",
+                "31722-455-31",
+                "60505-6260-0",
+                "60505-6260-5",
+                "60505-6261-0",
+                "60505-6261-5"
+              ],
+              "unii": [
+                "89DS0H96TB"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

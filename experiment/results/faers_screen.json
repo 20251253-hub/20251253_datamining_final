@@ -1,0 +1,71 @@
+{
+  "status": "faers_screen_complete",
+  "source": "openFDA drug/event (FDA Adverse Event Reporting System)",
+  "partner": "fluvoxamine",
+  "partner_reports": 6609,
+  "class_members_queried": 32,
+  "class_members_co_reported": 27,
+  "co_reporting_totals": {
+    "lorazepam": 670,
+    "clonazepam": 658,
+    "diazepam": 426,
+    "alprazolam": 360,
+    "zolpidem": 337,
+    "midazolam": 160,
+    "flunitrazepam": 106,
+    "oxazepam": 106,
+    "bromazepam": 62,
+    "flurazepam": 49,
+    "temazepam": 37,
+    "triazolam": 36,
+    "ethyl loflazepate": 29,
+    "nitrazepam": 29,
+    "delorazepam": 25,
+    "estazolam": 24,
+    "lormetazepam": 18,
+    "clotiazepam": 16,
+    "nordazepam": 15,
+    "prazepam": 9,
+    "cloxazolam": 8,
+    "fludiazepam": 2,
+    "haloxazolam": 2,
+    "medazepam": 2,
+    "nimetazepam": 1,
+    "oxazolam": 1,
+    "tetrazepam": 1
+  },
+  "core_pairs_retrieved": {
+    "alprazolam+fluvoxamine": 360,
+    "diazepam+fluvoxamine": 426,
+    "lorazepam+fluvoxamine": 670
+  },
+  "rows_written": {
+    "faers_pair_counts.csv": 32,
+    "faers_reports.csv": 1456,
+    "faers_report_drugs.csv": 25271,
+    "faers_report_reactions.csv": 8087,
+    "faers_reaction_profiles.csv": 150,
+    "faers_demographics.csv": 48
+  },
+  "total_rows_written": 35044,
+  "reaction_terms_in_all_core_pairs": [
+    "ANXIETY",
+    "DEPRESSION",
+    "DRUG INEFFECTIVE",
+    "DRUG INTERACTION",
+    "ELECTROCARDIOGRAM QT PROLONGED",
+    "FATIGUE",
+    "NAUSEA",
+    "OFF LABEL USE",
+    "SOMNOLENCE",
+    "SUICIDE ATTEMPT",
+    "TOXICITY TO VARIOUS AGENTS"
+  ],
+  "pairs_compared": [
+    "alprazolam+fluvoxamine",
+    "diazepam+fluvoxamine",
+    "lorazepam+fluvoxamine"
+  ],
+  "requests_used_this_run": 0,
+  "interpretation_limit": "FAERS holds spontaneous reports. A count is a count of reports, shaped by reporting behaviour, prescription volume and attention, so it is not an incidence, not a risk, and not evidence that a drug caused the event. Reports listing two drugs do not establish an interaction, and the two combinations cannot be ranked against each other by their totals. Age and sex are reported fields and are frequently absent."
+}

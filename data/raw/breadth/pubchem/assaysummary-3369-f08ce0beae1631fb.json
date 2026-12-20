@@ -1,0 +1,295 @@
+{
+  "Table": {
+    "Columns": {
+      "Column": [
+        "AID",
+        "Panel Member ID",
+        "SID",
+        "CID",
+        "Activity Outcome",
+        "Target Accession",
+        "Target GeneID",
+        "Activity Value [uM]",
+        "Activity Name",
+        "Assay Name",
+        "Assay Type",
+        "PubMed ID",
+        "RNAi"
+      ]
+    },
+    "Row": [
+      {
+        "Cell": [
+          "23479",
+          "",
+          "103174587",
+          "3369",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Partition coefficient (logP)",
+          "Other",
+          "7359533",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "139100",
+          "",
+          "103174587",
+          "3369",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Logarithm of effective dose evaluated using the foot-shock test in mice",
+          "Other",
+          "6876077",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "194131",
+          "",
+          "103174587",
+          "3369",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "ED50 value was reported as log1/C, which is the concentration required to reduce locomotor activity by 50% in rats",
+          "Other",
+          "7359533",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "194132",
+          "",
+          "103174587",
+          "3369",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Fourfod increase in lever pressing in punished rats, ED50 value reported as log1/C",
+          "Other",
+          "7359533",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "194134",
+          "",
+          "103174587",
+          "3369",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Halving of lever pressing in non punished rats, ED50 value reported as log 1/C",
+          "Other",
+          "7359533",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "227697",
+          "",
+          "103174587",
+          "3369",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Compound was evaluated for the Anti-fighting behavior.",
+          "Other",
+          "2202830",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "227698",
+          "",
+          "103174587",
+          "3369",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Evaluation for the Anti-pentylenetetrazole effect.",
+          "Other",
+          "2202830",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "228469",
+          "",
+          "103174587",
+          "3369",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Evaluation of inclined screen test.",
+          "Other",
+          "2202830",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "346025",
+          "",
+          "103174587",
+          "3369",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Binding affinity to beta cyclodextrin",
+          "Other",
+          "19056282",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1150161",
+          "",
+          "103174587",
+          "3369",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Sedative activity in mouse",
+          "Other",
+          "926122",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1150162",
+          "",
+          "103174587",
+          "3369",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Muscle relaxant activity in mouse",
+          "Other",
+          "926122",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1150163",
+          "",
+          "103174587",
+          "3369",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Taming activity in mouse assessed as suppression of electrical current-induced aggressive behavior by foot-shock test",
+          "Other",
+          "926122",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1150164",
+          "",
+          "103174587",
+          "3369",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Anticonvulsion activity in mouse assessed as protection against pentylenetetrazole-induced convulsion",
+          "Other",
+          "926122",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1150165",
+          "",
+          "103174587",
+          "3369",
+          "Unspecified",
+          "",
+          "",
+          "",
+          "",
+          "Muscle relaxant activity in cat suspended by scruff of neck assessed as relaxation of body and hind legs",
+          "Other",
+          "926122",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1671498",
+          "",
+          "103174587",
+          "3369",
+          "Unspecified",
+          "",
+          "",
+          "19.9526",
+          "IC50",
+          "Antiviral activity determined as inhibition of SARS-CoV-2 induced cytotoxicity of VERO-6 cells at 10 uM after 48 hours exposure to 0.01 MOI SARS CoV-2 virus by high content imaging",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      },
+      {
+        "Cell": [
+          "1671498",
+          "",
+          "103174587",
+          "3369",
+          "Unspecified",
+          "",
+          "",
+          "20",
+          "IC50",
+          "Antiviral activity determined as inhibition of SARS-CoV-2 induced cytotoxicity of VERO-6 cells at 10 uM after 48 hours exposure to 0.01 MOI SARS CoV-2 virus by high content imaging",
+          "Confirmatory",
+          "",
+          ""
+        ]
+      }
+    ]
+  }
+}

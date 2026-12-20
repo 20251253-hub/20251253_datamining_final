@@ -1,0 +1,184 @@
+{
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01401491",
+          "briefTitle": "Treatment Strategy for Refractory Schizophrenia: Drug Interaction Between Clozapine and Fluvoxamine"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2008-01"
+          },
+          "completionDateStruct": {
+            "date": "2010-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Schizophrenia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 80
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "clozapine plus fluvoxamine"
+            },
+            {
+              "name": "clozapine plus placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06969287",
+          "briefTitle": "Mitigating Delirium With Fluvoxamine Treatment for Non-Cardiac Surgery"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2026-04-06"
+          },
+          "completionDateStruct": {
+            "date": "2028-04-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Delirium",
+            "Surgery-Complications"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 46
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Fluvoxamine"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04539951",
+          "briefTitle": "Pragmatic Trial of Obsessive-compulsive Disorder"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2020-09-22"
+          },
+          "completionDateStruct": {
+            "date": "2028-12-31"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Obsessive-Compulsive Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 1600
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Sertraline 200 milligram(mg)"
+            },
+            {
+              "name": "Sertraline 300 milligram(mg)"
+            },
+            {
+              "name": "Fluvoxamine"
+            },
+            {
+              "name": "Venlafaxine"
+            },
+            {
+              "name": "Augment with Memantine"
+            },
+            {
+              "name": "Augment with Aripiprazole"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00074815",
+          "briefTitle": "Treatment of Obsessive Compulsive Disorder in Children"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2003-09"
+          },
+          "completionDateStruct": {
+            "date": "2009-11"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Obsessive-Compulsive Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 124
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Serotonin reuptake inhibitors management"
+            },
+            {
+              "name": "Cognitive behavioral therapy by a psychologist"
+            },
+            {
+              "name": "Instructional cognitive behavioral therapy by a psychiatrist"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

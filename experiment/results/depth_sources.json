@@ -1,0 +1,67 @@
+{
+  "status": "depth_sources_complete",
+  "chembl": {
+    "compounds": 33,
+    "records_retrieved": 13105,
+    "human_records": 3493,
+    "records_reported": 13105,
+    "distinct_targets": 357,
+    "distinct_assays": 2903,
+    "distinct_documents": 598,
+    "assay_types": {
+      "A": 1771,
+      "F": 2279,
+      "B": 3395,
+      "P": 176,
+      "T": 5482,
+      "U": 2
+    },
+    "top_organisms": {
+      "Rattus norvegicus": 5960,
+      "Homo sapiens": 3493,
+      "Mus musculus": 966,
+      "Severe acute respiratory syndrome coronavirus 2": 52,
+      "Bos taurus": 36,
+      "Cavia porcellus": 33,
+      "Oryctolagus cuniculus": 28,
+      "Cercopithecidae": 23
+    },
+    "retrieval_was_complete": true,
+    "reading": "The analysis used the human-target subset. This is the whole record, which says how much of the measured evidence that subset represents.",
+    "not_the_same_count_as_the_class_screen": "The class screen counted human-target activity for the subset of compounds it resolved and filtered to its own assay criteria. This counts every record whose target organism is human, across all screened compounds. The two are different measurements of different sets and must not be presented as one number or compared as if one contradicted the other."
+  },
+  "labels": {
+    "labels_retrieved": 99,
+    "with_drug_interactions_section": 84,
+    "with_boxed_warning": 96,
+    "warning_sections": 293,
+    "sections_naming_the_partner": 53,
+    "reading": "Approved label text is the existing regulatory position, not a result measured here."
+  },
+  "trials": {
+    "registrations": 1355,
+    "naming_the_partner": 78,
+    "by_status": {
+      "COMPLETED": 874,
+      "UNKNOWN": 184,
+      "TERMINATED": 96,
+      "RECRUITING": 85,
+      "WITHDRAWN": 46,
+      "NOT_YET_RECRUITING": 43,
+      "ACTIVE_NOT_RECRUITING": 17,
+      "ENROLLING_BY_INVITATION": 5
+    },
+    "with_enrollment": 1303,
+    "reading": "A registration records that a study was planned, not that it reported a result or that the result applies to this combination."
+  },
+  "rows_written": {
+    "depth_chembl_activities.csv": 13105,
+    "depth_chembl_coverage.csv": 33,
+    "depth_labels.csv": 99,
+    "depth_label_interactions.csv": 293,
+    "depth_trials.csv": 1355
+  },
+  "total_rows_written": 14885,
+  "requests_used_this_run": 0,
+  "interpretation_limit": "Retrieval is bounded per compound. Where the retrieved count equals the reported count the layer holds every record the resource lists; elsewhere it is a floor and not a census. Activity records mix assay types, organisms and activity standards, so they must not be pooled into one potency claim. Label text and trial registrations are documents, not measurements made in this project."
+}

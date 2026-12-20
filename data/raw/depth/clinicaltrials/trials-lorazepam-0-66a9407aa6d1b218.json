@@ -1,0 +1,4732 @@
+{
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04671836",
+          "briefTitle": "Lorazepam Effects on Neuroimaging Measures"
+        },
+        "statusModule": {
+          "overallStatus": "WITHDRAWN",
+          "startDateStruct": {
+            "date": "2022-01"
+          },
+          "completionDateStruct": {
+            "date": "2022-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Lorazepam",
+            "Neuroimaging"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "EARLY_PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 0
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Lorazepam 1Mg Tablet"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00011297",
+          "briefTitle": "Comparing Gabapentin and Lorazepam for Treating Alcohol Withdrawal"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "completionDateStruct": {
+            "date": "2005-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Alcoholism"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 160
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "gabapentin (Neurontin)"
+            },
+            {
+              "name": "lorazepam (Ativan)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01901003",
+          "briefTitle": "Sedative Premedication: Efficacy On Patient Experience"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2012-11"
+          },
+          "completionDateStruct": {
+            "date": "2014-06"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Perioperative Anxiety"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 1200
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Lorazepam"
+            },
+            {
+              "name": "no premedication"
+            },
+            {
+              "name": "Placebo (microcrystalline celluloses)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02134366",
+          "briefTitle": "Clobazam Use in Epilepsia Partialis Continua - Pilot Study"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2014-07"
+          },
+          "completionDateStruct": {
+            "date": "2017-07"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Epilepsia Partialis Continua",
+            "Kojewnikov's Epilepsy",
+            "Epilepsy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 7
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Clobazam"
+            },
+            {
+              "name": "Clonazepam"
+            },
+            {
+              "name": "Lorazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00249366",
+          "briefTitle": "Treatment of Alcohol Withdrawal in Hospital Patients"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2001-04"
+          },
+          "completionDateStruct": {
+            "date": "2003-05"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Alcohol Withdrawal Syndrome"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 183
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Lorazepam (drug)"
+            },
+            {
+              "name": "Lorazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00044642",
+          "briefTitle": "Lorazepam-Induced Toxicity in the Aged"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2000-12"
+          },
+          "completionDateStruct": {
+            "date": "2007-07"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Anxiety Disorders",
+            "Generalized Anxiety Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 90
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Lorazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02312739",
+          "briefTitle": "Nitrous Oxide for Pain Management During In-office Transcervical Sterilization"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2014-02"
+          },
+          "completionDateStruct": {
+            "date": "2015-03"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Contraception",
+            "Inhalation of Nitrous Oxide"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 72
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "In-office Transcervical Sterilization (Essure®)"
+            },
+            {
+              "name": "Standard Oral pain medications"
+            },
+            {
+              "name": "Intramuscular Ketorolac"
+            },
+            {
+              "name": "Placebo pills"
+            },
+            {
+              "name": "Oxygen"
+            },
+            {
+              "name": "Nitrous Oxide"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00721526",
+          "briefTitle": "Disulfiram Combined With Lorazepam for Alcohol Dependence and Anxiety Disorder"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2009-08"
+          },
+          "completionDateStruct": {
+            "date": "2012-08"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Alcohol Dependence",
+            "Anxiety Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 41
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "disulfiram plus lorazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00621478",
+          "briefTitle": "Efficacy and Safety Study Comparing Lorazepam and Diazepam for Children in the Emergency Department With Seizures (Status 2)"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2008-02"
+          },
+          "completionDateStruct": {
+            "date": "2012-05"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Status Epilepticus"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2",
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 259
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "lorazepam or diazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00496340",
+          "briefTitle": "Phase II Trial of Pentostatin and Targeted Busulfan"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2007-07"
+          },
+          "completionDateStruct": {
+            "date": "2013-08"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Hematologic Malignancies"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 42
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Pentostatin"
+            },
+            {
+              "name": "Busulfan"
+            },
+            {
+              "name": "Rituximab"
+            },
+            {
+              "name": "Allogeneic Hematopoietic Cell Transplant"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07552246",
+          "briefTitle": "Comparing Acupuncture With Medication to Reduce Depression, Anxiety and Comorbid Sleep Disorders in China"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2026-04-01"
+          },
+          "completionDateStruct": {
+            "date": "2027-12-31"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Anxiety Depression",
+            "Sleep"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 180
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Psychotropic Drugs"
+            },
+            {
+              "name": "Acupuncture"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00750802",
+          "briefTitle": "A Sedation/Cognition/EEG Study Using AZD6280 and Comparator"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2008-09"
+          },
+          "completionDateStruct": {
+            "date": "2008-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy Volunteer"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 17
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "AZD6280"
+            },
+            {
+              "name": "AZD6280"
+            },
+            {
+              "name": "Lorazepam"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01505569",
+          "briefTitle": "Auto Transplant for High Risk or Relapsed Solid or CNS Tumors"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2011-10-20"
+          },
+          "completionDateStruct": {
+            "date": "2024-02-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Ewing's Family Tumors",
+            "Renal Tumors",
+            "Hepatoblastoma",
+            "Rhabdomyosarcoma",
+            "Soft Tissue Sarcoma",
+            "Primary Malignant Brain Neoplasms",
+            "Retinoblastoma",
+            "Medulloblastoma",
+            "Supra-tentorial Primative Neuro-Ectodermal Tumor (PNET)",
+            "Atypical Teratoid/Rhabdoid Tumor (AT/RT)",
+            "CNS Tumors",
+            "Germ Cell Tumors"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 44
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Ifosfamide"
+            },
+            {
+              "name": "Etoposide"
+            },
+            {
+              "name": "Mesna"
+            },
+            {
+              "name": "G-CSF"
+            },
+            {
+              "name": "Busulfan"
+            },
+            {
+              "name": "Melphalan"
+            },
+            {
+              "name": "Thiotepa"
+            },
+            {
+              "name": "Autologous stem cell infusion"
+            },
+            {
+              "name": "Radiation"
+            },
+            {
+              "name": "Carboplatin"
+            },
+            {
+              "name": "Paclitaxel"
+            },
+            {
+              "name": "Leukapheresis"
+            },
+            {
+              "name": "Anti-seizure prophylaxis"
+            },
+            {
+              "name": "Ursodiol"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01360346",
+          "briefTitle": "Enteral Versus Intravenous Sedation in Critically Ill High-risk ICU Patients"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2012-01"
+          },
+          "completionDateStruct": {
+            "date": "2012-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Critical Illness",
+            "Mechanical Ventilation Complication"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 300
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Enteral Sedation (EN)"
+            },
+            {
+              "name": "Control group: Intravenous Sedation (IV)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00343096",
+          "briefTitle": "Randomized Trial Comparing 3 Routes of Delivering Lorazepam to Children."
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2006-06"
+          },
+          "completionDateStruct": {
+            "date": "2009-03"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Status Epilepticus",
+            "Convulsions"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 800
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Lorazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01011634",
+          "briefTitle": "Trial Comparing Intravenous and Oral Moderate Sedation for First Trimester Surgical Abortions"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2007-05"
+          },
+          "completionDateStruct": {
+            "date": "2008-11"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Undesired Intrauterine Pregnancy",
+            "First Trimester Pregnancy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 18
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Intravenous moderate sedation versus oral medication"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04274361",
+          "briefTitle": "Ketamine for Pain Control After Severe Traumatic Injury"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2021-01-20"
+          },
+          "completionDateStruct": {
+            "date": "2025-02-28"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Hospital Inpatient Trauma Injury",
+            "Pain Management"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 93
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Ketamine"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00364429",
+          "briefTitle": "SPECT Investigation Of The NMDA Receptor System In Healthy Volunteers And Patients With Schizophrenia"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2005-07"
+          },
+          "completionDateStruct": {
+            "date": "2005-07"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Schizophrenia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 55
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "[123]I-CNS 1261"
+            },
+            {
+              "name": "Lorazepam"
+            },
+            {
+              "name": "Risperidone"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00429702",
+          "briefTitle": "Diphenhydramine, Lorazepam, and Dexamethasone in Treating Nausea and Vomiting Caused By Chemotherapy"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2007-10"
+          },
+          "completionDateStruct": {
+            "date": "2009-11"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Nausea",
+            "Vomiting",
+            "Unspecified Childhood Solid Tumor, Protocol Specific"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 7
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Decadron®"
+            },
+            {
+              "name": "Benadryl®"
+            },
+            {
+              "name": "Ativan®"
+            },
+            {
+              "name": "ondansetron hydrochloride"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02362256",
+          "briefTitle": "The Comparison of Stress Response to Rapid Opioid Detoxification Applying Different Methods of Opioid Antagonism"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2014-05"
+          },
+          "completionDateStruct": {
+            "date": "2014-09"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Opiate Addiction"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 60
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Naltrexone"
+            },
+            {
+              "name": "Clonidine"
+            },
+            {
+              "name": "Lorazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00109395",
+          "briefTitle": "Lorazepam Sedation for Critically Ill Children"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2004-09"
+          },
+          "completionDateStruct": {
+            "date": "2007-09"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Critical Illness"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2",
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 179
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Lorazepam"
+            },
+            {
+              "name": "Midazolam"
+            },
+            {
+              "name": "Lorazepam CI"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07560878",
+          "briefTitle": "Synaptic Mechanisms of Continuous Theta Burst Stimulation in Depression"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2026-03-11"
+          },
+          "completionDateStruct": {
+            "date": "2030-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Major Depression"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "EARLY_PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 80
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "D-Cycloserine (DCS)"
+            },
+            {
+              "name": "Continuous theta-burst stimulation (cTBS)"
+            },
+            {
+              "name": "Transcranial Magnetic Stimulation Sham"
+            },
+            {
+              "name": "Memantine"
+            },
+            {
+              "name": "Lorazepam (drug)"
+            },
+            {
+              "name": "Baclofen"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02815917",
+          "briefTitle": "Evaluation of D3 Receptor Occupancy Using FLUORTRIOPRIDE ([18F]FTP) PET/CT"
+        },
+        "statusModule": {
+          "overallStatus": "ACTIVE_NOT_RECRUITING",
+          "startDateStruct": {
+            "date": "2016-06"
+          },
+          "completionDateStruct": {
+            "date": "2027-06"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "D3 Dopamine Receptor",
+            "Cocaine-dependent",
+            "Healthy Volunteer"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 30
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "[18F]FTP PET/CT"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05876117",
+          "briefTitle": "Premedication for Claustrophobic Patients for MRI Scan"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2020-07-04"
+          },
+          "completionDateStruct": {
+            "date": "2025-12-31"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Claustrophobia"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL",
+          "enrollmentInfo": {
+            "count": 50
+          }
+        },
+        "armsInterventionsModule": {}
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03829839",
+          "briefTitle": "Effects of Oxytocin and Lorazepam on Fear-related Intra-amygdalar Activity"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2016-03-03"
+          },
+          "completionDateStruct": {
+            "date": "2017-08-16"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Oxytocin, Lorazepam, Anti-Anxiety Agents, Physiological Effects of Drugs"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 120
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Oxytocin"
+            },
+            {
+              "name": "Lorazepam 1 mg"
+            },
+            {
+              "name": "Placebo nasalspray"
+            },
+            {
+              "name": "Placebo Oral Tablet"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00159133",
+          "briefTitle": "Prodrome-Based Early Intervention With Antipsychotics vs. Benzodiazepines in First-Episode Schizophrenia"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2001-11"
+          },
+          "completionDateStruct": {
+            "date": "2006-06"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Schizophrenia",
+            "Psychoses"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 71
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "antipsychotics vs. Lorazepam (Drugs)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03110900",
+          "briefTitle": "Inhaled Loxapine vs Intramuscular (IM) Haloperidol + Lorazepam for Agitation"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2017-09-30"
+          },
+          "completionDateStruct": {
+            "date": "2018-04-04"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Agitation,Psychomotor",
+            "Haloperidol Causing Adverse Effects in Therapeutic Use",
+            "Lorazepam Causing Adverse Effects in Therapeutic Use",
+            "Loxapine Causing Adverse Effects in Therapeutic Use"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 2
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Haloperidol + lorazepam"
+            },
+            {
+              "name": "Loxapine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05102331",
+          "briefTitle": "Lavender Oil Aromatherapy for The Treatment of Acute Anxiety During Bone Marrow Biopsy Procedures"
+        },
+        "statusModule": {
+          "overallStatus": "WITHDRAWN",
+          "startDateStruct": {
+            "date": "2021-08"
+          },
+          "completionDateStruct": {
+            "date": "2022-08"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Hematologic Diseases"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 0
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Lavender Oil Aromatherapy"
+            },
+            {
+              "name": "Placebo oil"
+            },
+            {
+              "name": "BMAB procedure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04646135",
+          "briefTitle": "Lorazepam for the Analgosedation of Pediatric Patients in Mechanical Ventilation."
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2020-12"
+          },
+          "completionDateStruct": {
+            "date": "2021-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Analgesia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 9
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Lorazepam 4 mg/ml"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01019681",
+          "briefTitle": "Efficacy and Safety of Umbilical Cord Blood Injection for Critical Limb Ischemia"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2009-11"
+          },
+          "completionDateStruct": {
+            "date": "2014-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Critical Limb Ischemia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 1
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Cord blood stem cell injection"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00603135",
+          "briefTitle": "Intravenous Levetiracetam as First-line Anticonvulsive Treatment in Patients With Non-convulsive Status Epilepticus"
+        },
+        "statusModule": {
+          "overallStatus": "WITHDRAWN",
+          "startDateStruct": {
+            "date": "2008-01"
+          },
+          "completionDateStruct": {
+            "date": "2010-03"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Status Epilepticus, Non-Convulsive"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 0
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "first-line i/v-levetiracetam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05662228",
+          "briefTitle": "Therapies for Down Syndrome Regression Disorder"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2023-06-29"
+          },
+          "completionDateStruct": {
+            "date": "2026-05-28"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Down Syndrome",
+            "Regression"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 66
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Lorazepam"
+            },
+            {
+              "name": "Intravenous immunoglobulin (IVIG)"
+            },
+            {
+              "name": "Tofacitinib"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05317000",
+          "briefTitle": "5-Azacytidine and/or Nivolumab in Resectable HPV-Associated HNSCC"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2023-03-23"
+          },
+          "completionDateStruct": {
+            "date": "2028-11-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Squamous Cell Carcinoma of Head and Neck"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 50
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Combination 5-azacytidine and nivolumab"
+            },
+            {
+              "name": "Nivolumab"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03756038",
+          "briefTitle": "Benzodiazepines for the Reduction of Distress and Pain During and After Emergency Department Care"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2019-01-25"
+          },
+          "completionDateStruct": {
+            "date": "2019-03-27"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Acute Pain"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 1
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Placebos"
+            },
+            {
+              "name": "Lorazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00846950",
+          "briefTitle": "Effects of H1-Antagonist on Cognition"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2006-12"
+          },
+          "completionDateStruct": {
+            "date": "2007-05"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Cognition"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 18
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "dexchlorpheniramine, lorazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03180632",
+          "briefTitle": "Effect of A Single Dose of Lorazepam on Salivary Cortisol Response in Children Undergoing Digestive Endoscopy:"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2017-06-28"
+          },
+          "completionDateStruct": {
+            "date": "2018-06-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Anxiety"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 98
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Lorazepam"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01110616",
+          "briefTitle": "EEG (Electroencephalogram) Platform Standardization in Healthy Male Subjects (3134-010)"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2010-06"
+          },
+          "completionDateStruct": {
+            "date": "2010-10"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Dementia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 25
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "MK3134"
+            },
+            {
+              "name": "Comparator: Lorazepam"
+            },
+            {
+              "name": "Comparator: Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00786318",
+          "briefTitle": "Ziprasidone vs Standard Therapy for Agitated Patients in the ED"
+        },
+        "statusModule": {
+          "overallStatus": "WITHDRAWN",
+          "startDateStruct": {
+            "date": "2008-09"
+          },
+          "completionDateStruct": {
+            "date": "2011-07"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Psychosis",
+            "Agitation",
+            "Delirium"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 0
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "ziprasidone"
+            },
+            {
+              "name": "Standard therapy"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06004115",
+          "briefTitle": "Processes and Circuitry Underlying Threat Sensitivity as a Treatment Target for Co-morbid Anxiety and Depression"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2023-11-08"
+          },
+          "completionDateStruct": {
+            "date": "2027-12-31"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Depression, Anxiety",
+            "Fear",
+            "Depression",
+            "Anxiety and Fear",
+            "Anxiety Disorders",
+            "Anxious Depression"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 165
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Lorazepam"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00004297",
+          "briefTitle": "Phase III Randomized Study of Diazepam Vs Lorazepam Vs Placebo for Prehospital Treatment of Status Epilepticus"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "1995-11"
+          },
+          "completionDateStruct": {
+            "date": "1999-02"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Status Epilepticus"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 210
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "diazepam"
+            },
+            {
+              "name": "lorazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06799494",
+          "briefTitle": "HPV Vaccine Reduced Dose"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2025-08-06"
+          },
+          "completionDateStruct": {
+            "date": "2028-09"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "HPV"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 100
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Gardasil-9"
+            },
+            {
+              "name": "Lidocaine injection"
+            },
+            {
+              "name": "Lorazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03071913",
+          "briefTitle": "Blood Brain Barrier Differences in Patients with Brain Tumors Undergoing Surgery"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2017-09-20"
+          },
+          "completionDateStruct": {
+            "date": "2023-01-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Central Nervous System Neoplasm",
+            "Localized Brain Neoplasm",
+            "Metastatic Malignant Neoplasm in the Brain",
+            "Recurrent Brain Neoplasm"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL",
+          "enrollmentInfo": {
+            "count": 54
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Biospecimen Collection"
+            },
+            {
+              "name": "Laboratory Biomarker Analysis"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00465244",
+          "briefTitle": "Seizure Therapy With Intravenous Levetiracetam and Lorazepam"
+        },
+        "statusModule": {
+          "overallStatus": "WITHDRAWN",
+          "startDateStruct": {
+            "date": "2008-01"
+          },
+          "completionDateStruct": {
+            "date": "2010-05"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Seizures"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2",
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 0
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Levetiracetam 1 g IV + Lorazepam 2 mg IV"
+            },
+            {
+              "name": "Placebo + Lorazepam 3 mg IV"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01994668",
+          "briefTitle": "Phase 1 Study to Characterize the Safety and Pharmacokinetics of Single Intravenous Dose of Lorazepam in Healthy Japanese Adult Subjects"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2014-01"
+          },
+          "completionDateStruct": {
+            "date": "2014-02"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 8
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Lorazepam"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01810458",
+          "briefTitle": "Liver Fibrosis in Alpha-1 Antitrypsin Deficiency (Liver AATD)"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2013-10"
+          },
+          "completionDateStruct": {
+            "date": "2019-09"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Liver Fibrosis",
+            "Alpha-1 Antitrypsin Deficiency",
+            "AAT Deficiency",
+            "AATD"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL",
+          "enrollmentInfo": {
+            "count": 109
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Abdominal ultrasound"
+            },
+            {
+              "name": "History and physical"
+            },
+            {
+              "name": "Intravenous catheter"
+            },
+            {
+              "name": "Blood draw"
+            },
+            {
+              "name": "Liver questionnaire"
+            },
+            {
+              "name": "Liver Biopsy"
+            },
+            {
+              "name": "Midazolam"
+            },
+            {
+              "name": "Fentanyl"
+            },
+            {
+              "name": "Lidocaine"
+            },
+            {
+              "name": "Acetaminophen"
+            },
+            {
+              "name": "Lorazepam"
+            },
+            {
+              "name": "Oxycodone/Acetaminophen"
+            },
+            {
+              "name": "Ondansetron"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01684085",
+          "briefTitle": "Explanation About Sleep in Post Trauma Patients"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2012-10"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Post Traumatic Stress Disorder",
+            "Sleep Deprivation"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 70
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Explanation encouraging sleep"
+            },
+            {
+              "name": "Explanation discouraging sleep"
+            },
+            {
+              "name": "Lorazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03331042",
+          "briefTitle": "SM-1 vs 2 Comparators and Placebo in Participants With a History of Transient Insomnia."
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2017-10-09"
+          },
+          "completionDateStruct": {
+            "date": "2018-03-22"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Transient Insomnia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 85
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "SM-1"
+            },
+            {
+              "name": "D+Z"
+            },
+            {
+              "name": "D+L"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00735527",
+          "briefTitle": "Nasal Versus Venous Lorazepam for Control of Acute Seizures in Children"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2008-05"
+          },
+          "completionDateStruct": {
+            "date": "2009-04"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Status Epilepticus",
+            "Seizures"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 140
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Lorazepam"
+            },
+            {
+              "name": "Lorazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01877642",
+          "briefTitle": "ADASUVE-Lorazepam Drug-Drug Interaction"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2013-06"
+          },
+          "completionDateStruct": {
+            "date": "2013-07"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy Volunteers"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 22
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Lorazepam 1 mg IM"
+            },
+            {
+              "name": "Inhaled loxapine 10 mg"
+            },
+            {
+              "name": "Inhaled Placebo"
+            },
+            {
+              "name": "Placebo IM"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00000441",
+          "briefTitle": "Drug Therapy for Alcohol Detoxification"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "completionDateStruct": {
+            "date": "2000-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Alcoholism"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ]
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "lorazepam (Ativan)"
+            },
+            {
+              "name": "carbamazepine (Tegretol)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06852469",
+          "briefTitle": "Computational Assessment of GABA Receptor Modulation in PTSD"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2025-07-01"
+          },
+          "completionDateStruct": {
+            "date": "2029-06-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Stress Disorders, Post-Traumatic"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 150
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Lorazepam 1 mg tablet"
+            },
+            {
+              "name": "Placebo tablet"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01198353",
+          "briefTitle": "Effectiveness of Ziprasidone for Patients With Schizophrenia"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2010-09"
+          },
+          "completionDateStruct": {
+            "date": "2013-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Schizophrenia",
+            "Schizoaffective Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 67
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Ziprasidone"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01391962",
+          "briefTitle": "Sunitinib or Cediranib for Alveolar Soft Part Sarcoma"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2011-07-18"
+          },
+          "completionDateStruct": {
+            "date": "2026-01-16"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sarcoma, Alveolar Soft Part"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 34
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Cediranib"
+            },
+            {
+              "name": "Sunitinib"
+            },
+            {
+              "name": "Prochlorperazine"
+            },
+            {
+              "name": "Promethazine"
+            },
+            {
+              "name": "Benzodiazepine"
+            },
+            {
+              "name": "Filgrastim"
+            },
+            {
+              "name": "Sargramostim"
+            },
+            {
+              "name": "Lomotil"
+            },
+            {
+              "name": "Loperamide"
+            },
+            {
+              "name": "Vitamin B6"
+            },
+            {
+              "name": "Aquaphor"
+            },
+            {
+              "name": "Acetaminophen"
+            },
+            {
+              "name": "Levothyroxine"
+            },
+            {
+              "name": "Warfarin"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02928328",
+          "briefTitle": "Assessment of Peripheral GABA Receptors for Local Pain Relief"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2016-10"
+          },
+          "completionDateStruct": {
+            "date": "2019-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Pain"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 90
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "GABA oral solution"
+            },
+            {
+              "name": "Intramuscular GABA"
+            },
+            {
+              "name": "Pain modulation"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01951144",
+          "briefTitle": "A First In Human Study In Healthy People To Evaluate Safety, Toleration, Pharmacokinetics and Pharmacodynamics of Single Oral Doses Of PF-06372865"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2013-10"
+          },
+          "completionDateStruct": {
+            "date": "2014-07"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 45
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "PF-06372865 or Placebo"
+            },
+            {
+              "name": "PF-06372865 or Placebo"
+            },
+            {
+              "name": "PF-06372865 or Placebo"
+            },
+            {
+              "name": "PF-06372865 or Placebo or Lorazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04923659",
+          "briefTitle": "Pharmacological Mechanisms of Low-intensity Focused Ultrasound for Motor Cortex Neuroplasticity"
+        },
+        "statusModule": {
+          "overallStatus": "ACTIVE_NOT_RECRUITING",
+          "startDateStruct": {
+            "date": "2021-05-25"
+          },
+          "completionDateStruct": {
+            "date": "2026-05"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Low Intensity Focussed Ultrasound"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "EARLY_PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 20
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Carbamazepine"
+            },
+            {
+              "name": "Lorazepam"
+            },
+            {
+              "name": "Dextromethorphan"
+            },
+            {
+              "name": "Nimodipine"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06093451",
+          "briefTitle": "Evaluating Sublingual Dexmedetomidine For Moderate To Severe Agitation In Inpatients With Schizophrenia Or Bipolar Disorder"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2023-07-01"
+          },
+          "completionDateStruct": {
+            "date": "2024-07-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Schizophrenia Agitation",
+            "Schizo Affective Disorder",
+            "Bipolar Disorder",
+            "Dexmedetomidine"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 32
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Dexmedetomidine"
+            },
+            {
+              "name": "Lorazepam 2 MG/ML"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01949662",
+          "briefTitle": "Haloperidol and Lorazepam for Delirium in Patients With Advanced Cancer"
+        },
+        "statusModule": {
+          "overallStatus": "ACTIVE_NOT_RECRUITING",
+          "startDateStruct": {
+            "date": "2014-01"
+          },
+          "completionDateStruct": {
+            "date": "2028-01-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Advanced Cancers"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 93
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Lorazepam"
+            },
+            {
+              "name": "Placebo"
+            },
+            {
+              "name": "Haloperidol decanoate"
+            },
+            {
+              "name": "Questionnaires"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02305797",
+          "briefTitle": "EDG004 Treatment of Adult Patients With Generalized Anxiety Disorder (GAD)"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2015-01"
+          },
+          "completionDateStruct": {
+            "date": "2016-05"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Generalized Anxiety Disorder (GAD)"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 495
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Extended-release lorazepam"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01362205",
+          "briefTitle": "Dexmedetomidine (Precedex®) for Severe Alcohol Withdrawal Syndrome (AWS) and Alcohol Withdrawal Delirium (AWD)"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2012-03"
+          },
+          "completionDateStruct": {
+            "date": "2016-09"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Alcohol Withdrawal Delirium",
+            "Alcohol Withdrawal Associated Autonomic Hyperactivity",
+            "Alcohol Withdrawal Hallucinosis",
+            "Alcohol Withdrawal-Induced Delirium Tremens"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 49
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Dexmedetomidine"
+            },
+            {
+              "name": "Placebos"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05338099",
+          "briefTitle": "Determine the Safety and Dose of EN001 in Patients With Duchenne Muscular Dystrophy(DMD)"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2022-01-18"
+          },
+          "completionDateStruct": {
+            "date": "2022-12-28"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Duchenne Muscular Dystrophy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 7
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "EN001"
+            },
+            {
+              "name": "EN001"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07660952",
+          "briefTitle": "Effect of IE Glasses on MRI Patient Outcomes"
+        },
+        "statusModule": {
+          "overallStatus": "NOT_YET_RECRUITING",
+          "startDateStruct": {
+            "date": "2026-12-01"
+          },
+          "completionDateStruct": {
+            "date": "2027-12-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "MRI-related Anxiety",
+            "MRI Completion Rate"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 300
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Immersive entertainment glasses"
+            },
+            {
+              "name": "Standard of Care: Anesthesia"
+            },
+            {
+              "name": "Standard of Care: Sedative"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00424697",
+          "briefTitle": "A Study to Investigate the Effects of GW876008 on Brain Activation During Emotional Processing in Healthy Subjects."
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2007-03"
+          },
+          "completionDateStruct": {
+            "date": "2007-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy Subjects"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 26
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "placebo"
+            },
+            {
+              "name": "lorazepam"
+            },
+            {
+              "name": "GW876008"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00597701",
+          "briefTitle": "Treating Alcohol Withdrawal With Oral Baclofen"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2003-04"
+          },
+          "completionDateStruct": {
+            "date": "2008-02"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Alcohol Withdrawal Delirium"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 79
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Baclofen"
+            },
+            {
+              "name": "Placebo"
+            },
+            {
+              "name": "Lorazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04828226",
+          "briefTitle": "Clonidine to Prevent Delirium After Electroconvulsive Therapy."
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2021-04-27"
+          },
+          "completionDateStruct": {
+            "date": "2026-05-16"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Major Depressive Disorder",
+            "Catatonia",
+            "Bipolar Disorder",
+            "Delirium Postseizure"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 130
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Clonidine"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03012815",
+          "briefTitle": "Gabapentin for Alcohol Withdrawal Syndrome"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2017-02-01"
+          },
+          "completionDateStruct": {
+            "date": "2021-03-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Alcohol Withdrawal Syndrome"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 88
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Gabapentin"
+            },
+            {
+              "name": "Benzodiazepines"
+            },
+            {
+              "name": "Divalproex Sodium"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06752616",
+          "briefTitle": "Acute Agitation in Emergency Psychiatry"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2024-12-30"
+          },
+          "completionDateStruct": {
+            "date": "2027-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Agitation"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2",
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 132
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Sublingual Dexmedetomidine"
+            },
+            {
+              "name": "Buccal midazolam"
+            },
+            {
+              "name": "Oral lorazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02648776",
+          "briefTitle": "Risk and Benefit Assessment of Hypnotic Agents for Sleep Disorders Among Elderly"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2016-01"
+          },
+          "completionDateStruct": {
+            "date": "2018-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sleep Disorders"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL",
+          "enrollmentInfo": {
+            "count": 1400
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Exposure to sedative-hypnotic drugs"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01843868",
+          "briefTitle": "Emesis Control Study in Non-Hodgkin Lymphoma Patients Receiving R-CHOP"
+        },
+        "statusModule": {
+          "overallStatus": "WITHDRAWN",
+          "startDateStruct": {
+            "date": "2012-01"
+          },
+          "completionDateStruct": {
+            "date": "2015-06"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Lymphoma, Non-Hodgkin"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 0
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Standard anti-emetics in conjunction with R-CHOP"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07179978",
+          "briefTitle": "Lorazepam and the Risk of Serious Adverse Events"
+        },
+        "statusModule": {
+          "overallStatus": "ACTIVE_NOT_RECRUITING",
+          "startDateStruct": {
+            "date": "2008-01-01"
+          },
+          "completionDateStruct": {
+            "date": "2027-12-31"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Chronic Kidney Disease (CKD)"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL",
+          "enrollmentInfo": {
+            "count": 12308
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Lorazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02877108",
+          "briefTitle": "Naturalistic Adasuve Clinical Trial Study"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2016-04"
+          },
+          "completionDateStruct": {
+            "date": "2017-04"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Agitation"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL",
+          "enrollmentInfo": {
+            "count": 100
+          }
+        },
+        "armsInterventionsModule": {}
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04396327",
+          "briefTitle": "SM-1 vs. an Active Comparator in A Model of Transient Insomnia"
+        },
+        "statusModule": {
+          "overallStatus": "NOT_YET_RECRUITING",
+          "startDateStruct": {
+            "date": "2020-05-27"
+          },
+          "completionDateStruct": {
+            "date": "2020-06-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Transient Insomnia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 14
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "SM-1"
+            },
+            {
+              "name": "Active Comparator"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01790490",
+          "briefTitle": "Glutamatergic Modulation of Cocaine-related Deficits"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2011-02"
+          },
+          "completionDateStruct": {
+            "date": "2012-03"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Cocaine Dependence"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 8
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Ketamine 0.41 mg/kg"
+            },
+            {
+              "name": "Ketamine 0.71 mg/kg"
+            },
+            {
+              "name": "Lorazepam 2 mg"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06429657",
+          "briefTitle": "Ketamine for Sedation in Severe Traumatic Brain Injury"
+        },
+        "statusModule": {
+          "overallStatus": "SUSPENDED",
+          "startDateStruct": {
+            "date": "2024-09-23"
+          },
+          "completionDateStruct": {
+            "date": "2027-06-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Severe Traumatic Brain Injury",
+            "Intracranial Hypertension",
+            "Intracranial Hemorrhage, Hypertensive"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 50
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Ketamine with propofol"
+            },
+            {
+              "name": "Standard of Care propofol, fentanyl, dexmedetomidine, morphine, hydromorphone, midazolam, or lorazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00587964",
+          "briefTitle": "Phase II Trial of Stereotactic Radiosurgery Boost Following Surgical Resection for Brain Metastases"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2004-06"
+          },
+          "completionDateStruct": {
+            "date": "2009-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Brain Metastasis",
+            "Bladder Cancer",
+            "Breast Cancer",
+            "Cervical Cancer",
+            "Colon Cancer",
+            "HEENT Cancer",
+            "Lung Cancer",
+            "Melanoma",
+            "Pancreatic Cancer",
+            "Prostate Cancer",
+            "Rectal Cancer",
+            "Sarcoma",
+            "Testicular Cancer"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 51
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Stereotactic Radiosurgery"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06223191",
+          "briefTitle": "Reducing Readmissions: BNI Trial in Substance Use Disorder"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2024-01-29"
+          },
+          "completionDateStruct": {
+            "date": "2024-09-15"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Substance Use Disorders",
+            "Substance Withdrawal"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 150
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Brief Negotiated Interview"
+            },
+            {
+              "name": "Narrative Interview"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06859424",
+          "briefTitle": "A Platform Protocol to Investigate Post-Transplant Cyclophosphamide-Based Graft-Versus-Host Disease Prophylaxis in Patients With Hematologic Malignancies Undergoing Mismatched Unrelated Donor Peripheral Blood Stem Cell Transplantation"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2025-07-25"
+          },
+          "completionDateStruct": {
+            "date": "2028-06"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "AML (Acute Myelogenous Leukemia)",
+            "Acute Lymphoid Leukemia (ALL)",
+            "Acute Leukemia (Category)",
+            "MDS (Myelodysplastic Syndrome)",
+            "CML (Chronic Myelogenous Leukemia)",
+            "CLL (Chronic Lymphocytic Leukemia)",
+            "Prolymphocyctic Leukemia",
+            "Chronic Myelomonocytic Leukemia (CMML)",
+            "Myeloproliferative Neoplasm (MPN)",
+            "Lymphoma",
+            "Myelofibrosis"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 358
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Conditioning Regimen A"
+            },
+            {
+              "name": "Conditioning Regimen B"
+            },
+            {
+              "name": "Conditioning Regimen C"
+            },
+            {
+              "name": "Conditioning Regimen D"
+            },
+            {
+              "name": "Conditioning Regimen E"
+            },
+            {
+              "name": "Hematopoietic Cell Transplantation"
+            },
+            {
+              "name": "PTCy (50 mg/kg D3, D4)"
+            },
+            {
+              "name": "PTCy (25 mg/kg D3, D4)"
+            },
+            {
+              "name": "Post-transplant Tacrolimus"
+            },
+            {
+              "name": "Post-transplant Mycophenolate mofetil"
+            },
+            {
+              "name": "Post-transplant Abatacept"
+            },
+            {
+              "name": "Post-transplant Ruxolitinib"
+            },
+            {
+              "name": "Supportive Care: Growth Factors"
+            },
+            {
+              "name": "Supportive Care: Blood Products"
+            },
+            {
+              "name": "Supportive Care: Infection Prophylaxis"
+            },
+            {
+              "name": "Supportive Care: Intravenous immune globulin (IVIG)"
+            },
+            {
+              "name": "Supportive Care: Seizure prophylaxis"
+            },
+            {
+              "name": "Supportive Care: Monitoring and management of CRS"
+            },
+            {
+              "name": "Supportive Care: Prophylaxis against infections"
+            },
+            {
+              "name": "Supportive Care: Prophylaxis against infections"
+            },
+            {
+              "name": "Supportive Care: Lipid elevations"
+            },
+            {
+              "name": "Study treatment compliance"
+            },
+            {
+              "name": "Prohibited Concomitant Therapy"
+            },
+            {
+              "name": "Permitted Concomitant Therapy"
+            },
+            {
+              "name": "Prohibited Concomitant Therapy"
+            },
+            {
+              "name": "Permitted Concomitant Therapy"
+            },
+            {
+              "name": "Prohibited Concomitant Therapy"
+            },
+            {
+              "name": "Permitted Concomitant Therapy"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02056236",
+          "briefTitle": "TELSTAR: Treatment of ELectroencephalographic STatus Epilepticus After Cardiopulmonary Resuscitation"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2014-04"
+          },
+          "completionDateStruct": {
+            "date": "2022-01-24"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Cardiac Arrest",
+            "Anoxic Encephalopathy",
+            "Status Epilepticus"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 172
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Anti-epileptic drugs"
+            },
+            {
+              "name": "No anti-epileptic drugs"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00720421",
+          "briefTitle": "A Sedation/Cognition/Electroencephalogram (EEG) Study Using AZD7325 and Comparator."
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2008-06"
+          },
+          "completionDateStruct": {
+            "date": "2008-08"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy Volunteer"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 16
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "AZD7325"
+            },
+            {
+              "name": "AZD7325"
+            },
+            {
+              "name": "AZD7325"
+            },
+            {
+              "name": "Lorazepam"
+            },
+            {
+              "name": "Lorazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00809146",
+          "briefTitle": "Paramedic Treatment of Prolonged Seizures by Intramuscular Versus Intravenous Anticonvulsant Medications"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2009-06"
+          },
+          "completionDateStruct": {
+            "date": "2011-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Status Epilepticus"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 1023
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Intramuscular route of active treatment"
+            },
+            {
+              "name": "Intravenous route of active treatment"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00902772",
+          "briefTitle": "Study to Evaluate the Abuse Potential of AZD7325 in Healthy Recreational Central Nervous System (CNS) Depressant Users"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2009-05"
+          },
+          "completionDateStruct": {
+            "date": "2009-09"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Recreational CNS Depressant Use"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 100
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Lorazepam"
+            },
+            {
+              "name": "AZD7325"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00649818",
+          "briefTitle": "Fasting Study of Lorazepam Tablets 2 mg and Ativan Tablets 2 mg"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2004-12"
+          },
+          "completionDateStruct": {
+            "date": "2004-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 28
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Lorazepam Tablets 2 mg"
+            },
+            {
+              "name": "Ativan Tablets 2 mg"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02564029",
+          "briefTitle": "PF-06372865 in Subjects With Photosensitive Epilepsy"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2015-12-16"
+          },
+          "completionDateStruct": {
+            "date": "2017-02-07"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Reflex Epilepsy, Photosensitive"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 7
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "PF-06372865"
+            },
+            {
+              "name": "Placebo"
+            },
+            {
+              "name": "Lorazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01393288",
+          "briefTitle": "Developing Individualized Strategies to Prevent Nausea and Vomiting"
+        },
+        "statusModule": {
+          "overallStatus": "WITHDRAWN",
+          "startDateStruct": {
+            "date": "2013-11"
+          },
+          "completionDateStruct": {
+            "date": "2015-11"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Postoperative Nausea and Vomiting",
+            "Genetic Polymorphisms"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 0
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Ondansetron"
+            },
+            {
+              "name": "Lorazepam"
+            },
+            {
+              "name": "Aprepitant"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03090620",
+          "briefTitle": "Treatment of Adolescent Antimuscarinic (Anticholinergic) Toxidrome"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2017-03-30"
+          },
+          "completionDateStruct": {
+            "date": "2020-08-31"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Anticholinergics Toxicity"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 19
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Physostigmine"
+            },
+            {
+              "name": "Lorazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04530734",
+          "briefTitle": "Blood Concentration in Lorazepam and Treatment in Adult Catatonia"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2020-01-01"
+          },
+          "completionDateStruct": {
+            "date": "2027-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Catatonia"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL",
+          "enrollmentInfo": {
+            "count": 100
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01827293",
+          "briefTitle": "Promethazine vs. Lorazepam for Treatment of Vertigo"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2013-04"
+          },
+          "completionDateStruct": {
+            "date": "2013-06"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Peripheral Vertigo."
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 210
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Promethazine"
+            },
+            {
+              "name": "Lorazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02033707",
+          "briefTitle": "Effects of Hallucinogens and Other Drugs on Mood and Performance"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2014-04"
+          },
+          "completionDateStruct": {
+            "date": "2019-02"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 20
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Hallucinogens and psychoactive substances"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00807937",
+          "briefTitle": "Proof of Concept in Patients With Generalized Anxiety Disorder (GAD)AZD7325"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2008-12"
+          },
+          "completionDateStruct": {
+            "date": "2009-05"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Anxiety Disorders"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 369
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "AZD7325"
+            },
+            {
+              "name": "AZD7325"
+            },
+            {
+              "name": "Lorazepam"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02374567",
+          "briefTitle": "Pharmacovigilance in Gerontopsychiatric Patients"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2015-01"
+          },
+          "completionDateStruct": {
+            "date": "2017-06-28"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Dementia",
+            "Depression",
+            "Schizophrenia",
+            "Psychosomatic Disorders",
+            "Anxiety Disorders"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 407
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Phenobarbital"
+            },
+            {
+              "name": "Phenytoin"
+            },
+            {
+              "name": "Carbamazepine"
+            },
+            {
+              "name": "Oxcarbazepine"
+            },
+            {
+              "name": "Valproic Acid"
+            },
+            {
+              "name": "Lamotrigine"
+            },
+            {
+              "name": "Topiramate"
+            },
+            {
+              "name": "Gabapentin"
+            },
+            {
+              "name": "Levetiracetam"
+            },
+            {
+              "name": "Pregabalin"
+            },
+            {
+              "name": "Lacosamide"
+            },
+            {
+              "name": "Clonazepam"
+            },
+            {
+              "name": "Biperiden"
+            },
+            {
+              "name": "Levomepromazine"
+            },
+            {
+              "name": "Fluphenazine"
+            },
+            {
+              "name": "Perphenazine"
+            },
+            {
+              "name": "Perazine"
+            },
+            {
+              "name": "Thioridazine"
+            },
+            {
+              "name": "Haloperidol"
+            },
+            {
+              "name": "Melperone"
+            },
+            {
+              "name": "Pipamperone"
+            },
+            {
+              "name": "Bromperidol"
+            },
+            {
+              "name": "Benperidol"
+            },
+            {
+              "name": "Sertindole"
+            },
+            {
+              "name": "Ziprasidone"
+            },
+            {
+              "name": "Flupentixol"
+            },
+            {
+              "name": "Chlorprothixene"
+            },
+            {
+              "name": "Zuclopenthixol"
+            },
+            {
+              "name": "Fluspirilene"
+            },
+            {
+              "name": "Pimozide"
+            },
+            {
+              "name": "Clozapine"
+            },
+            {
+              "name": "Olanzapine"
+            },
+            {
+              "name": "Quetiapine"
+            },
+            {
+              "name": "Sulpiride"
+            },
+            {
+              "name": "Tiapride"
+            },
+            {
+              "name": "Amisulpride"
+            },
+            {
+              "name": "Prothipendyl"
+            },
+            {
+              "name": "Risperidone"
+            },
+            {
+              "name": "Aripiprazole"
+            },
+            {
+              "name": "Paliperidone"
+            },
+            {
+              "name": "Diazepam"
+            },
+            {
+              "name": "Oxazepam"
+            },
+            {
+              "name": "Lorazepam"
+            },
+            {
+              "name": "Bromazepam"
+            },
+            {
+              "name": "Clobazam"
+            },
+            {
+              "name": "Alprazolam"
+            },
+            {
+              "name": "Hydroxyzine"
+            },
+            {
+              "name": "Buspirone"
+            },
+            {
+              "name": "Chloral Hydrate"
+            },
+            {
+              "name": "Flurazepam"
+            },
+            {
+              "name": "Nitrazepam"
+            },
+            {
+              "name": "Triazolam"
+            },
+            {
+              "name": "Lormetazepam"
+            },
+            {
+              "name": "Temazepam"
+            },
+            {
+              "name": "Midazolam"
+            },
+            {
+              "name": "Brotizolam"
+            },
+            {
+              "name": "Zopiclone"
+            },
+            {
+              "name": "Zolpidem"
+            },
+            {
+              "name": "Zaleplon"
+            },
+            {
+              "name": "Melatonin"
+            },
+            {
+              "name": "Clomethiazole"
+            },
+            {
+              "name": "Diphenhydramine"
+            },
+            {
+              "name": "Promethazine"
+            },
+            {
+              "name": "Imipramine"
+            },
+            {
+              "name": "Clomipramine"
+            },
+            {
+              "name": "Opipramol"
+            },
+            {
+              "name": "Trimipramine"
+            },
+            {
+              "name": "Amitriptyline"
+            },
+            {
+              "name": "Nortriptyline"
+            },
+            {
+              "name": "Doxepin"
+            },
+            {
+              "name": "Maprotiline"
+            },
+            {
+              "name": "Amitriptyline oxide"
+            },
+            {
+              "name": "Fluoxetine"
+            },
+            {
+              "name": "Citalopram"
+            },
+            {
+              "name": "Paroxetine"
+            },
+            {
+              "name": "Sertraline"
+            },
+            {
+              "name": "Fluvoxamine"
+            },
+            {
+              "name": "Escitalopram"
+            },
+            {
+              "name": "Tranylcypromine"
+            },
+            {
+              "name": "Moclobemide"
+            },
+            {
+              "name": "Mianserin"
+            },
+            {
+              "name": "Trazodone"
+            },
+            {
+              "name": "Mirtazapine"
+            },
+            {
+              "name": "Bupropion"
+            },
+            {
+              "name": "Venlafaxine"
+            },
+            {
+              "name": "Reboxetine"
+            },
+            {
+              "name": "Duloxetine"
+            },
+            {
+              "name": "Agomelatine"
+            },
+            {
+              "name": "Pyritinol"
+            },
+            {
+              "name": "Piracetam"
+            },
+            {
+              "name": "Donepezil"
+            },
+            {
+              "name": "Rivastigmine"
+            },
+            {
+              "name": "Galantamine"
+            },
+            {
+              "name": "Memantine"
+            },
+            {
+              "name": "Nicergoline"
+            },
+            {
+              "name": "Acamprosate"
+            },
+            {
+              "name": "Lithium"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05600790",
+          "briefTitle": "Mechanism of Mindfulness Based Online Intervention in Reducing Emotional Distress"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2022-10-29"
+          },
+          "completionDateStruct": {
+            "date": "2023-02-28"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Emotional Distress"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 300
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Mindfulness Intervention for Emotional Distress"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06467474",
+          "briefTitle": "Psychoeducational Group for Depression"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2024-03-01"
+          },
+          "completionDateStruct": {
+            "date": "2026-12-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Major Depressive Disorder (MDD"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 338
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "PEG-D program"
+            },
+            {
+              "name": "TAU"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03788889",
+          "briefTitle": "Alcohol Withdrawal Syndrome Treated With Adjunctive Phenobarbital or Ketamine"
+        },
+        "statusModule": {
+          "overallStatus": "WITHDRAWN",
+          "startDateStruct": {
+            "date": "2019-04-12"
+          },
+          "completionDateStruct": {
+            "date": "2019-04-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Alcohol Withdrawal Syndrome"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 0
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Ketamine"
+            },
+            {
+              "name": "Phenobarbital"
+            },
+            {
+              "name": "Lorazepam"
+            },
+            {
+              "name": "Placebo A"
+            },
+            {
+              "name": "Placebo B"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01030874",
+          "briefTitle": "Orthostatic Hypotension Treatment on Rehab Unit"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2011-10"
+          },
+          "completionDateStruct": {
+            "date": "2016-05"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Orthostatic Hypotension",
+            "Falls"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 356
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Medication review"
+            },
+            {
+              "name": "Nutrition/Salt intake"
+            },
+            {
+              "name": "Education"
+            },
+            {
+              "name": "Exercise"
+            },
+            {
+              "name": "Drug Recommendations"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01441843",
+          "briefTitle": "Resistance Under the Microscope"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2010-10"
+          },
+          "completionDateStruct": {
+            "date": "2011-09"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Anxiety"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 400
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Lorazepam"
+            },
+            {
+              "name": "NaCl 0.9% (Sodium Chloride)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03021018",
+          "briefTitle": "A Study to Assess the Efficacy and Safety of Brivaracetam as Treatment for Increased Seizure Activity in an Epilepsy Monitoring Unit Setting"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2017-02-06"
+          },
+          "completionDateStruct": {
+            "date": "2018-04-27"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Epilepsy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 46
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Brivaracetam"
+            },
+            {
+              "name": "Lorazepam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01050478",
+          "briefTitle": "IMPACT: A Study to Explore the Efficacy and Safety of Paliperidone ER in Patients With Acute Agitation"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2010-03"
+          },
+          "completionDateStruct": {
+            "date": "2011-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Psychomotor Agitation",
+            "Acute Disease"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 56
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Paliperidone ER"
+            },
+            {
+              "name": "Benzodiazepine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03202550",
+          "briefTitle": "Oral Sedation During Cervical Dilator Placement"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2017-06-28"
+          },
+          "completionDateStruct": {
+            "date": "2019-05-28"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Oral Sedation and Cervical Dilator Pain"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 27
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Oxycodone and Lorazepam (Active Comparator)"
+            },
+            {
+              "name": "Placebo Comparator"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01349907",
+          "briefTitle": "Extension Study of Asenapine [P06107 (NCT01244815)] for Pediatric Bipolar Disorder (P05898)"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2011-06-16"
+          },
+          "completionDateStruct": {
+            "date": "2014-09-05"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Bipolar Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 322
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Asenapine"
+            },
+            {
+              "name": "Rescue medication"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01556932",
+          "briefTitle": "Randomized Trial of the Effectiveness of Topical \"ABH Gel\" vs. Placebo in Cancer Patients With Nausea"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2012-03"
+          },
+          "completionDateStruct": {
+            "date": "2014-05"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Nausea",
+            "Vomiting"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 22
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "ABH gel"
+            },
+            {
+              "name": "placebo"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "nextPageToken": "ZVNj7o2Elu8o3lp9T82ju7LumpOQJJxtZvah3vIckA"
+}

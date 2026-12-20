@@ -1,0 +1,242 @@
+{
+  "molecules": [
+    {
+      "first_approval": 1963,
+      "max_phase": "4.0",
+      "molecule_chembl_id": "CHEMBL12",
+      "molecule_type": "Small molecule",
+      "pref_name": "DIAZEPAM"
+    },
+    {
+      "first_approval": 1975,
+      "max_phase": "4.0",
+      "molecule_chembl_id": "CHEMBL452",
+      "molecule_type": "Small molecule",
+      "pref_name": "CLONAZEPAM"
+    },
+    {
+      "first_approval": null,
+      "max_phase": "2.0",
+      "molecule_chembl_id": "CHEMBL268254",
+      "molecule_type": "Small molecule",
+      "pref_name": "DELORAZEPAM"
+    },
+    {
+      "first_approval": null,
+      "max_phase": "2.0",
+      "molecule_chembl_id": "CHEMBL13341",
+      "molecule_type": "Small molecule",
+      "pref_name": "NIMETAZEPAM"
+    },
+    {
+      "first_approval": null,
+      "max_phase": "4.0",
+      "molecule_chembl_id": "CHEMBL13280",
+      "molecule_type": "Small molecule",
+      "pref_name": "FLUNITRAZEPAM"
+    },
+    {
+      "first_approval": null,
+      "max_phase": "4.0",
+      "molecule_chembl_id": "CHEMBL13209",
+      "molecule_type": "Small molecule",
+      "pref_name": "NITRAZEPAM"
+    },
+    {
+      "first_approval": null,
+      "max_phase": "2.0",
+      "molecule_chembl_id": "CHEMBL523",
+      "molecule_type": "Small molecule",
+      "pref_name": "NORDAZEPAM"
+    },
+    {
+      "first_approval": null,
+      "max_phase": "2.0",
+      "molecule_chembl_id": "CHEMBL13291",
+      "molecule_type": "Small molecule",
+      "pref_name": "FLUDIAZEPAM"
+    },
+    {
+      "first_approval": 1965,
+      "max_phase": "4.0",
+      "molecule_chembl_id": "CHEMBL568",
+      "molecule_type": "Small molecule",
+      "pref_name": "OXAZEPAM"
+    },
+    {
+      "first_approval": 1977,
+      "max_phase": "4.0",
+      "molecule_chembl_id": "CHEMBL580",
+      "molecule_type": "Small molecule",
+      "pref_name": "LORAZEPAM"
+    },
+    {
+      "first_approval": null,
+      "max_phase": "4.0",
+      "molecule_chembl_id": "CHEMBL277062",
+      "molecule_type": "Small molecule",
+      "pref_name": "BROMAZEPAM"
+    },
+    {
+      "first_approval": null,
+      "max_phase": "4.0",
+      "molecule_chembl_id": "CHEMBL22097",
+      "molecule_type": "Small molecule",
+      "pref_name": "LORMETAZEPAM"
+    },
+    {
+      "first_approval": 1978,
+      "max_phase": "4.0",
+      "molecule_chembl_id": "CHEMBL646",
+      "molecule_type": "Small molecule",
+      "pref_name": "TRIAZOLAM"
+    },
+    {
+      "first_approval": 1985,
+      "max_phase": "4.0",
+      "molecule_chembl_id": "CHEMBL655",
+      "molecule_type": "Small molecule",
+      "pref_name": "MIDAZOLAM"
+    },
+    {
+      "first_approval": 1981,
+      "max_phase": "4.0",
+      "molecule_chembl_id": "CHEMBL661",
+      "molecule_type": "Small molecule",
+      "pref_name": "ALPRAZOLAM"
+    },
+    {
+      "first_approval": null,
+      "max_phase": "4.0",
+      "molecule_chembl_id": "CHEMBL28333",
+      "molecule_type": "Small molecule",
+      "pref_name": "MEDAZEPAM"
+    },
+    {
+      "first_approval": 1990,
+      "max_phase": "4.0",
+      "molecule_chembl_id": "CHEMBL285674",
+      "molecule_type": "Small molecule",
+      "pref_name": "ESTAZOLAM"
+    },
+    {
+      "first_approval": 1992,
+      "max_phase": "4.0",
+      "molecule_chembl_id": "CHEMBL911",
+      "molecule_type": "Small molecule",
+      "pref_name": "ZOLPIDEM"
+    },
+    {
+      "first_approval": 1981,
+      "max_phase": "4.0",
+      "molecule_chembl_id": "CHEMBL967",
+      "molecule_type": "Small molecule",
+      "pref_name": "TEMAZEPAM"
+    },
+    {
+      "first_approval": 1970,
+      "max_phase": "4.0",
+      "molecule_chembl_id": "CHEMBL968",
+      "molecule_type": "Small molecule",
+      "pref_name": "FLURAZEPAM"
+    },
+    {
+      "first_approval": 1982,
+      "max_phase": "4.0",
+      "molecule_chembl_id": "CHEMBL969",
+      "molecule_type": "Small molecule",
+      "pref_name": "PRAZEPAM"
+    },
+    {
+      "first_approval": 1981,
+      "max_phase": "4.0",
+      "molecule_chembl_id": "CHEMBL970",
+      "molecule_type": "Small molecule",
+      "pref_name": "HALAZEPAM"
+    },
+    {
+      "first_approval": null,
+      "max_phase": "2.0",
+      "molecule_chembl_id": "CHEMBL1095282",
+      "molecule_type": "Small molecule",
+      "pref_name": "CAMAZEPAM"
+    },
+    {
+      "first_approval": null,
+      "max_phase": "2.0",
+      "molecule_chembl_id": "CHEMBL1213352",
+      "molecule_type": "Small molecule",
+      "pref_name": "PINAZEPAM"
+    },
+    {
+      "first_approval": null,
+      "max_phase": "2.0",
+      "molecule_chembl_id": "CHEMBL1213460",
+      "molecule_type": "Small molecule",
+      "pref_name": "ETHYL LOFLAZEPATE"
+    },
+    {
+      "first_approval": null,
+      "max_phase": "4.0",
+      "molecule_chembl_id": "CHEMBL1697737",
+      "molecule_type": "Small molecule",
+      "pref_name": "CLOTIAZEPAM"
+    },
+    {
+      "first_approval": null,
+      "max_phase": null,
+      "molecule_chembl_id": "CHEMBL1709464",
+      "molecule_type": "Small molecule",
+      "pref_name": "PHENAZEPAM"
+    },
+    {
+      "first_approval": null,
+      "max_phase": "4.0",
+      "molecule_chembl_id": "CHEMBL2104356",
+      "molecule_type": "Small molecule",
+      "pref_name": "KETAZOLAM"
+    },
+    {
+      "first_approval": null,
+      "max_phase": "2.0",
+      "molecule_chembl_id": "CHEMBL2104461",
+      "molecule_type": "Small molecule",
+      "pref_name": "HALOXAZOLAM"
+    },
+    {
+      "first_approval": null,
+      "max_phase": "2.0",
+      "molecule_chembl_id": "CHEMBL2104805",
+      "molecule_type": "Small molecule",
+      "pref_name": "OXAZOLAM"
+    },
+    {
+      "first_approval": null,
+      "max_phase": "4.0",
+      "molecule_chembl_id": "CHEMBL2105527",
+      "molecule_type": "Small molecule",
+      "pref_name": "TETRAZEPAM"
+    },
+    {
+      "first_approval": null,
+      "max_phase": "2.0",
+      "molecule_chembl_id": "CHEMBL2107254",
+      "molecule_type": "Small molecule",
+      "pref_name": "CLOXAZOLAM"
+    },
+    {
+      "first_approval": null,
+      "max_phase": "2.0",
+      "molecule_chembl_id": "CHEMBL2107448",
+      "molecule_type": "Small molecule",
+      "pref_name": "LOPRAZOLAM"
+    }
+  ],
+  "page_meta": {
+    "limit": 100,
+    "next": null,
+    "offset": 0,
+    "previous": null,
+    "total_count": 33
+  }
+}

@@ -1,0 +1,4444 @@
+{
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07034950",
+          "briefTitle": "Effective Dose and Safety of Esketamine During Ultrasound-guided Hepatic Tumor Thermal Ablation"
+        },
+        "statusModule": {
+          "overallStatus": "ACTIVE_NOT_RECRUITING",
+          "startDateStruct": {
+            "date": "2025-06-29"
+          },
+          "completionDateStruct": {
+            "date": "2028-06-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Hepatic Neoplasm",
+            "Hepatic Cancer"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 79
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Intravenous esketamine using Dixon's up-and-down sequential method"
+            },
+            {
+              "name": "Intravenous the dose of esketamine ED95"
+            },
+            {
+              "name": "Intravenous fentanyl 1 μg∙kg-1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04679623",
+          "briefTitle": "Study of Midazolam in Healthy Adults"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2021-06-09"
+          },
+          "completionDateStruct": {
+            "date": "2021-09-17"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Status Epilepticus"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 40
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Midazolam"
+            },
+            {
+              "name": "Seizalam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01091818",
+          "briefTitle": "Dexmedetomidine Versus Midazolam for Intensive Care Sedation of Children"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2010-03"
+          },
+          "completionDateStruct": {
+            "date": "2011-10"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sedation"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 40
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "dexmedetomidine"
+            },
+            {
+              "name": "Midazolam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00216190",
+          "briefTitle": "A Safety and Efficacy Study of Dexmedetomidine in ICU Patients Requiring Continuous Sedation"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2005-03"
+          },
+          "completionDateStruct": {
+            "date": "2007-08"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Mechanically Ventilated and Intubated Subjects"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 420
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Dexmedetomidine HCL Injection"
+            },
+            {
+              "name": "Midazolam Injection"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04397393",
+          "briefTitle": "Does Camel Milk Consumption Decrease The Efficacy Of Midazolam For Sedation"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2020-07-01"
+          },
+          "completionDateStruct": {
+            "date": "2020-08-10"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Anesthesia",
+            "IVF"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL",
+          "enrollmentInfo": {
+            "count": 26
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Midazolam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07656792",
+          "briefTitle": "A Study in Japanese Healthy Men to Test How Well Different Doses of BI 3031185 Are Tolerated and a Study in Japanese Healthy Women to Test Whether BI 3031185 Influences the Amount of a Contraceptive in the Blood"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2026-07-17"
+          },
+          "completionDateStruct": {
+            "date": "2026-09-23"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 8
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "BI 3031185"
+            },
+            {
+              "name": "Placebo matching BI 3031185"
+            },
+            {
+              "name": "Midazolam"
+            },
+            {
+              "name": "YAZ®"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06686628",
+          "briefTitle": "An Open-label, DDI Study to Investigate the Effects of Amlitelimab on the PK of Selected Cytochrome P450 Substrates"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2024-11-20"
+          },
+          "completionDateStruct": {
+            "date": "2026-04-02"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Dermatitis Atopic"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 23
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Amlitelimab"
+            },
+            {
+              "name": "Midazolam"
+            },
+            {
+              "name": "Caffeine"
+            },
+            {
+              "name": "Metoprolol"
+            },
+            {
+              "name": "Omeprazole"
+            },
+            {
+              "name": "Warfarin"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04894864",
+          "briefTitle": "Opioid Free Anesthesia-Analgesia Strategy and Surgical Stress in Elective Open Abdominal Aortic Aneurysm Repair"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2020-10-08"
+          },
+          "completionDateStruct": {
+            "date": "2027-09-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Elective Surgical Procedures",
+            "Postoperative Pain",
+            "Anesthesia",
+            "Opioid Use",
+            "Abdominal Aortic Aneurysm Without Rupture",
+            "Vascular Surgical Procedure",
+            "Interleukin 6",
+            "Immunomodulators"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 40
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Opioid-Based Anesthesia-Analgesia Strategy"
+            },
+            {
+              "name": "Opioid-free Anesthesia-Analgesia Strategy"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03375671",
+          "briefTitle": "Rapid Agitation Control With Ketamine in the Emergency Department"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2018-05-29"
+          },
+          "completionDateStruct": {
+            "date": "2020-03-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Violent Aggressive Behavior",
+            "Ketamine"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 81
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Ketalar"
+            },
+            {
+              "name": "Midazolam injection"
+            },
+            {
+              "name": "Haloperidol"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03276858",
+          "briefTitle": "Single and Multiple-Ascending Dose Study of CRN00808 in Healthy Volunteers"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2017-09-22"
+          },
+          "completionDateStruct": {
+            "date": "2018-04-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy Volunteers"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 99
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "CRN00808"
+            },
+            {
+              "name": "Placebo Oral Solution"
+            },
+            {
+              "name": "Midazolam oral solution"
+            },
+            {
+              "name": "Placebo oral capsule"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03813043",
+          "briefTitle": "The 90% Effective Sedation Dose Of Midazolam"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2019-02-15"
+          },
+          "completionDateStruct": {
+            "date": "2019-12-15"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Gastro-Esophageal Reflux Disease With Ulceration"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 40
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Midazolam injection"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03401736",
+          "briefTitle": "The Diversity of Intestinal Microbiota in Patients With Different Sedative-hypnotics Undergoing Mechanical Ventilation"
+        },
+        "statusModule": {
+          "overallStatus": "WITHDRAWN",
+          "startDateStruct": {
+            "date": "2018-03-01"
+          },
+          "completionDateStruct": {
+            "date": "2020-11-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Intestinal Microbiota",
+            "Mechanical Ventilation"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 0
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Mechanical Ventilation"
+            },
+            {
+              "name": "Midazolam"
+            },
+            {
+              "name": "Dexmedetomidine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05334537",
+          "briefTitle": "Effect of Aromatherapy on Perioperative Anxiety Level in Cesarean Sections"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2020-06-01"
+          },
+          "completionDateStruct": {
+            "date": "2021-12-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Anxiety",
+            "Midazolam Overdose",
+            "Breast Feeding"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 96
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Aromatherapy"
+            },
+            {
+              "name": "Placebo oil (odorless baby oil- jojoba and almond oil)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04385511",
+          "briefTitle": "Feasibility of Preoxygenation by Supraglottic Jet Ventilation Before Endotracheal Intubation"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2020-05-19"
+          },
+          "completionDateStruct": {
+            "date": "2020-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Preoxygenation"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 68
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "supraglottic jet ventilation"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01990937",
+          "briefTitle": "Oral Midazolam for Sedation in Esophagogastroduodenoscopy(EGD)"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2013-10"
+          },
+          "completionDateStruct": {
+            "date": "2015-02"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Conscious Sedation Failure During Procedure"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 260
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Oral midazolam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00768430",
+          "briefTitle": "Optimization of IV Ketamine for Treatment Resistant Depression"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2008-11"
+          },
+          "completionDateStruct": {
+            "date": "2012-11"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Major Depressive Disorder (MDD)",
+            "Treatment Resistant Depression (TRD)"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 73
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Ketamine"
+            },
+            {
+              "name": "Midazolam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03111511",
+          "briefTitle": "A Study in Healthy Female Participants to Investigate the Effect of JNJ-56136379 at Steady-state on the Single-dose Pharmacokinetics of Ethinylestradiol and Drospirenone (Oral Contraceptive) and on the Single-dose Pharmacokinetics of Midazolam (Probe Substrate for Cytochrome P450 3A4)"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2017-03-27"
+          },
+          "completionDateStruct": {
+            "date": "2017-08-23"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 18
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Drospirenone/Ethinylestradiol"
+            },
+            {
+              "name": "Midazolam"
+            },
+            {
+              "name": "JNJ-56136379"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03250481",
+          "briefTitle": "Responsiveness Index Versus the RASS Based Method for Adjusting Sedation in Critically Ill Patients"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2013-03"
+          },
+          "completionDateStruct": {
+            "date": "2017-08-28"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Critical Illness"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 32
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Propofol"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03406936",
+          "briefTitle": "Sedation and Ease of Weaning From Mechanical Ventilation"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2016-08-20"
+          },
+          "completionDateStruct": {
+            "date": "2017-10-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Respiratory Failure",
+            "Midazolam Overdose",
+            "Chronic Obstructive Pulmonary Disease",
+            "Weaning Failure"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 100
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Daily interruption of midazolam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01617707",
+          "briefTitle": "Safe and Effective Sedation in Chronic Alcoholic Patients Underwent Diagnostic Endoscopic Procedures: Study Comparing Midazolam and Propofol With Midazolam"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2012-05-09"
+          },
+          "completionDateStruct": {
+            "date": "2015-01-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Chronic Alcoholism"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 11
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Midazolam plus propofol"
+            },
+            {
+              "name": "Midazolam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01999777",
+          "briefTitle": "Study to Evaluate the Safety and Efficacy of USL261 in Patients With Increased Bouts of Seizure Activity in the EMU"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2013-11"
+          },
+          "completionDateStruct": {
+            "date": "2015-08"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Epilepsy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 62
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "USL261"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06033612",
+          "briefTitle": "Safety, Tolerability, Pharmacokinetics, and Food Effect Study of RV299 in Healthy Adults"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2021-11-12"
+          },
+          "completionDateStruct": {
+            "date": "2022-07-27"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Respiratory Syncytial Virus Infections"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 50
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "RV299"
+            },
+            {
+              "name": "Placebo"
+            },
+            {
+              "name": "Midazolam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00720330",
+          "briefTitle": "Lidocaine and Ketamine Versus Standard Care on Acute and Chronic Pain"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2008-07"
+          },
+          "completionDateStruct": {
+            "date": "2010-02"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Pain",
+            "Nausea"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 12
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "ropivacaine"
+            },
+            {
+              "name": "Lidocaine/Ketamine"
+            },
+            {
+              "name": "placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06360211",
+          "briefTitle": "A Study to Learn About How BAY2927088 Affects the Level of Midazolam in the Blood When Both Drugs Are Taken Together in Healthy Participants"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2024-04-17"
+          },
+          "completionDateStruct": {
+            "date": "2024-06-28"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Advanced Non-small Cell Lung Cancer",
+            "EGFR Mutation",
+            "HER2 Mutation",
+            "Healthy Volunteers"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 15
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "BAY2927088"
+            },
+            {
+              "name": "Midazolam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01749475",
+          "briefTitle": "Hypnosis vs Midazolam for Sedation for TEE"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2010-06"
+          },
+          "completionDateStruct": {
+            "date": "2010-09"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Clinical Indications for Transesophageal Echocardiography"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL",
+          "enrollmentInfo": {
+            "count": 98
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Midazolam"
+            },
+            {
+              "name": "hypnotherapy"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02679781",
+          "briefTitle": "Nasal Versus Oral Midazolam Sedation in Routine Pediatric Dental Care"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2017-03-28"
+          },
+          "completionDateStruct": {
+            "date": "2020-12-15"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Conscious Sedation"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 70
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "oral midazolam"
+            },
+            {
+              "name": "nasal midazolam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04586504",
+          "briefTitle": "Dose-Finding Study of Intranasal Midazolam for Procedural Sedation in Children"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2021-09-08"
+          },
+          "completionDateStruct": {
+            "date": "2024-05-14"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Procedural Anxiety"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 101
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Intranasal midazolam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01879826",
+          "briefTitle": "Pediatric Laser Acupuncture and Renal Biopsy"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2013-07"
+          },
+          "completionDateStruct": {
+            "date": "2015-11"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Pain",
+            "Anxiety"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 81
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Aculaser applied to kidney points"
+            },
+            {
+              "name": "Aculaser applied to sham points"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02953210",
+          "briefTitle": "Laparoscopic Cholecystectomy: General Anesthesia With Opioid Versus General Opioid Free Anesthesia"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2016-11"
+          },
+          "completionDateStruct": {
+            "date": "2017-03"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Pain, Postoperative",
+            "Anesthesia Complication",
+            "Nausea",
+            "Vomiting",
+            "Ileus Paralytic",
+            "Hemodynamic Instability"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 40
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "dexter ketamine"
+            },
+            {
+              "name": "Lidocaine Hydrochloride"
+            },
+            {
+              "name": "Fentanyl Hydrochloride"
+            },
+            {
+              "name": "Clonidine Hydrochloride"
+            },
+            {
+              "name": "Midazolam Hydrochloride"
+            },
+            {
+              "name": "Isoflurane Volatile Liquid"
+            },
+            {
+              "name": "Rocuronium Injectable Solution"
+            },
+            {
+              "name": "Propofol 1 % Injectable Suspension"
+            },
+            {
+              "name": "Dexamethasone-21-Sulfobenzoate, Sodium Salt"
+            },
+            {
+              "name": "Ranitidine Hydrochloride"
+            },
+            {
+              "name": "Ondansetron Hydrochloride"
+            },
+            {
+              "name": "Ketorolac Injectable Solution"
+            },
+            {
+              "name": "Bupivacaine Hydrochloride"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04316910",
+          "briefTitle": "Characterisation of Gut Microbiota in Patients Undergoing Gastrointestinal Surgery With Postoperative Delirium (GIM-POD)"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2023-07-19"
+          },
+          "completionDateStruct": {
+            "date": "2024-09-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Postoperative Delirium",
+            "Gut Microbiota"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL",
+          "enrollmentInfo": {
+            "count": 30
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "General anesthetic"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06122948",
+          "briefTitle": "Effect of Intranasal Midazolam Versus Ketamine Midazolam Combination as a Premedication on the Occurrence of Postoperative Respiratory Adverse Events"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2023-11-04"
+          },
+          "completionDateStruct": {
+            "date": "2024-10-10"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Tonsillectomy",
+            "Adenoidectomy",
+            "Drug-Related Side Effects and Adverse Reaction"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 200
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "The midazolam group"
+            },
+            {
+              "name": "The midazolam ketamine group"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04586985",
+          "briefTitle": "Safety, Tolerability and Pharmacokinetics of FTX-6058"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2020-10-26"
+          },
+          "completionDateStruct": {
+            "date": "2022-11-15"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy Adult Subjects",
+            "Sickle Cell Disease"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 109
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "FTX-6058/placebo oral capsule(s)"
+            },
+            {
+              "name": "FTX-6058/placebo oral capsule(s)"
+            },
+            {
+              "name": "FTX-6058 - Two Dosing Periods"
+            },
+            {
+              "name": "FTX-6058 / Midazolam Syrup"
+            },
+            {
+              "name": "FTX-6058/placebo oral capsule(s)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05577585",
+          "briefTitle": "Ketamine in OCD: Efficacy and Effects on Stress and Cognition"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2022-10-01"
+          },
+          "completionDateStruct": {
+            "date": "2026-06"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Obsessive-Compulsive Disorder",
+            "Psychiatric Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 60
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Ketamine 50 MG/ML Blinded"
+            },
+            {
+              "name": "Midazolam"
+            },
+            {
+              "name": "Ketamine 50 MG/ML Open Label"
+            },
+            {
+              "name": "Treatment as Usual (TAU)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04076826",
+          "briefTitle": "Adjunctive Sedation With Dexmedetomidine for the Prevention of Severe Inflammation and Septic Encephalopathy"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2019-09-01"
+          },
+          "completionDateStruct": {
+            "date": "2022-07-08"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sepsis-Associated Encephalopathy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 70
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Dexmedetomidine"
+            },
+            {
+              "name": "Propofol or Midazolam"
+            },
+            {
+              "name": "Blood sampling"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03483350",
+          "briefTitle": "Comp Granisetron Midazolam Comb in Lap Children"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2018-03"
+          },
+          "completionDateStruct": {
+            "date": "2019-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Postoperative Nausea and Vomiting"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 90
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Granisetron"
+            },
+            {
+              "name": "Midazolam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05563350",
+          "briefTitle": "Metabolism of Chlordiazepoxide in the Treatment of Alcohol Withdrawal Symptoms"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2022-01-29"
+          },
+          "completionDateStruct": {
+            "date": "2023-07-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Alcohol Withdrawal"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL",
+          "enrollmentInfo": {
+            "count": 26
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Blood samples"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02256358",
+          "briefTitle": "Comparison of Effects of Intravenous Midazolam and Ketamine on Emergence Agitation"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2013-01"
+          },
+          "completionDateStruct": {
+            "date": "2014-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Psychomotor Agitation"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 68
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Midazolam"
+            },
+            {
+              "name": "Ketamine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02401074",
+          "briefTitle": "Airway Temperature"
+        },
+        "statusModule": {
+          "overallStatus": "WITHDRAWN",
+          "startDateStruct": {
+            "date": "2018-11-08"
+          },
+          "completionDateStruct": {
+            "date": "2020-06"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Asthma"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 0
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Segmental Bronchoprovocation with Allergen (SBP-Ag)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04780490",
+          "briefTitle": "Comparison of Liberal and Restrictive Fluid Management on the Endothelial Glycocalyx in Radical Cystectomy"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2018-03-01"
+          },
+          "completionDateStruct": {
+            "date": "2021-04-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Fluid Retention Tissue"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 37
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "liberal fluid management"
+            },
+            {
+              "name": "restrictive fluid management"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04233359",
+          "briefTitle": "A Randomised Study Evaluating Diagnostics of Pleural Effusion Among Patients Suspect of Cancer."
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2019-12-20"
+          },
+          "completionDateStruct": {
+            "date": "2020-09-24"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Pleural Effusion, Malignant",
+            "Pleural Effusion",
+            "Pleura; Exudate"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 4
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Local anesthetic thoracoscopy"
+            },
+            {
+              "name": "US-guided pleural biopsy"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07156968",
+          "briefTitle": "Can Different Intrathecal Drugs Affect Day Case Anal Surgery Recovery Duration?"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2022-01-01"
+          },
+          "completionDateStruct": {
+            "date": "2023-05-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Effect of Drug"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 159
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Bupivacaine-fentanyl"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07084623",
+          "briefTitle": "Comparison of Pre-procedure Lignocaine Spray Versus Spray-as-you-go for Topical Airway Anesthesia in Flexible Bronchoscopy"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2021-03-01"
+          },
+          "completionDateStruct": {
+            "date": "2022-03-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Lignocaine",
+            "Anesthesia, Local",
+            "Trachea",
+            "Airway Disease"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 50
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Pre-procedure lignocaine spray (PPL)"
+            },
+            {
+              "name": "Lignocaine Spray (Spray-as-you-go)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00499460",
+          "briefTitle": "Effects of Garlic Supplements on Opioids in Healthy Volunteers"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2006-11"
+          },
+          "completionDateStruct": {
+            "date": "2008-08"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy, No Evidence of Disease"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 15
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "garlic powder tablets"
+            },
+            {
+              "name": "oxycodone"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01707082",
+          "briefTitle": "A Study To Test The Safety, Amount And Effects Of PF-06282999 In Healthy Overweight Adults And A Study To Test The Effects Of PF-06282999 On The Amount Of The Approved Drug, Midazolam, In Healthy Adults"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2012-10"
+          },
+          "completionDateStruct": {
+            "date": "2013-05"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 69
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "PF-06282999"
+            },
+            {
+              "name": "Placebo"
+            },
+            {
+              "name": "PF-06282999"
+            },
+            {
+              "name": "Placebo"
+            },
+            {
+              "name": "PF-06282999"
+            },
+            {
+              "name": "Placebo"
+            },
+            {
+              "name": "PF-06282999"
+            },
+            {
+              "name": "Placebo"
+            },
+            {
+              "name": "PF-06282999"
+            },
+            {
+              "name": "Placebo"
+            },
+            {
+              "name": "midazolam"
+            },
+            {
+              "name": "PF-06282999"
+            },
+            {
+              "name": "midazolam"
+            },
+            {
+              "name": "PF-06282999"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05032950",
+          "briefTitle": "Drug-Drug Interaction Study to Estimate the Effect of PF-07321332/Ritonavir and Ritonavir on Midazolam in Healthy Participants"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2021-09-17"
+          },
+          "completionDateStruct": {
+            "date": "2021-12-09"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy Participants"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 12
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Midazolam"
+            },
+            {
+              "name": "PF-07321332/ritonavir + Midazolam"
+            },
+            {
+              "name": "Ritonavir + Midazolam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03165097",
+          "briefTitle": "Study to Evaluate Safety and Tolerability of ACT-709478 in Healthy Subjects"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2017-07-07"
+          },
+          "completionDateStruct": {
+            "date": "2018-12-28"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy Subjects"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 46
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "ACT-709478"
+            },
+            {
+              "name": "Placebo"
+            },
+            {
+              "name": "Midazolam"
+            },
+            {
+              "name": "ACT-709478 combined with midazolam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05657613",
+          "briefTitle": "Drug-Drug Interaction Study of Pacritinib and CYP450,Transporter Substrates, and CYP450 3A4 in Healthy Male Subjects"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2023-01-03"
+          },
+          "completionDateStruct": {
+            "date": "2023-06-08"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Drug Interactions"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 60
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "CYP450 Cocktail and Transporter Substrates with Pacritinib"
+            },
+            {
+              "name": "Part 2 -Group A Bosentan 125 mg (CYP450 3A4 inducer) with Pacritinib"
+            },
+            {
+              "name": "Part 2 Group B - Fluconazole (CYP450 3A4 inhibitor) with Pacritinib"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07876024",
+          "briefTitle": "Comparative Evaluation of Intranasal Atomized Midazalom Combined With Nitrous Oxide Versus Nitrous Oxide Monotherapy"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2026-10-15"
+          },
+          "completionDateStruct": {
+            "date": "2026-11-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Dental Anxiety in Children",
+            "Child Behaviour"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 64
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Midazolam (Intranasal)"
+            },
+            {
+              "name": "Nitrous oxide/oxygen inhalation sedation alone"
+            },
+            {
+              "name": "Intranasal normal saline placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03528512",
+          "briefTitle": "IN Ketamine vs IN Midazolam and Fentanyl for Laceration Repair"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2018-09-04"
+          },
+          "completionDateStruct": {
+            "date": "2019-02-06"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Laceration of Skin"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 5
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Ketamine"
+            },
+            {
+              "name": "Midazolam and fentanyl"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06349057",
+          "briefTitle": "The Effect of the Anticholinergic Burden Following Elective Coronary Artery Surgery"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2024-01-01"
+          },
+          "completionDateStruct": {
+            "date": "2025-12-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Postoperative Recovery",
+            "Length of Hospital Stay",
+            "Postoperative Complications"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 120
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "reducing anticholinergic burden"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05500599",
+          "briefTitle": "Effects on Recovery of Children of Intravenous Formulation of Fentanyl Citrate and Midazolam Orally for Premedication"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2022-03-01"
+          },
+          "completionDateStruct": {
+            "date": "2025-08-28"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Separation Anxiety"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 60
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Fentanyl Citrate"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06056401",
+          "briefTitle": "Comparison of Volume-controlled and Pressure-controlled Ventilation in Clasp-knife Position"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2022-10-15"
+          },
+          "completionDateStruct": {
+            "date": "2023-02-24"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Mechanical Ventilation",
+            "General Anesthesia",
+            "Urological Surgery",
+            "Robotic Surgery"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 60
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "record Hemodynamic variables, respiratory variables and arterial blood gas at specific times"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07750587",
+          "briefTitle": "Predicting Response and Exposure Changes in Cirrhosis for Effectiveness"
+        },
+        "statusModule": {
+          "overallStatus": "NOT_YET_RECRUITING",
+          "startDateStruct": {
+            "date": "2026-11-01"
+          },
+          "completionDateStruct": {
+            "date": "2028-12-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Liver Cirrhosis"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 45
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Five-Drug CYP Probe Cocktail"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05306899",
+          "briefTitle": "Multi-center RCT of IV Ketamine Efficacy and Safety in Chronic Daily Headaches"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2022-06-01"
+          },
+          "completionDateStruct": {
+            "date": "2027-06-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Chronic Daily Headache"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 56
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Ketamine"
+            },
+            {
+              "name": "0.9% Saline"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06948032",
+          "briefTitle": "Study of BLU-808 in Healthy Adult Participants"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2024-08-07"
+          },
+          "completionDateStruct": {
+            "date": "2025-01-21"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy Participants"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 95
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "BLU-808"
+            },
+            {
+              "name": "Placebo"
+            },
+            {
+              "name": "Midazolam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05165914",
+          "briefTitle": "Midazolam Effect on Agitation Postnasal Surgery"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2021-05-27"
+          },
+          "completionDateStruct": {
+            "date": "2021-12-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Agitation"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 100
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Intravenous midazolam before emergence from general anesthesia"
+            },
+            {
+              "name": "Intravenous normal saline before emergence from general anesthesia"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03635398",
+          "briefTitle": "Intranasal Midazolam for Pediatric Pre-procedural Sedation and Pre-procedural Anti-anxiety Using sipNose Device - a Randomized Controlled Study"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2018-08"
+          },
+          "completionDateStruct": {
+            "date": "2020-07"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Procedural Sedation",
+            "Intra-nasal Delevery Device"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 300
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Sipnose device"
+            },
+            {
+              "name": "MAD (Mucosal Atomization Device)"
+            },
+            {
+              "name": "midazolam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05614739",
+          "briefTitle": "FORAGER-1: A Study of Vepugratinib (LY3866288; LOXO-435) in Participants With Cancer With a Change in a Gene Called FGFR3"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2023-01-12"
+          },
+          "completionDateStruct": {
+            "date": "2027-06"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Urinary Bladder Neoplasms",
+            "Neoplasm Metastasis",
+            "Ureteral Neoplasms"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 677
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Vepugratinib"
+            },
+            {
+              "name": "Pembrolizumab"
+            },
+            {
+              "name": "enfortumab vedotin"
+            },
+            {
+              "name": "Trastuzumab Deruxtecan"
+            },
+            {
+              "name": "Midazolam"
+            },
+            {
+              "name": "Digoxin"
+            },
+            {
+              "name": "Rosuvastatin"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02656407",
+          "briefTitle": "Intraoperative Functional Ultrasound"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2016-02-11"
+          },
+          "completionDateStruct": {
+            "date": "2018-02"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Brain Tumor",
+            "Brain Lesion"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 23
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Ultrasound device"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02208882",
+          "briefTitle": "Multiple Ascending Dose Study to Evaluate the Safety, Tolerability and Pharmacokinetics of BMS-986120 in Healthy Subjects and the Effects of Co-Administration of Midazolam and BMS-986120"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2014-08"
+          },
+          "completionDateStruct": {
+            "date": "2015-02"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy Adult Volunteers"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 24
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "BMS-986120"
+            },
+            {
+              "name": "Placebo"
+            },
+            {
+              "name": "Midazolam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05952089",
+          "briefTitle": "A Study to Assess the Effect of Danicamtiv on the Drug Levels of Midazolam in Participants With Stable Heart Failure"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2023-08-17"
+          },
+          "completionDateStruct": {
+            "date": "2024-03-19"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Heart Failure With Reduced Ejection Fraction"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 13
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Danicamtiv"
+            },
+            {
+              "name": "Midazolam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02461160",
+          "briefTitle": "Phase 1, TAK-915-1001, Single-Rising Dose, Multiple-Rising Dose, Drug-Drug Interaction, Relative Bioavailability, Food Effect, and Effect on Elderly Participants Study"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2015-05-12"
+          },
+          "completionDateStruct": {
+            "date": "2016-08-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy Volunteers"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 88
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "TAK-915 suspension"
+            },
+            {
+              "name": "Midazolam"
+            },
+            {
+              "name": "Placebo"
+            },
+            {
+              "name": "TAK-915 tablet"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02567682",
+          "briefTitle": "Drug Interaction Study of GBT440 With Caffeine, S-warfarin, Omeprazole, and Midazolam in Healthy Subjects"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2015-09"
+          },
+          "completionDateStruct": {
+            "date": "2016-05"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sickle Cell Disease"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 24
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "GBT440"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05340803",
+          "briefTitle": "Sedation of Ventilated Traumatic Brain Injury Patients With Midazolam Alone Versus Combination With Dexmedetomidine or Magnesium Sulfate; Monitored by Ultrasonograghic Optic Nerve Sheath Diameter"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2022-11-01"
+          },
+          "completionDateStruct": {
+            "date": "2025-12-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "TBI (Traumatic Brain Injury)"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 108
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Ultrasonograghic optic nerve sheath diameter US-ONSD"
+            },
+            {
+              "name": "midazolam"
+            },
+            {
+              "name": "dexmedetomidine"
+            },
+            {
+              "name": "magnesium sulfate"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05702619",
+          "briefTitle": "Hypoxia-driven Prostate Cancer Genomics (HYPROGEN)"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2021-10-03"
+          },
+          "completionDateStruct": {
+            "date": "2023-06-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Prostate Cancer",
+            "Hypoxia"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL",
+          "enrollmentInfo": {
+            "count": 60
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Optional non-IMP pimonidazole"
+            },
+            {
+              "name": "CT-guided Bone Biopsy"
+            },
+            {
+              "name": "TRUS-guided Targeted Transperineal Prostate Biopsy"
+            },
+            {
+              "name": "Radical Prostatectomy"
+            },
+            {
+              "name": "Whole-body MRI"
+            },
+            {
+              "name": "Prostate MRI scans"
+            },
+            {
+              "name": "Baseline bloods - for germline testing"
+            },
+            {
+              "name": "Baseline bloods for CTCs and ct DNA taken at same time as baseline bloods in Arm 1"
+            },
+            {
+              "name": "Post-pimonidazole bloods for CTCs and ctDNA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05163522",
+          "briefTitle": "First-Time-in-Human (FTIH) Study to Evaluate the Safety, Tolerability and Pharmacokinetics (PK) of VH4004280 in Healthy Participants"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2021-12-13"
+          },
+          "completionDateStruct": {
+            "date": "2023-06-21"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "HIV Infections"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 73
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "VH4004280"
+            },
+            {
+              "name": "Placebo"
+            },
+            {
+              "name": "Midazolam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01989169",
+          "briefTitle": "Pharmacokinetic Interaction Between SSP-004184 (SPD602) and Midazolam in Healthy Adult Subjects"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2013-11-26"
+          },
+          "completionDateStruct": {
+            "date": "2014-01-06"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 30
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Midazolam"
+            },
+            {
+              "name": "SSP-004184SS"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00709553",
+          "briefTitle": "Drug Interaction Study to Asses Multiple Doses of ZD4054 (Zibotentan)"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2008-07"
+          },
+          "completionDateStruct": {
+            "date": "2008-08"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 12
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "midazolam"
+            },
+            {
+              "name": "ZD4054"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06608277",
+          "briefTitle": "Ketamine, SGB and Combination Treatment for TBI-associated Headache or PTSD"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2025-07-02"
+          },
+          "completionDateStruct": {
+            "date": "2028-04-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Posttraumatic Headache",
+            "Posttraumatic Stress Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 175
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Group A active comparator"
+            },
+            {
+              "name": "Group B active comparator"
+            },
+            {
+              "name": "Group C Experimental"
+            },
+            {
+              "name": "Group D Placebo Comparator"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03328481",
+          "briefTitle": "Quadratus Lumborum Block Using Loss-of-resistance Versus Ultrasound-guided Technique"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2018-05-28"
+          },
+          "completionDateStruct": {
+            "date": "2018-09-20"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Lower Abdominal Surgery",
+            "Quadratus Lumborum Block"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 16
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Loss-of-resistance Quadratus lumborum block"
+            },
+            {
+              "name": "Ultrasound-guided Quadratus lumborum block"
+            },
+            {
+              "name": "General anesthesia"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02351869",
+          "briefTitle": "Nitrous Oxide as a Putative Novel Dual-Mechanism Treatment for Bipolar Disorder"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2015-08"
+          },
+          "completionDateStruct": {
+            "date": "2020-06-07"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Bipolar Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 25
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Nitrous Oxide"
+            },
+            {
+              "name": "Midazolam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03174041",
+          "briefTitle": "A Drug-Drug Interaction Study Between GDC-0853 and Midazolam, Itraconazole, Rosuvastatin, and Simvastatin"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2017-04-18"
+          },
+          "completionDateStruct": {
+            "date": "2017-06-23"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy Participants"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 63
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Midazolam"
+            },
+            {
+              "name": "GDC-0853"
+            },
+            {
+              "name": "Midazolam and GDC-0853"
+            },
+            {
+              "name": "Rosuvastatin"
+            },
+            {
+              "name": "Rosuvastatin and GDC-0853"
+            },
+            {
+              "name": "Simvastatin"
+            },
+            {
+              "name": "Simvastatin and GDC-0853"
+            },
+            {
+              "name": "GDC-0853"
+            },
+            {
+              "name": "Itraconazole"
+            },
+            {
+              "name": "GDC-0853 and itraconazole"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02635802",
+          "briefTitle": "the Research of Analgesia and Sedation Effect of Remifentanil on ICU Short Operation"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2015-12"
+          },
+          "completionDateStruct": {
+            "date": "2016-09"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Critical Illness"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 1500
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Remifentanil"
+            },
+            {
+              "name": "Lidocaine"
+            },
+            {
+              "name": "Remifentanil+Lidocaine"
+            },
+            {
+              "name": "Midazolam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01998685",
+          "briefTitle": "Prothrombotic Factors and Anaesthesia in Prostate Cancer"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2013-06"
+          },
+          "completionDateStruct": {
+            "date": "2014-11"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Prostatic Cancer",
+            "Surgery"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 200
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Propofol"
+            },
+            {
+              "name": "remifentanyl"
+            },
+            {
+              "name": "Midazolam"
+            },
+            {
+              "name": "Fentanyl"
+            },
+            {
+              "name": "Sevoflurane"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05238948",
+          "briefTitle": "CKD-506 Drug-Drug Interaction Study in Healthy Male Subjects"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2022-02-28"
+          },
+          "completionDateStruct": {
+            "date": "2022-04-29"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Drug Drug Interaction"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 17
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Midazolam"
+            },
+            {
+              "name": "CKD-506"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03458078",
+          "briefTitle": "Analgesic Efficacy of Two Adjuvants During Spinal Anaesthesia."
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2017-02-01"
+          },
+          "completionDateStruct": {
+            "date": "2017-06-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Pain, Postoperative"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2",
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 150
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Saline Solution"
+            },
+            {
+              "name": "Magnesium Sulfate"
+            },
+            {
+              "name": "Midazolam 5 MG/ML Injection"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02192710",
+          "briefTitle": "Reduction of Preoperative Anxiety in Children: Electronic Tab vs Midazolam"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2013-05"
+          },
+          "completionDateStruct": {
+            "date": "2014-04"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Paediatric Outpatient Surgery"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 118
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "electronic tab"
+            },
+            {
+              "name": "Midazolam oral intake"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03940391",
+          "briefTitle": "Effect of the Antihistamine Injection to Prevent Paradoxical Reaction During Sedative Endoscopy"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2019-05-01"
+          },
+          "completionDateStruct": {
+            "date": "2020-04-14"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Endoscopy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 220
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Chlorpheniramine and midazolam"
+            },
+            {
+              "name": "Midazolam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02397889",
+          "briefTitle": "Ketamine as a Treatment for Post-Traumatic Stress Disorder (PTSD)"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2015-05-18"
+          },
+          "completionDateStruct": {
+            "date": "2020-01-27"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Posttraumatic Stress Disorder (PTSD)"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2",
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 30
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Ketamine"
+            },
+            {
+              "name": "Midazolam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00440960",
+          "briefTitle": "Anesthesia in Flexible Bronchoscopy for Lung Cancer Diagnostic"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Lung Cancer"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ]
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "propofol"
+            },
+            {
+              "name": "midazolam"
+            },
+            {
+              "name": "alfentanil"
+            },
+            {
+              "name": "lidocaine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07558226",
+          "briefTitle": "Multimodal Anesthesia in Robotic Laparoscopic Nephrectomy"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2026-05-02"
+          },
+          "completionDateStruct": {
+            "date": "2027-11-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Anesthesia",
+            "Anesthesia and Procedure Related Time Intervals",
+            "Nephrectomy / Methods"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 80
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Multimodal anesthesia"
+            },
+            {
+              "name": "Conventional anesthesia"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02122055",
+          "briefTitle": "Sequential Use of Propofol/Midazolam and Dexmedetomidine for Sedation in Mechenical Ventialtion Patients in ICU."
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2014-06"
+          },
+          "completionDateStruct": {
+            "date": "2015-04"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Mechanical Ventilation Complication"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 100
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Fentanyl"
+            },
+            {
+              "name": "Sedation assessment"
+            },
+            {
+              "name": "Screen of weaning"
+            },
+            {
+              "name": "Propofol"
+            },
+            {
+              "name": "Midazolam"
+            },
+            {
+              "name": "Dexmedetomidine"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06063343",
+          "briefTitle": "Evaluation of Safety, Tolerability, Pharmacokinetics, Food Effect and Interaction With Midazolam in Healthy Volunteers After Oral Single and Multiple Ascending Dosing of KAND145"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2023-11-09"
+          },
+          "completionDateStruct": {
+            "date": "2024-04-08"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Ovarian Cancer"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 50
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "KAND145"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00142233",
+          "briefTitle": "EUROPAC-2 - Pain Treatment of Hereditary and Idiopathic Pancreatitis"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2005-06-06"
+          },
+          "completionDateStruct": {
+            "date": "2019-09"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Pancreatitis"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 295
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "ANTOX (vers.)1.2"
+            },
+            {
+              "name": "Magnesium"
+            },
+            {
+              "name": "Placebo ANTOX (vers)1.2"
+            },
+            {
+              "name": "Placebo Magnesiocard (2.5 mmol)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05254548",
+          "briefTitle": "A Study to Investigate the Effect of Single and Repeated Oral Doses of ACT-539313 on What the Body Does to Flurbiprofen, Omeprazole, Midazolam in Healthy Subjects"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2022-02-18"
+          },
+          "completionDateStruct": {
+            "date": "2022-04-13"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 22
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "ACT-539313"
+            },
+            {
+              "name": "Flurbiprofen"
+            },
+            {
+              "name": "Omeprazole"
+            },
+            {
+              "name": "Midazolam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07699523",
+          "briefTitle": "The Effects of Midazolam, Dexmedetomidine, and Esketamine on Bispectral Index and Raw Electroencephalogram in Patients Under Propofol-Remifentanil Baseline Anesthesia"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2026-07-14"
+          },
+          "completionDateStruct": {
+            "date": "2027-12-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Depth of Anesthesia Monitoring",
+            "BIS-EEG"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 120
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Midazolam"
+            },
+            {
+              "name": "Dexmedetomidine"
+            },
+            {
+              "name": "Esketamine"
+            },
+            {
+              "name": "Propofol"
+            },
+            {
+              "name": "Remifentanil"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04833023",
+          "briefTitle": "HALO Trial: Haloperidol vs Olanzapine in Hyperactive Delirium in Palliative Care Patients; A Multi-Centre, Randomised-Controlled Trial"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2022-05-18"
+          },
+          "completionDateStruct": {
+            "date": "2025-09-25"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Haloperidol",
+            "Advanced Cancer",
+            "Hyperactive Delirium",
+            "Olanzapine",
+            "End-stage Organ Disease"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 22
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Haldol 2mg/ml oral solution"
+            },
+            {
+              "name": "Olanzapine Actavis 5mg orodispersible tablet"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04713254",
+          "briefTitle": "Drug Drug Interaction Study With Lu AG06466 in Young Healthy Men"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2020-12-08"
+          },
+          "completionDateStruct": {
+            "date": "2021-04-09"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 15
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Lu AG06466"
+            },
+            {
+              "name": "Midazolam"
+            },
+            {
+              "name": "Metoprolol"
+            },
+            {
+              "name": "Bupropion"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04102462",
+          "briefTitle": "A Study to Test How Well Healthy Men Tolerate Different Doses of BI 764198"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2019-10-29"
+          },
+          "completionDateStruct": {
+            "date": "2020-10-08"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 52
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "BI 764198"
+            },
+            {
+              "name": "Matching placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06566794",
+          "briefTitle": "KF2022#4-trial: Effects of a Beta Blocker and NSAID on CYP Mediated Drug Metabolism"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2024-08-22"
+          },
+          "completionDateStruct": {
+            "date": "2025-01-10"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Drug Interaction"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 12
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Caffeine Tablet"
+            },
+            {
+              "name": "Bupropion Hydrochloride Capsels"
+            },
+            {
+              "name": "Repaglinide Capsels"
+            },
+            {
+              "name": "Flurbiprofen Capsels"
+            },
+            {
+              "name": "Omeprazole 10 MG"
+            },
+            {
+              "name": "Dextromethorphan Oral Solution"
+            },
+            {
+              "name": "Midazolam oral solution"
+            },
+            {
+              "name": "Simvastatin tablets"
+            },
+            {
+              "name": "Placebo"
+            },
+            {
+              "name": "Carvedilol"
+            },
+            {
+              "name": "Diclofenac"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03336450",
+          "briefTitle": "Study of Midazolam Hydrochloride Oromucosal Solution (MHOS/SHP615) in Pediatric Patients With Status Epilepticus (Convulsive) in the Community Setting"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2018-04-23"
+          },
+          "completionDateStruct": {
+            "date": "2020-10-13"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Nervous System Diseases"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 3
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "SHP615"
+            },
+            {
+              "name": "MHOS/SHP615"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05926180",
+          "briefTitle": "Assessing the Effect of DZD9008 on the Pharmacokinetics of the Cocktail Probes Representative for CYP3A4, P-gp, BCRP and OATP1B1 in Patients with EGFR or HER2 Mutant Advanced Non-small Cell Lung Cancer (WU-KONG19)"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2023-07-31"
+          },
+          "completionDateStruct": {
+            "date": "2024-09-28"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Non-small Cell Lung Cancer"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 25
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "DZD9008 and Probe drugs (midazolam, digoxin, rosuvastatin)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07443254",
+          "briefTitle": "Prospective IR-led Sedation Feasibility"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2026-03-02"
+          },
+          "completionDateStruct": {
+            "date": "2027-04-03"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Anesthesia",
+            "Sedation and Analgesia",
+            "Interventional Radiology"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 40
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "ketamine"
+            },
+            {
+              "name": "Fentanyl (IV)"
+            },
+            {
+              "name": "Midazolam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06358131",
+          "briefTitle": "Propofol Versus Midazolam in Sedation for Upper and Lower Gastrointestinal Endoscopy."
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2022-01-01"
+          },
+          "completionDateStruct": {
+            "date": "2024-08-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Gastrointestinal Diseases"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 656
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Endoscopy"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06916702",
+          "briefTitle": "A Study to Test How Well Different Doses of BI 3031185 Are Tolerated by Healthy Men and Women"
+        },
+        "statusModule": {
+          "overallStatus": "SUSPENDED",
+          "startDateStruct": {
+            "date": "2025-04-07"
+          },
+          "completionDateStruct": {
+            "date": "2026-12-18"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 100
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "BI 3031185"
+            },
+            {
+              "name": "Midazolam"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01360346",
+          "briefTitle": "Enteral Versus Intravenous Sedation in Critically Ill High-risk ICU Patients"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2012-01"
+          },
+          "completionDateStruct": {
+            "date": "2012-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Critical Illness",
+            "Mechanical Ventilation Complication"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 300
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Enteral Sedation (EN)"
+            },
+            {
+              "name": "Control group: Intravenous Sedation (IV)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05026203",
+          "briefTitle": "Effectiveness of Ketamine Treatment for Three Consecutive Days in Depression"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2021-09-01"
+          },
+          "completionDateStruct": {
+            "date": "2023-11-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Depression"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 24
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Ketamine Hydrochloride"
+            },
+            {
+              "name": "Midazolam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02406261",
+          "briefTitle": "A Drug-Drug Interaction Study of Lanabecestat (LY3314814) in Healthy Participants"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2015-04-30"
+          },
+          "completionDateStruct": {
+            "date": "2015-08-31"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 82
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Lanabecestat"
+            },
+            {
+              "name": "Simvastatin"
+            },
+            {
+              "name": "Midazolam"
+            },
+            {
+              "name": "Midazolam"
+            },
+            {
+              "name": "Donepezil"
+            },
+            {
+              "name": "Lanabecestat"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03813303",
+          "briefTitle": "Comparison of Post Anesthetic Recovery Time in Sedated Patients for Colonoscopy"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2018-03-20"
+          },
+          "completionDateStruct": {
+            "date": "2018-06-25"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Colonoscopy",
+            "Anesthesia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 50
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Midazolam"
+            },
+            {
+              "name": "Fentanyl"
+            },
+            {
+              "name": "Propofol"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02639806",
+          "briefTitle": "General Anesthesia for Endovascular Thrombectomy; A Pilot Study."
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2016-01"
+          },
+          "completionDateStruct": {
+            "date": "2020-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Stroke",
+            "Cerebrovascular Stroke",
+            "Brain Ischemia",
+            "Brain Diseases",
+            "Cardiovascular Diseases",
+            "Central Nervous System Diseases",
+            "Cerebrovascular Disorders",
+            "Nervous System Diseases",
+            "Vascular Diseases"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL",
+          "enrollmentInfo": {
+            "count": 34
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Sevoflurane"
+            },
+            {
+              "name": "Lidocaine"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "nextPageToken": "ZVNj7o2Elu8o3lp9T82ju7LumpOQJJxqZ_ij2vEW"
+}

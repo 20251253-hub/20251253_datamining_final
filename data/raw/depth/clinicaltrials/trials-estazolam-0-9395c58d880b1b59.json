@@ -1,0 +1,534 @@
+{
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05452577",
+          "briefTitle": "Treatment of Chronic Insomnia According to Yin Yang Theory and Its Correlation With Circadian Rhythm"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2021-01-22"
+          },
+          "completionDateStruct": {
+            "date": "2023-05-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Chronic Insomnia",
+            "Circadian Rhythm",
+            "Traditional Chinese Medicine"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 187
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Suanzaoren Decoction and Huanglian Wendan Decoction"
+            },
+            {
+              "name": "Estazolam 1Mg Tab"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06859190",
+          "briefTitle": "Efficacy of Auricular Pressure Beans with Electroacupuncture and Estazolam Treating Insomnia Caused by Cancer"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2025-03-01"
+          },
+          "completionDateStruct": {
+            "date": "2026-12-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Cancer",
+            "Insomnia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 60
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "estazolam 1-2 mg"
+            },
+            {
+              "name": "Auricular pressure bean combined with electroacupuncture"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00956319",
+          "briefTitle": "A Study to Evaluate Efficacy and Safety of Zolpidem Modified Release Formulation in Insomnia Patients"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2009-05"
+          },
+          "completionDateStruct": {
+            "date": "2010-11"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sleep Initiation and Maintenance Disorders",
+            "Primary Insomnia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 42
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Zolpidem MR"
+            },
+            {
+              "name": "Estazolam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01391962",
+          "briefTitle": "Sunitinib or Cediranib for Alveolar Soft Part Sarcoma"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2011-07-18"
+          },
+          "completionDateStruct": {
+            "date": "2026-01-16"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sarcoma, Alveolar Soft Part"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 34
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Cediranib"
+            },
+            {
+              "name": "Sunitinib"
+            },
+            {
+              "name": "Prochlorperazine"
+            },
+            {
+              "name": "Promethazine"
+            },
+            {
+              "name": "Benzodiazepine"
+            },
+            {
+              "name": "Filgrastim"
+            },
+            {
+              "name": "Sargramostim"
+            },
+            {
+              "name": "Lomotil"
+            },
+            {
+              "name": "Loperamide"
+            },
+            {
+              "name": "Vitamin B6"
+            },
+            {
+              "name": "Aquaphor"
+            },
+            {
+              "name": "Acetaminophen"
+            },
+            {
+              "name": "Levothyroxine"
+            },
+            {
+              "name": "Warfarin"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02648776",
+          "briefTitle": "Risk and Benefit Assessment of Hypnotic Agents for Sleep Disorders Among Elderly"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2016-01"
+          },
+          "completionDateStruct": {
+            "date": "2018-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sleep Disorders"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL",
+          "enrollmentInfo": {
+            "count": 1400
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Exposure to sedative-hypnotic drugs"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07306494",
+          "briefTitle": "Compound Ciwujia Granules in the Treatment of Insomnia"
+        },
+        "statusModule": {
+          "overallStatus": "NOT_YET_RECRUITING",
+          "startDateStruct": {
+            "date": "2026-01"
+          },
+          "completionDateStruct": {
+            "date": "2028-06"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Insomnia Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 1200
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Compound Ciwujia Granules group"
+            },
+            {
+              "name": "Estazolam"
+            },
+            {
+              "name": "Compound Ciwujia Granules and estazolam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00707915",
+          "briefTitle": "Effects of Discontinuation of Benzodiazepine-derivative Hypnotics on Cognitive and Motor Functions in Elderly Persons"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2008-01"
+          },
+          "completionDateStruct": {
+            "date": "2010-07"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Adverse Effects"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 30
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Drug: Benzodiazepine (listed out below)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03997058",
+          "briefTitle": "Observation on the Effect of Auricular Acupoint Pressing on Insomnia and Adverse Events in MHD"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2019-03-01"
+          },
+          "completionDateStruct": {
+            "date": "2021-01-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Renal Dialysis",
+            "Sleep Initiation and Maintenance Disorders"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 120
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Auricular point pressure therapy"
+            },
+            {
+              "name": "Oral estazolam medication"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06258226",
+          "briefTitle": "A Randomized Controlled Trial of Auricular Acupressure in Treating Estazolam-dependent Insomnia"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2024-07-01"
+          },
+          "completionDateStruct": {
+            "date": "2025-06-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Estazolam-dependent Insomnia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 108
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Conventional dosage reduction"
+            },
+            {
+              "name": "Auricular acupressure"
+            },
+            {
+              "name": "Sham auricular acupressure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06212934",
+          "briefTitle": "\"Chou's Tiaoshen\" Acupoints for Short-term Insomnia."
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2024-03-01"
+          },
+          "completionDateStruct": {
+            "date": "2025-05-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Short-term Insomnia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 96
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Acupuncture"
+            },
+            {
+              "name": "Estazolam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00347295",
+          "briefTitle": "Randomised, Double-blind Study to Investigate the Safety and Efficacy of Brotizolam in Insomnia Outpatients."
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2006-06"
+          },
+          "completionDateStruct": {
+            "date": "2007-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sleep Initiation and Maintenance Disorders"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 253
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Brotizolam"
+            },
+            {
+              "name": "Estazolam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03585452",
+          "briefTitle": "Effects of Dexmedetomidine on Cognitive Outcome and Brain Injury Markers"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2018-08-01"
+          },
+          "completionDateStruct": {
+            "date": "2019-03-31"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Cognitive Dysfunction"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 23
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Dexmedetomidine Infusion"
+            },
+            {
+              "name": "Propofol based general anesthesia"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

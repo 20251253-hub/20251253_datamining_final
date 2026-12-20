@@ -1,0 +1,33 @@
+{
+  "status": "breadth_sources_complete",
+  "sources": {
+    "PubChem BioAssay": "Screening results per compound, outcome included.",
+    "STRING": "Reported functional associations between the screened human proteins.",
+    "KEGG": "Drug and human gene entries under a second curation."
+  },
+  "compounds_screened": 34,
+  "bioassay_rows": 25318,
+  "bioassay_distinct_assays": 4833,
+  "bioassay_outcomes": {
+    "Inactive": 12007,
+    "Active": 2985,
+    "Inconclusive": 2014,
+    "Unspecified": 8312
+  },
+  "genes_queried": 219,
+  "string_interactions": 843,
+  "string_interactions_touching_gaba_a": 166,
+  "string_interactions_between_gaba_a_and_cyp": 0,
+  "kegg_drug_entries": 49,
+  "kegg_human_gene_entries": 40,
+  "rows_written": {
+    "breadth_bioassay_summary.csv": 25318,
+    "breadth_bioassay_compounds.csv": 34,
+    "breadth_string_interactions.csv": 843,
+    "breadth_kegg_drugs.csv": 49,
+    "breadth_kegg_pathways.csv": 40
+  },
+  "total_rows_written": 26284,
+  "requests_used_this_run": 0,
+  "interpretation_limit": "Assay rows describe testing coverage and the depositor's recorded outcome, not potency or safety, and an inactive call belongs to one assay under its own conditions. STRING scores are evidence of reported association, including textmining, and are not physical binding or a measured interaction in these patients. KEGG entries are curation records, not activity in this dataset."
+}

@@ -1,0 +1,442 @@
+{
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06757140",
+          "briefTitle": "Opioid Drug Interaction Study"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2025-04-01"
+          },
+          "completionDateStruct": {
+            "date": "2029-06-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Drug Interactions",
+            "Drug Kinetics"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 25
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Alprazolam"
+            },
+            {
+              "name": "Oxycodone"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01949038",
+          "briefTitle": "Alprazolam as Conscious Sedation for Upper Gastrointestinal Endoscopy"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2011-09"
+          },
+          "completionDateStruct": {
+            "date": "2013-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Diagnostic Esophagogastroduodenoscopy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2",
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 220
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Oral alprazolam"
+            },
+            {
+              "name": "Sublingual alprazolam"
+            },
+            {
+              "name": "Oral placebo"
+            },
+            {
+              "name": "Sublingual placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03220113",
+          "briefTitle": "Treatment of Chronic Migraine Headaches."
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2017-07-01"
+          },
+          "completionDateStruct": {
+            "date": "2019-07-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Chronic Migraine Without Aura, Intractable",
+            "Migraine With Typical Aura",
+            "Migraine Disorders"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 100
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Dexamethasone, Lidocaine, Thiamine cohort"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05737511",
+          "briefTitle": "Efficacy of Hydroxyzine for Patients With Panic Disorder"
+        },
+        "statusModule": {
+          "overallStatus": "NOT_YET_RECRUITING",
+          "startDateStruct": {
+            "date": "2023-12-30"
+          },
+          "completionDateStruct": {
+            "date": "2026-12-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Panic Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 80
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Hydroxyzine"
+            },
+            {
+              "name": "Escitalopram Oxalate"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00647634",
+          "briefTitle": "Fasting Study of Alprazolam Extended-Release Tablets 3 mg to Xanax XR® Tablets 3 mg"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2004-08"
+          },
+          "completionDateStruct": {
+            "date": "2004-08"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 21
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Alprazolam Extended-Release Tablets 3 mg"
+            },
+            {
+              "name": "Xanax XR® Tablets (3 mg"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00198094",
+          "briefTitle": "A Study of Sertraline and Early Alprazolam XR Administration Versus Sertraline Only in Panic Disorder Patients"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2003-12"
+          },
+          "completionDateStruct": {
+            "date": "2007-09"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Panic Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 150
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Sertraline and Alprazolam XR"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01577706",
+          "briefTitle": "Spectroscopic Imaging at 4T: A Drug Challenge Study"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2013-06"
+          },
+          "completionDateStruct": {
+            "date": "2013-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "AOD Effects and Consequences"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 7
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Alprazolam"
+            },
+            {
+              "name": "Dextroamphetamine"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00975481",
+          "briefTitle": "A Study To Evaluate The Abuse Potential Of Single Oral Doses Of Dimebon (Latrepirdine) In Healthy Recreational Polydrug Users"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2009-10"
+          },
+          "completionDateStruct": {
+            "date": "2010-02"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Alzheimer's Disease",
+            "Huntington's Disease"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 36
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "dimebon"
+            },
+            {
+              "name": "dimebon"
+            },
+            {
+              "name": "dimebon"
+            },
+            {
+              "name": "placebo"
+            },
+            {
+              "name": "alprazolam"
+            },
+            {
+              "name": "alprazolam"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03012334",
+          "briefTitle": "The Effects of Lasmiditan on Simulated Driving Performance - Healthy Participants"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2017-01-16"
+          },
+          "completionDateStruct": {
+            "date": "2017-06-08"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Migraine"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 90
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Lasmiditan"
+            },
+            {
+              "name": "Alprazolam"
+            },
+            {
+              "name": "Placebo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00803400",
+          "briefTitle": "Efficacy of Aerobic Exercise Added to Alprazolam in Panic Disorder Treatment"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2008-10-01"
+          },
+          "completionDateStruct": {
+            "date": "2009-09-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Panic Disorder"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 150
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "Alprazolam"
+            },
+            {
+              "name": "Alprazolam + Aerobic exercise"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

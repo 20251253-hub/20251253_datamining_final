@@ -1,0 +1,55 @@
+{
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01990755",
+          "briefTitle": "Neurobiology of Eating Disorders Treatments"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2010-05"
+          },
+          "completionDateStruct": {
+            "date": "2013-05"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Anorexia Nervosa",
+            "Bulimia Nervosa"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 112
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "name": "CBT (Cognitive Behavioral Therapy)"
+            },
+            {
+              "name": "IBPP (individual psychology brief psychotherapy)"
+            },
+            {
+              "name": "CBT + OLANZAPINE"
+            },
+            {
+              "name": "nutritional rehabilitation"
+            },
+            {
+              "name": "delorazepam"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

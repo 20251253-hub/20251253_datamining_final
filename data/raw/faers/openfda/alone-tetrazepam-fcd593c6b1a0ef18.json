@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+    "terms": "https://open.fda.gov/terms/",
+    "license": "https://open.fda.gov/license/",
+    "last_updated": "2026-10-28",
+    "results": {
+      "skip": 0,
+      "limit": 1,
+      "total": 909
+    }
+  },
+  "results": [
+    {
+      "safetyreportversion": "1",
+      "safetyreportid": "10019341",
+      "primarysourcecountry": "ES",
+      "occurcountry": "ES",
+      "transmissiondateformat": "102",
+      "transmissiondate": "20141002",
+      "reporttype": "1",
+      "serious": "1",
+      "seriousnessother": "1",
+      "receivedateformat": "102",
+      "receivedate": "20140318",
+      "receiptdateformat": "102",
+      "receiptdate": "20140318",
+      "fulfillexpeditecriteria": "1",
+      "companynumb": "ES-WATSON-2014-04764",
+      "duplicate": "1",
+      "reportduplicate": {
+        "duplicatesource": "WATSON",
+        "duplicatenumb": "ES-WATSON-2014-04764"
+      },
+      "primarysource": {
+        "reportercountry": "ES",
+        "qualification": "1"
+      },
+      "sender": {
+        "sendertype": "2",
+        "senderorganization": "FDA-Public Use"
+      },
+      "receiver": {
+        "receivertype": "6",
+        "receiverorganization": "FDA"
+      },
+      "patient": {
+        "patientonsetage": "25",
+        "patientonsetageunit": "801",
+        "patientsex": "2",
+        "reaction": [
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Urticaria",
+            "reactionoutcome": "1"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Angioedema",
+            "reactionoutcome": "1"
+          }
+        ],
+        "drug": [
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "NABUMETONE (UNKNOWN)",
+            "drugbatchnumb": "UNCONFIRMED",
+            "drugauthorizationnumb": "091083",
+            "drugstructuredosagenumb": "1",
+            "drugstructuredosageunit": "002",
+            "drugdosagetext": "1 G, UNKNOWN",
+            "drugadministrationroute": "065",
+            "drugindication": "PRODUCT USED FOR UNKNOWN INDICATION",
+            "actiondrug": "1",
+            "drugrecurreadministration": "1"
+          },
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "NABUMETONE (UNKNOWN)",
+            "drugbatchnumb": "UNCONFIRMED",
+            "drugauthorizationnumb": "091083",
+            "drugstructuredosagenumb": "250",
+            "drugstructuredosageunit": "003",
+            "drugdosagetext": "250 MG, SINGLE",
+            "drugadministrationroute": "048",
+            "actiondrug": "1",
+            "drugrecurreadministration": "1"
+          },
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "NABUMETONE (UNKNOWN)",
+            "drugbatchnumb": "UNCONFIRMED",
+            "drugauthorizationnumb": "091083",
+            "drugstructuredosagenumb": "500",
+            "drugstructuredosageunit": "003",
+            "drugdosagetext": "500 MG, SINGLE",
+            "drugadministrationroute": "048",
+            "actiondrug": "1",
+            "drugrecurreadministration": "1"
+          },
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "NABUMETONE (UNKNOWN)",
+            "drugbatchnumb": "UNCONFIRMED",
+            "drugauthorizationnumb": "091083",
+            "drugstructuredosagenumb": "1000",
+            "drugstructuredosageunit": "003",
+            "drugdosagetext": "1000 MG, SINGLE",
+            "drugadministrationroute": "048",
+            "actiondrug": "1",
+            "drugrecurreadministration": "1"
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "TETRAZEPAM",
+            "drugdosagetext": "UNK",
+            "drugadministrationroute": "065",
+            "drugindication": "PRODUCT USED FOR UNKNOWN INDICATION",
+            "actiondrug": "5",
+            "drugrecurreadministration": "3"
+          }
+        ]
+      }
+    }
+  ]
+}

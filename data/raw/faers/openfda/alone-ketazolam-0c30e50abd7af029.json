@@ -1,0 +1,341 @@
+{
+  "meta": {
+    "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+    "terms": "https://open.fda.gov/terms/",
+    "license": "https://open.fda.gov/license/",
+    "last_updated": "2026-10-28",
+    "results": {
+      "skip": 0,
+      "limit": 1,
+      "total": 80
+    }
+  },
+  "results": [
+    {
+      "safetyreportversion": "1",
+      "safetyreportid": "10720618",
+      "primarysourcecountry": "ES",
+      "occurcountry": "ES",
+      "transmissiondateformat": "102",
+      "transmissiondate": "20150721",
+      "reporttype": "1",
+      "serious": "1",
+      "seriousnesshospitalization": "1",
+      "receivedateformat": "102",
+      "receivedate": "20150119",
+      "receiptdateformat": "102",
+      "receiptdate": "20150119",
+      "fulfillexpeditecriteria": "1",
+      "companynumb": "US-ASTRAZENECA-2015SE05181",
+      "duplicate": "1",
+      "reportduplicate": {
+        "duplicatesource": "ASTRAZENECA",
+        "duplicatenumb": "US-ASTRAZENECA-2015SE05181"
+      },
+      "primarysource": {
+        "reportercountry": "ES",
+        "qualification": "1",
+        "literaturereference": "URREA EQ. VESICAL DIVERTICULUM IN FEMALE. A RARE CASE.. FORMACION MEDICA CONTINUADA EN ATENCION PRIMARIA. 2014; 14:626-627."
+      },
+      "sender": {
+        "sendertype": "2",
+        "senderorganization": "FDA-Public Use"
+      },
+      "receiver": {
+        "receivertype": "6",
+        "receiverorganization": "FDA"
+      },
+      "patient": {
+        "patientonsetage": "80",
+        "patientonsetageunit": "801",
+        "patientsex": "2",
+        "reaction": [
+          {
+            "reactionmeddraversionpt": "18.0",
+            "reactionmeddrapt": "Bladder diverticulum",
+            "reactionoutcome": "6"
+          }
+        ],
+        "drug": [
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "CANDESARTAN",
+            "drugauthorizationnumb": "020838",
+            "drugdosageform": "TABLET",
+            "drugadministrationroute": "048",
+            "drugindication": "PRODUCT USED FOR UNKNOWN INDICATION",
+            "actiondrug": "5",
+            "activesubstance": {
+              "activesubstancename": "CANDESARTAN"
+            },
+            "openfda": {
+              "application_number": [
+                "ANDA203813"
+              ],
+              "brand_name": [
+                "CANDESARTAN"
+              ],
+              "generic_name": [
+                "CANDESARTAN"
+              ],
+              "manufacturer_name": [
+                "Macleods Pharmaceuticals Limited",
+                "NorthStar RxLLC"
+              ],
+              "product_ndc": [
+                "33342-114",
+                "33342-115",
+                "33342-116",
+                "33342-117",
+                "72603-720",
+                "72603-721"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "ORAL"
+              ],
+              "substance_name": [
+                "CANDESARTAN CILEXETIL"
+              ],
+              "rxcui": [
+                "153822",
+                "153823",
+                "577776",
+                "639537"
+              ],
+              "spl_id": [
+                "4079c843-42ee-4f7a-a4a0-9498ba6cf12d",
+                "400810c5-9f59-4285-a3f6-fa98bba0c6a0"
+              ],
+              "spl_set_id": [
+                "8ceb5658-b03c-475d-9ef0-2cd0645191d3",
+                "880f685f-be01-42f4-9e76-ebd1fcfb1f77"
+              ],
+              "package_ndc": [
+                "33342-114-07",
+                "33342-114-51",
+                "33342-114-12",
+                "33342-114-10",
+                "33342-115-07",
+                "33342-115-51",
+                "33342-115-12",
+                "33342-115-10",
+                "33342-116-07",
+                "33342-116-51",
+                "33342-116-12",
+                "33342-116-10",
+                "33342-117-07",
+                "33342-117-51",
+                "33342-117-12",
+                "33342-117-10",
+                "72603-720-01",
+                "72603-721-01"
+              ],
+              "unii": [
+                "R85M2X0D68"
+              ]
+            }
+          },
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "KETAZOLAM",
+            "drugadministrationroute": "065",
+            "drugindication": "PRODUCT USED FOR UNKNOWN INDICATION",
+            "actiondrug": "5",
+            "activesubstance": {
+              "activesubstancename": "KETAZOLAM"
+            }
+          },
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "ALENDRONATE",
+            "drugadministrationroute": "065",
+            "drugindication": "PRODUCT USED FOR UNKNOWN INDICATION",
+            "actiondrug": "5",
+            "activesubstance": {
+              "activesubstancename": "ALENDRONATE SODIUM"
+            },
+            "openfda": {
+              "application_number": [
+                "ANDA090258"
+              ],
+              "brand_name": [
+                "ALENDRONATE"
+              ],
+              "generic_name": [
+                "ALENDRONATE SODIUM",
+                "ALENDRONATE SODIUM TABLET"
+              ],
+              "manufacturer_name": [
+                "Hangzhou Minsheng Binjiang Pharmaceutical Co., Ltd.",
+                "Marlex Pharmaceuticals, Inc."
+              ],
+              "product_ndc": [
+                "60723-205",
+                "60723-207",
+                "10135-718",
+                "10135-719"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "ORAL"
+              ],
+              "substance_name": [
+                "ALENDRONATE SODIUM"
+              ],
+              "rxcui": [
+                "904396",
+                "904431"
+              ],
+              "spl_id": [
+                "460d461d-4807-2ed0-e063-6394a90aad4a",
+                "5dfb197c-2666-d326-e063-6294a90a9fde"
+              ],
+              "spl_set_id": [
+                "a24fd39c-34a7-4de2-9439-781e612189ca",
+                "b63421af-ec03-1de7-e053-2a95a90abec6"
+              ],
+              "package_ndc": [
+                "60723-205-31",
+                "60723-205-32",
+                "60723-205-33",
+                "60723-207-31",
+                "60723-207-32",
+                "60723-207-33",
+                "10135-718-44",
+                "10135-718-12",
+                "10135-719-44",
+                "10135-719-12",
+                "10135-719-20"
+              ],
+              "unii": [
+                "2UY4M2U3RA"
+              ]
+            }
+          },
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "PANTOPRAZOLE",
+            "drugadministrationroute": "065",
+            "drugindication": "PRODUCT USED FOR UNKNOWN INDICATION",
+            "actiondrug": "5",
+            "activesubstance": {
+              "activesubstancename": "PANTOPRAZOLE SODIUM"
+            },
+            "openfda": {
+              "application_number": [
+                "ANDA202882",
+                "ANDA205119",
+                "ANDA077619"
+              ],
+              "brand_name": [
+                "PANTOPRAZOLE SODIUM",
+                "PANTOPRAZOLE"
+              ],
+              "generic_name": [
+                "PANTOPRAZOLE"
+              ],
+              "manufacturer_name": [
+                "XLCare Pharmaceuticals Inc.",
+                "Quallent Pharmaceuticals Health LLC",
+                "Amneal Pharmaceuticals LLC",
+                "Camber Pharmaceuticals, Inc.",
+                "NorthStar RxLLC",
+                "Dr.Reddy's Laboratories Limited"
+              ],
+              "product_ndc": [
+                "72865-229",
+                "72865-230",
+                "82009-010",
+                "82009-011",
+                "65162-636",
+                "65162-637",
+                "31722-712",
+                "31722-713",
+                "72603-177",
+                "72603-178",
+                "55111-332",
+                "55111-333"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "ORAL"
+              ],
+              "substance_name": [
+                "PANTOPRAZOLE SODIUM"
+              ],
+              "rxcui": [
+                "251872",
+                "314200"
+              ],
+              "spl_id": [
+                "f26fc428-a419-1008-e053-2a95a90a83fc",
+                "48430767-cec0-15e0-e063-6394a90ac032",
+                "940df77d-5373-4196-946e-19271ac91087",
+                "48f42a12-2eac-e5dd-e063-6294a90aa92d",
+                "57338853-6995-de1e-62ca-be5505c8d656",
+                "c0575fc6-20c4-12a6-10b7-1af65cac1ee0"
+              ],
+              "spl_set_id": [
+                "17468dbf-84b6-4c53-9ad5-341350d2cfab",
+                "643eb498-d916-4fb7-9281-32895575ab36",
+                "f3ded82a-cf0d-4844-944a-75f9f9215ff0",
+                "9daa1483-5a36-44db-9e0d-904d100da262",
+                "82f0103a-2b97-d210-6d7d-c627d60ad694",
+                "564709e8-358f-c185-4ecb-b3849c3fe59c"
+              ],
+              "package_ndc": [
+                "72865-229-90",
+                "72865-230-90",
+                "72865-230-10",
+                "82009-010-90",
+                "82009-011-90",
+                "82009-011-10",
+                "65162-636-03",
+                "65162-636-09",
+                "65162-637-03",
+                "65162-637-09",
+                "65162-637-50",
+                "65162-637-11",
+                "31722-712-90",
+                "31722-712-32",
+                "31722-712-31",
+                "31722-713-90",
+                "31722-713-32",
+                "31722-713-31",
+                "31722-713-10",
+                "72603-177-01",
+                "72603-178-01",
+                "55111-332-30",
+                "55111-332-90",
+                "55111-332-01",
+                "55111-332-05",
+                "55111-332-10",
+                "55111-332-79",
+                "55111-332-81",
+                "55111-332-78",
+                "55111-333-30",
+                "55111-333-90",
+                "55111-333-01",
+                "55111-333-05",
+                "55111-333-10",
+                "55111-333-79",
+                "55111-333-81",
+                "55111-333-78"
+              ],
+              "unii": [
+                "6871619Q5X"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
